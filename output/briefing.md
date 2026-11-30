@@ -1,6 +1,6 @@
 # 神外文献日报 V2
 
-生成时间：2026-11-29 11:56:39
+生成时间：2026-11-30 12:30:57
 核心神外文献数量：10
 全部条目数量：36
 
@@ -47,7 +47,7 @@
 ## 3. 阿尔茨海默病中的 ACOD1-衣康酸轴：免疫代谢机制和治疗机会。
 
 - 英文题目：The ACOD1-itaconate axis in alzheimer's disease: immunometabolic mechanisms and therapeutic opportunities.
-- 主题：创伤性脑损伤
+- 主题：小胶质细胞与 TREM2
 - 来源：PubMed
 - 期刊/平台：Metabolic brain disease
 - 影响因子：3.5
@@ -82,7 +82,26 @@
 
 英文摘要：OBJECTIVE: This study investigated the effects of repetitive transcranial magnetic stimulation (rTMS) on functional recovery in photothrombotic (PT) stroke mice and whether rTMS promotes neurorepair by modulating microglial phagocytosis. METHODS: Eight-week-old male C57BL/6J mice were used to establish a focal stroke model via photothrombosis (PT group). The Sham group and PT + rTMS group were included. rTMS was initiated 24 h after modeling. Neurological deficits were assessed. Microglial activation, synaptic phagocytosis, neuronal injury and the levels of tumor necrosis factor-alpha (TNF-α), interleukin-6 (IL-6), and interleukin-1β (IL-1β) were evaluated. Differentially expressed proteins and core regulatory pathways were analyzed. RESULTS: rTMS treatment significantly increased body weight, prolonged the latency to fall and shortened the balance beam crossing time, reduced foot faults, and improved the discrimination index in PT mice. rTMS reduced the number of Iba1-positive microglia and CD68-positive cells, attenuated microglial synaptic phagocytosis and alleviated neuronal loss and apoptosis. rTMS significantly decreased the levels of TNF-α, IL-6 and IL-1β in the brain. A total of 416 differentially expressed proteins were identified between the PT and PT + rTMS groups. The differentially expressed proteins were significantly enriched in microglial phagocytosis pathways and related signaling pathways. CONCLUSIONS: rTMS significantly ameliorates neurological deficits and cognitive impairment in PT stroke mice. The underlying mechanism may involve the inhibition of excessive microglial activation, attenuation of microglia-mediated synaptic phagocytosis and alleviation of neuroinflammation. Proteomic analysis reveals that rTMS modulates the expression of proteins associated with microglial phagocytosis-related signaling pathways, which may contribute to the observed post-stroke neurorepair effects.
 
-## 5. Plekha7 促进视网膜组织并抑制炎症和光感受器损失。
+## 5. 与条件培养基细胞外囊泡相比，间充质干细胞衍生的基质结合纳米囊泡的定义特征。
+
+- 英文题目：Defining Characteristics of Mesenchymal Stem Cell-Derived Matrix-Bound Nanovesicles Compared to Conditioned Culture Medium Extracellular Vesicles.
+- 主题：干细胞与外泌体
+- 来源：PubMed
+- 期刊/平台：Journal of extracellular biology
+- 影响因子：待核实
+- 分区：待核实
+- 指标来源：未匹配
+- 日期：2026-12-01
+- 分数：69
+- PMID：43107448
+- DOI：10.1002/jex2.70191
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43107448/
+
+中文摘要：基质结合纳米囊泡 (MBV) 是一种嵌入全身细胞外基质 (ECM) 中的小型细胞外囊泡 (EV)。 MBV 之前已从各种组织和体外培养的细胞片中分离出来，在再生医学中表现出显着的属性。然而，MBV 和条件培养基衍生的 EV（液体 EV）之间的差异尚未得到表征，并且该领域目前缺乏可以从其他 EV 亚型中识别 MBV 的特定蛋白质标记。在这里，我们从骨髓间充质干细胞 (MSC) 片中分离出 MBV 和液体 EV，并定义了这些 EV 之间大小、蛋白质含量和 zeta 电位的差异。我们还发现，与液体电动汽车相比，MBV 更小，每个颗粒含有更少的蛋白质，并且具有更低的 zeta 电位。有趣的是，与液体 EV 相比，MBV 还包含独特的四跨膜蛋白谱，MBV 含有更多的 CD63，而几乎不含 CD81。最后，我们定义 CD63、LAMP1、ALIX 和 ITGB1 及其丰度可能是专门用于从液体 EV 中识别 MSC MBV 的标记，并且我们进一步利用免疫标记 MSC 表的受激发射损耗 (STED) 显微镜来原位可视化这些 EV 标记。我们的研究为 MBV 与液体电动汽车之间的特征差异铺平了道路，并揭示了电动汽车和 ECM 生产之间的潜在联系。
+
+英文摘要：Matrix-bound nanovesicles (MBVs) are a type of small extracellular vesicle (EV) embedded in the extracellular matrix (ECM) throughout the body. MBVs have been previously isolated from various tissues and in vitro-cultured cell sheets, demonstrating remarkable attributes in regenerative medicine. However, differences between MBVs and conditioned culture medium-derived EVs (liquid-EVs) have yet to be characterized, and the field currently lacks specific protein markers that can identify MBVs from other EV subtypes. Here, we isolate MBVs and liquid-EVs from bone marrow mesenchymal stem cell (MSC) sheets and define differences in size, protein content and zeta potential between these EVs. We also find that MBVs are smaller, contain less protein per particle, and possess lower zeta potential than liquid-EVs. Interestingly, MBVs also comprise a distinct tetraspanin profile compared to liquid-EVs, with MBVs containing more CD63 and little to no CD81. Finally, we define that CD63, LAMP1, ALIX and ITGB1 and their abundance, may be markers specifically used to identify MSC MBVs from liquid-EVs, and we further leverage stimulated emission depletion (STED) microscopy of immunolabeled MSC sheets to visualize these EV markers in situ. Our study paves the way for the characteristic differentiation between MBVs from liquid-EVs and reveals a potential connection between EV and ECM production.
+
+## 6. Plekha7 促进视网膜组织并抑制炎症和光感受器损失。
 
 - 英文题目：Plekha7 promotes retina organization and inhibits inflammation and photoreceptor loss.
 - 主题：小胶质细胞与 TREM2
@@ -101,7 +120,7 @@
 
 英文摘要：Plekha7 associates with p120 catenin and localizes at apical cell-cell junctions, where it has been implicated in junction stabilization. However, its in vivo function and underlying mechanisms of action remain unclear. Here, we show that constitutive Plekha7 loss in mice disrupts retinal organization, reduces retinal thickness, and induces retinal pigment epithelium nuclear layer multinucleation, microglia infiltration, and photoreceptor loss. Plekha7 deficiency reduces the accumulation of cadherin-catenin complexes at apical junctions without altering overall cadherin levels, indicating a defect in junctional maintenance. Mechanistically, PLEKHA7 regulates cadherin trafficking by limiting levels of endocytosed E-cadherin, thereby maintaining junctional cadherin pools. Notably, these effects are largely independent of p120 catenin. In addition, further Plekha7 roles in the regulation of centrosome, cilia, microtubule dynamics, and cytokinesis likely contribute to the phenotypic changes induced by Plekha7 knockout. These findings support a role for Plekha7 in cadherin trafficking and epithelial organization with potential relevance to retinal disease.
 
-## 6. 除了危重疾病的生存之外：以患者为中心的结果、生存-发病悖论和护理人员负担：全面审查。
+## 7. 除了危重疾病的生存之外：以患者为中心的结果、生存-发病悖论和护理人员负担：全面审查。
 
 - 英文题目：Beyond survival in critical illness: patient-centred outcomes, the survival-morbidity paradox and caregiver burden: a comprehensive review.
 - 主题：创伤性脑损伤
@@ -120,7 +139,7 @@
 
 英文摘要：INTRODUCTION: Advances in critical care have reduced intensive care unit (ICU) mortality, but improved survival has not consistently translated into meaningful long-term recovery. This "survival-morbidity paradox" highlights the need to consider patient-centred outcomes beyond survival. METHODS: This narrative review used a structured search of PubMed/MEDLINE from database inception to 20 March 2026, supplemented by reference-list screening. Relevant original studies, systematic reviews, and narrative reviews were selected and synthesised thematically. RESULTS: Post-intensive care syndrome (PICS) encompasses persistent physical, cognitive, and psychological impairments following critical illness. ICU-acquired weakness may lead to prolonged disability and loss of independence, while cognitive deficits associated with delirium and neuroinflammation may persist for years. Anxiety, depression, and post-traumatic stress disorder can further compromise quality of life. The burden also extends to families and caregivers through post-intensive care syndrome-family (PICS-F), encompassing psychological, social, and financial challenges. Patient-centred outcomes include functional status, quality of life, independence, and societal reintegration. Early rehabilitation, ICU follow-up clinics, family-centred care, psychological support, and digital health strategies offer potential approaches to improving recovery, although evidence of benefit varies. CONCLUSION: The survival-morbidity paradox calls for a broader definition of success in critical care. Integrating multidimensional, longitudinal outcomes and patient- and family-centred support into clinical care and research may help bridge the gap between survival and meaningful recovery. Survival after intensive care does not always mean full recovery. Post-intensive care syndrome (PICS) can cause lasting physical, cognitive, and psychological problems, while families may also experience significant burdens. This review highlights the need to assess recovery beyond survival and discusses patient-centred outcomes and strategies to improve long-term recovery.
 
-## 7. 中度至重度创伤性脑损伤中多方受众设计的多模态信号：口语、手势和眼神的不同模式。
+## 8. 中度至重度创伤性脑损伤中多方受众设计的多模态信号：口语、手势和眼神的不同模式。
 
 - 英文题目：Multimodal signals of multiparty audience design in moderate-severe traumatic brain injury: Divergent patterns in spoken language, gesture, and eye gaze.
 - 主题：创伤性脑损伤
@@ -139,7 +158,7 @@
 
 英文摘要：BACKGROUND: Multiparty communication challenges speakers to adjust their messages for multiple addressees with varying knowledge levels. Such studies of multiparty audience design in both typical and clinical populations have narrowly focused on spoken language only. In the current study, we extend this analysis to examine how speakers with and without TBI adjust their gesture and eye gaze behaviors for multiparty audience design. METHOD: 30 adults with moderate-severe TBI and 30 non-injured participants played a referential communication game with two Matchers. In the Sorting phase, they described abstract images repeatedly across four rounds. In a subsequent Test phase, participants described the images again to groups of two Matchers who were either both knowledgeable, both naïve, or mixed. We used video-based motion tracking to quantify adjustments in gesture form kinematics for groups of listeners with different levels of knowledge and manually annotated gaze events toward Matchers. RESULTS: Non-injured participants demonstrated a coordinated effort for multiparty audience design across modalities, maximizing the informativeness of their spoken and gestural descriptions and using gaze to monitor understanding in naïve and mixed group conditions. In contrast, despite showing reduced spoken language adjustment, participants with TBI showed preserved adjustment of kinematic features of gesture form and appropriately allocated gaze to naïve Matchers, signaling awareness of partner-specific knowledge representations. Participants with TBI produced gestures at significantly higher rates than non-injured peers. CONCLUSIONS: The results highlight the importance of a multimodal approach to studying cognitive-communication disorders and new insights into cognitive mechanisms underlying disruptions to multiparty audience design.
 
-## 8. PRMT5 允许 AARS1 依赖性组蛋白乳酰化作用放大神经病理性疼痛中的小胶质细胞糖酵解重编程。
+## 9. PRMT5 允许 AARS1 依赖性组蛋白乳酰化作用放大神经病理性疼痛中的小胶质细胞糖酵解重编程。
 
 - 英文题目：PRMT5 licenses AARS1-dependent histone lactylation to amplify microglial glycolytic reprogramming in neuropathic pain.
 - 主题：小胶质细胞与 TREM2
@@ -158,43 +177,24 @@
 
 英文摘要：Neuropathic pain involves persistent metabolic and transcriptional remodeling in spinal microglia, but the mechanisms linking these processes remain unclear. Time-resolved single-cell RNA sequencing after chronic constriction injury identified increased PRMT5 expression in glycolysis-enriched activated microglia. Microglia-specific Prmt5 deletion or pharmacological inhibition reduced glycolytic remodeling and pain hypersensitivity. Mechanistically, PRMT5 associated with alanyl-tRNA synthetase 1 (AARS1), promoted AARS1-associated symmetric dimethylation and nuclear accumulation, and supported AARS1-dependent H3K18la and H4K12la. Disrupting AARS1 nuclear localization impaired histone lactylation and glycolytic responses. The pathway was validated in primary microglia, spinal microglia, and female mice. Chromatin profiling linked injury-associated histone lactylation to glycolytic gene programs. Finally, biomimetic siPRMT5 nanoparticles preferentially reduced PRMT5 in spinal microglia and alleviated pain hypersensitivity. These findings identify a PRMT5-AARS1-histone lactylation pathway that reinforces microglial glycolytic reprogramming and represents a potential therapeutic target for neuropathic pain.
 
-## 9. 甲基转移酶 METTL14 通过稳定 LCN2 介导细胞凋亡和铁死亡，加剧脑缺血再灌注损伤。
+## 10. 神经胶质瘤中的 RNA m6A 修饰：机制和治疗意义。
 
-- 英文题目：Methyl transferase METTL14 mediates apoptosis and ferroptosis by stabilizing LCN2 to exacerbate cerebral ischemia-reperfusion injury.
+- 英文题目：RNA m6A Modifications in Glioma: mechanisms and therapeutic implications.
 - 主题：创伤性脑损伤
 - 来源：PubMed
-- 期刊/平台：Brain research
-- 影响因子：2.6
-- 分区：JCR Q3 / CAS 4区
+- 期刊/平台：The International journal of neuroscience
+- 影响因子：1.5
+- 分区：JCR Q4 / CAS 4区
 - 指标来源：2025 CAS/JCR user table
-- 日期：2026-11-27
+- 日期：2026-11-29
 - 分数：65
-- PMID：43103726
-- DOI：10.1016/j.brainres.2026.150671
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43103726/
+- PMID：43107507
+- DOI：10.1080/00207454.2026.2772847
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43107507/
 
-中文摘要：背景：脑缺血再灌注损伤（CIRI）是中风等神经系统疾病的关键病理生理过程。尽管脂质运载蛋白 2 (LCN2) 在调节神经炎症中发挥作用，但其在 CIRI 中的机制仍有待充分阐明。方法：采用生物信息学分析（基因表达综合（GEO））筛选差异表达基因（DEG）。通过蛋白质印迹和定量实时 PCR (qRT-PCR) 评估蛋白质和 mRNA 表达水平。进行功能测定（JC-1线粒体膜电位检测、脂质活性氧（ROS）、超氧化物歧化酶（SOD）、丙二醛（MDA）、Fe2+和体内动物模型）和机制研究（甲基化RNA免疫沉淀（MeRIP）、RNA结合蛋白免疫沉淀（RIP）和mRNA稳定性测定）来阐明甲基转移酶样蛋白14（METTL14）/LCN2轴。结果：生物信息学分析确定LCN2为CIRI高表达的核心基因。在氧糖剥夺/再灌注 (OGD/R) 模型中，LCN2 的敲除降低了 JC-1 单体比例，恢复了 BCL-2 表达，抑制了 BAX 表达，降低了 ROS 水平，增强了 SOD 活性，降低了 MDA 和 Fe2+ 水平，上调了 GPX4，下调了 PEBP1。 METTL14 依赖性 m6A 修饰增强了 LCN2 表达。在救援实验中，LCN2 过度表达消除了 METTL14 沉默对 CIRI 的神经保护作用。此外，体内实验表明 LCN2 沉默可提供针对 CIRI 的保护。结论：METTL14 介导的 LCN2 上调可驱动细胞凋亡和铁死亡，从而促进 CIRI，凸显其作为治疗靶点的潜力。
+中文摘要：RNA m6A甲基化修饰作为表观遗传学的重要组成部分，在肿瘤中发挥着关键的调控作用。 RNA m6A修饰的变化可以通过影响癌基因或抑癌基因的RNA代谢来驱动肿瘤的发生、进展、耐药性和免疫反应。同时，RNA m6A修饰通过影响神经发生、突触可塑性和神经炎症，在神经系统疾病的发生、发展和治疗中发挥着特殊的作用。胶质瘤是起源于中枢神经系统胶质细胞的原发性脑肿瘤，是最常见的颅内恶性肿瘤之一。这篇综述系统地研究了 m6A RNA 甲基化在神经胶质瘤中的功能及其调节途径。通过这样做，它试图产生新的视角，并强调在后续研究和临床转化中值得关注的潜在治疗目标。
 
-英文摘要：BACKGROUND: Cerebral ischemia-reperfusion injury (CIRI) is a key pathophysiological process in neurological disorders such as stroke. Although lipocalin 2 (LCN2) plays a role in regulating neuroinflammation, its mechanism in CIRI remains to be fully elucidated. METHODS: Bioinformatics analysis (Gene Expression Omnibus (GEO)) was used to screen differentially expressed genes (DEGs). Protein and mRNA expression levels were assessed by western blot and quantitative real-time PCR (qRT-PCR). Functional assays (JC-1 mitochondrial membrane potential detection, lipid reactive oxygen species (ROS), superoxide dismutase (SOD), malondialdehyde (MDA), Fe2+, and in vivo animal models) and mechanism studies (methylated RNA immunoprecipitation (MeRIP), RNA-binding protein immunoprecipitation (RIP), and mRNA stability assays) were performed to elucidate the methyltransferase-like protein 14 (METTL14)/LCN2 axis. RESULTS: Bioinformatics analysis identified LCN2 as a core gene that was highly expressed in CIRI. Knockdown of LCN2 reduced the JC-1 monomer ratio, restored BCL-2 expression, suppressed BAX expression, lowered ROS levels, enhanced SOD activity, decreased MDA and Fe2+ levels, upregulated GPX4, and downregulated PEBP1 in the oxygen-glucose deprivation/reperfusion (OGD/R) model. METTL14-dependent m6A modification enhanced LCN2 expression. In rescue experiments, LCN2 overexpression abolished the neuroprotective effect of METTL14 silencing against CIRI. Furthermore, in vivo experiments demonstrated that LCN2 silencing conferred protection against CIRI. CONCLUSION: METTL14-mediated upregulation of LCN2 drives apoptosis and ferroptosis, thereby promoting CIRI, highlighting its potential as a therapeutic target.
-
-## 10. 类淋巴-脑膜-淋巴轴：中枢神经系统免疫监视、耐受和防御的综合框架。
-
-- 英文题目：The glymphatic-meningeal-lymphatic axis: an integrated framework for CNS immune surveillance, tolerance, and defense.
-- 主题：创伤性脑损伤
-- 来源：PubMed
-- 期刊/平台：Neuroscience
-- 影响因子：2.8
-- 分区：JCR Q3 / CAS 4区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-11-27
-- 分数：65
-- PMID：43103622
-- DOI：10.1016/j.neuroscience.2026.11.048
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43103622/
-
-中文摘要：中枢神经系统 (CNS) 边界的液体运输有助于溶质清除以及与周围免疫系统的沟通。越来越多的证据表明类淋巴交换、脑膜免疫活动和淋巴引流之间存在联系，但它们相互作用的免疫后果仍不完全清楚。在这里，我们回顾了类淋巴-脑膜-淋巴（GML）轴的解剖和功能组织，重点关注其在免疫监视、耐受和防御中的作用。我们研究神经元活动、血管动力学和星形细胞组织如何调节脑脊液-间质液交换，以及脑膜抗原处理和淋巴流出如何将运输与免疫反应联系起来。实验结果表明，这些过程可以支持受限制的自身抗原识别和保护性免疫，而它们的破坏或炎症重塑可能导致持续的神经炎症和神经损伤。我们还讨论了这些变化中涉及的神经胶质和代谢机制，并比较了神经退行性疾病、急性脑损伤、自身免疫和颅内肿瘤的证据。在这些条件下，引流的后果取决于运输的物质、接收的免疫生态位和疾病阶段。尽管跨室机制和临床适用性需要进一步验证，但这种背景依赖性为药理学和非药理学干预措施的评估提供了信息。将转运与免疫调节相结合，为隔室和阶段特异性干预提供了理论基础，而不是不加区别地增强引流。
-
-英文摘要：Fluid transport at the borders of the central nervous system (CNS) contributes to both solute clearance and communication with the peripheral immune system. Growing evidence links glymphatic exchange, meningeal immune activity, and lymphatic drainage, yet the immune consequences of their interactions remain incompletely understood. Here, we review the anatomical and functional organization of the glymphatic-meningeal-lymphatic (GML) axis, focusing on its roles in immune surveillance, tolerance, and defense. We examine how neuronal activity, vascular dynamics, and astrocytic organization regulate cerebrospinal fluid-interstitial fluid exchange, and how meningeal antigen handling and lymphatic outflow connect transport to immune responses. Experimental findings suggest that these processes can support restrained self-antigen recognition and protective immunity, while their disruption or inflammatory remodeling may contribute to persistent neuroinflammation and neural injury. We also discuss glial and metabolic mechanisms implicated in these changes and compare evidence from neurodegenerative disorders, acute brain injury, autoimmunity, and intracranial tumors. Across these conditions, the consequences of drainage depend on the material transported, the receiving immune niche, and disease stage. This context dependence informs the evaluation of pharmacological and non-pharmacological interventions, although cross-compartment mechanisms and clinical applicability require further validation. Integrating transport with immune regulation provides a rationale for compartment- and stage-specific intervention rather than indiscriminate enhancement of drainage.
+英文摘要：RNA m6A methylation modification, as an important component of epigenetics, plays a key regulatory role in tumors. Changes in RNA m6A modification can drive tumor occurrence, progression, drug resistance, and immune response by affecting RNA metabolism of oncogenes or tumor suppressor genes. Meanwhile, RNA m6A modification plays a special role in the occurrence, development, and treatment of neurological diseases by affecting neurogenesis, synaptic plasticity, and neuroinflammation. Glioma is a primary brain tumor originating from glial cells in the central nervous system, and is one of the most common types of intracranial malignant tumors. This review examines, in a systematic manner, how m6A RNA methylation functions in gliomas and the pathways that regulate it. By doing so, it seeks to generate fresh perspectives and highlight potential targets for therapy that merit attention in subsequent investigations and clinical translation.
 
 # 顶刊神经科学
 
@@ -352,7 +352,26 @@
 
 # 全球热点话题｜学术界值得关注
 
-## 1. STR²-15 的开发和验证：评估师生关系与牙科学生压力相关性的调查问卷。
+## 1. 诱导多能干细胞衍生的宫颈腺癌模型的空间和单细胞多组学分析相结合。
+
+- 英文题目：Integrating spatial and single-cell multi-omics analysis of induced pluripotent stem cell-derived cervical adenocarcinoma model.
+- 主题：全球学术热点
+- 来源：PubMed
+- 期刊/平台：iScience
+- 影响因子：4.1
+- 分区：JCR Q1 / CAS 2区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-22
+- 分数：67
+- PMID：43106762
+- DOI：10.1016/j.isci.2026.118010
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43106762/
+
+中文摘要：人乳头瘤病毒 18 (HPV18) 优先感染宫颈干细胞样细胞，与腺癌密切相关。然而，由于缺乏合适的实验模型，分化为宫颈腺癌的机制仍不清楚。我们的目的是建立一个基于 iRC 的模型，并在 HPV18 E6/E7 表达的背景下表征与腺癌样分化相关的分子和细胞特征。将 HPV18 E6/E7 引入诱导储备细胞样细胞 (iRC) 中以生成肿瘤模型。空间转录组学和单细胞多组学分析整合了组织学和分子数据。一种独特的成分（Gland_A）表现出宫颈腺癌的形态学和免疫组织化学特征，并在 iRC-18 肿瘤中被有效诱导。 Gland_A 显示染色质可及性增加，FOXA1、FOXA2 和 ALDH1A1 表达升高。临床样本证实 HPV 相关腺癌中存在 ALDH1A1 富集。该模型概括了与 HPV18 E6/E7 表达相关的关键腺癌样特征，并为研究宫颈腺癌分化提供了补充实验系统。
+
+英文摘要：Human papillomavirus 18 (HPV18) preferentially infects cervical stem cell-like cells and is strongly associated with adenocarcinoma. However, the mechanisms underlying differentiation into cervical adenocarcinoma remain unclear due to the lack of appropriate experimental models. We aimed to establish an iRC-based model and characterize molecular and cellular features associated with adenocarcinoma-like differentiation in the context of HPV18 E6/E7 expression. HPV18 E6/E7 were introduced into induced reserve cell-like cells (iRCs) to generate tumor models. Spatial transcriptomics and single-cell multi-omics analyses integrated histological and molecular data. A distinct component (Gland_A) exhibited morphological and immunohistochemical features of cervical adenocarcinoma and was efficiently induced in iRC-18 tumors. Gland_A showed increased chromatin accessibility and elevated expression of FOXA1, FOXA2, and ALDH1A1. Clinical samples confirmed enrichment of ALDH1A1 in HPV-associated adenocarcinomas. This model recapitulates key adenocarcinoma-like features associated with HPV18 E6/E7 expression and provides a complementary experimental system for investigating cervical adenocarcinoma differentiation.
+
+## 2. STR²-15 的开发和验证：评估师生关系与牙科学生压力相关性的调查问卷。
 
 - 英文题目：Development and Validation of the STR²-15: A Questionnaire Assessing the Relevance of the Student-Teacher Relationship for Stress in Dental Students.
 - 主题：全球学术热点
@@ -371,7 +390,7 @@
 
 英文摘要：BACKGROUND: The student-teacher relationship (STR) is an important, but understudied aspect of higher education. Especially in the study of dentistry there is a particularly close working relationship between students and teachers, which can influence experienced stress. The aim of this study was to develop and initially validate a new questionnaire to quantify the relevance of the STR in context of stress. METHODS: The STR2-15 has been newly designed to measure the relevance of STR for experienced stress during dental studies. A total of 81 clinical students completed the STR2-15 and Visual analog scale (VAS; used as a reference for preliminary validity) at three time points: t0 (baseline), t1 (after one hour) and t2 (after one week) to evaluate reliability. 60 preclinical students completed the STR2-15 and VAS once to compare their perspective with clinical students. RESULTS: Internal consistency was high (Cronbach's α > 0.8) at all three time points with the highest value at t2. There was a significant correlation between the sum score of STR2-15 and all VAS values examined (p < 0.01). The overall STR2-15 values in the clinical cohort were significantly higher than in the preclinical cohort (p < 0.01). CONCLUSION: The STR²-15 showed good internal consistency and preliminary evidence of validity. It may serve as a tool to assess the relevance of STR in context of stress and well-being. Further validation in multicenter samples is needed to draw meaningful conclusions.
 
-## 2. 医学院第一年动机和弹性的变化：一项两队列研究。
+## 3. 医学院第一年动机和弹性的变化：一项两队列研究。
 
 - 英文题目：Changes in Motivation and Resilience in the First Year of Medical School: A Two-Cohort Study.
 - 主题：全球学术热点
@@ -390,7 +409,7 @@
 
 英文摘要：Motivation and resilience are central to how medical students adapt to the demands of training, yet little is known about how these experiences change during the first year or how they may differ across cohorts exposed to different curricular environments. This study examined two consecutive first-year medical student cohorts using longitudinal measures of motivation and resilience together with open-ended student responses. Students completed the Academic Motivation Scale and Brief Resilience Scale at orientation and at the end of Year 1. Although baseline resilience did not differ significantly between cohorts, their trajectories diverged over the year (Time × Cohort: F(1,144) = 12.34, p<.001, ηp²=0.079). Resilience declined in the Class of 2027 (3.65 to 3.46, p=.003) but remained stable in the Class of 2028 (3.79 to 3.86, p=.122). Intrinsic motivation remained relatively stable in both cohorts, while extrinsic motivation increased. Open-ended responses showed that students in both cohorts experienced workload, fatigue, performance pressure, and periods of reduced motivation. The more notable difference was how students described adapting to these challenges: the later cohort more often described recovery after stress, renewed motivation following rest, and support from peers and the learning environment. Taken together, these findings suggest that resilience during the first year of medical school may be shaped not simply by the presence of stress, but by how students are supported in recovering from and adapting to it.
 
-## 3. 策略性地使用点对点进行有组织的补救辅导（支持）。回顾性分析。
+## 4. 策略性地使用点对点进行有组织的补救辅导（支持）。回顾性分析。
 
 - 英文题目：Strategic Use of Peer-to-Peer for Organised Remediation Tutoring (SUPPORT). A Retrospective Analysis.
 - 主题：全球学术热点
@@ -409,7 +428,7 @@
 
 英文摘要：PURPOSE: To evaluate examination outcomes and student experiences associated with a peer-to-peer remediation programme for undergraduate medical students with substantial academic delay. METHODS: A retrospective cohort study with an embedded qualitative survey evaluation was conducted. Medical students with at least one but less than two years of study delay were invited to join a voluntary peer-to-peer remediation programme. Examination pass rates after one academic quarter were compared between participants and non-participants using Pearson's chi-square test. Relative risks (RRs) with 95% confidence intervals (CIs) were calculated. Participants of the programme were invited to complete an evaluation survey containing free-text questions, which were analysed qualitatively. RESULTS: A total of 69 eligible students were included in the study, all of whom were offered participation in the programme; 39 chose to join the programme (participants) and 30 did not (non-participants). Examination outcomes were available for all students. Participants had a higher pass rate than non-participants (20/39 [51.3%] vs. 8/30 [26.7%]; RR = 1.92, 95% CI 1.03-3.85; p = 0.040). A total of 23 participants completed the survey. The analysis revealed four key themes: perceived effectiveness and educational value; recognition, support, and psychological safety; need for broader and earlier implementation and organisation and logistics. CONCLUSION: Participation in the remediation programme was associated with a higher examination pass rate and positive educational, motivational, social, and emotional experiences. Earlier identification of struggling students and broader access to structured peer support may strengthen such programmes. Larger prospective studies with longer follow-up are needed to confirm these findings.
 
-## 4. 重新启动免疫力：干细胞疗法如何改写自身免疫性甲状腺疾病的未来。
+## 5. 重新启动免疫力：干细胞疗法如何改写自身免疫性甲状腺疾病的未来。
 
 - 英文题目：Rebooting immunity: how stem cell therapy is rewriting the future of autoimmune thyroid disease.
 - 主题：全球学术热点
@@ -428,7 +447,45 @@
 
 英文摘要：Autoimmune thyroid diseases (AITDs), including Hashimoto's thyroiditis and Graves' disease, are the most prevalent organ-specific autoimmune disorders worldwide. Current management remains symptomatic rather than curative, often necessitating lifelong therapy. This narrative review integrates AITD-specific human and preclinical evidence on stem cell-based interventions-including mesenchymal stromal cells (MSCs), hematopoietic stem cell transplantation (HSCT), induced pluripotent stem cell (iPSC)-based approaches, and extracellular vesicles (EVs)-across Hashimoto's thyroiditis, Graves' disease, and Graves' orbitopathy. The review explicitly distinguishes AITD-specific human evidence, AITD-specific preclinical evidence, and evidence extrapolated from other autoimmune or regenerative conditions, while emphasizing translational barriers such as product heterogeneity, potency assessment, patient selection, durability of response, and the limited availability of randomized trials. Preclinical studies show these approaches expand regulatory T cells, suppress pathogenic T helper responses, modulate B cells, and reduce thyroid or orbital fibrosis. Preliminary clinical observations from small, uncontrolled series suggest reductions in autoantibody levels and improved disease activity with acceptable short-term safety, though data remain unconfirmed by randomized trials. Key challenges include inconsistent efficacy, variable product quality, limited durability data, and absent standardized protocols. In conclusion, stem cell therapy may shift AITD treatment from symptom control toward restoring immune tolerance, but rigorous translational research is essential to bridge the gap between experimental promise and clinical application.
 
-## 5. 一种精确产生醋酸盐的益生菌可以改变 APOE4 症状前小鼠的大脑代谢、减少神经炎症并改变大脑基因表达。
+## 6. 多模式深度学习用于肺炎相关脓毒症影像亚型的风险分层。
+
+- 英文题目：Multimodal deep learning for risk stratification of imaging subtypes in pneumonia-associated sepsis.
+- 主题：全球学术热点
+- 来源：PubMed
+- 期刊/平台：iScience
+- 影响因子：4.1
+- 分区：JCR Q1 / CAS 2区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-22
+- 分数：65
+- PMID：43106892
+- DOI：10.1016/j.isci.2026.118304
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43106892/
+
+中文摘要：肺炎相关脓毒症在肺损伤和临床结果方面表现出显着的异质性。我们分析了 1,088 名患者的回顾性多中心队列和 94 名患者的下一代测序 (NGS) 亚组，以评估肺部放射组学表型、宿主身体成分和报告的下呼吸道病原体概况。 ComBat 协调后，使用主成分分析和 K 均值聚类在内部训练队列中得出四种成像亚型，并将其转移到验证队列和 NGS 亚组。在调整分析中，这些亚型表现出不同的临床结果模式以及与身体成分和炎症指标的特定关联。 NGS 报告得出的病原体概况研究结果仍然是探索性的，在错误发现率 (FDR) 校正后没有病原体水平差异。与选定的传统模型相比，集成临床实验室、放射组学和身体成分特征的多模态转换器在接受者操作特征曲线（AUC）下显示出数值上更高的外部验证面积。这些发现为肺炎相关脓毒症的临床可解释风险分层提供了跨尺度框架。
+
+英文摘要：Pneumonia-associated sepsis shows substantial heterogeneity in lung injury and clinical outcomes. We analyzed a retrospective multicenter cohort of 1,088 patients and a next-generation sequencing (NGS) subgroup of 94 patients to evaluate pulmonary radiomic phenotypes, host body composition, and reported lower respiratory tract pathogen profiles. After ComBat harmonization, principal component analysis and K-means clustering were used to derive four imaging subtypes in the internal training cohort, which were transferred to validation cohorts and NGS subgroup. The subtypes showed distinct clinical outcome patterns and selected associations with body-composition and inflammatory measures in adjusted analyses. NGS report-derived pathogen-profile findings remained exploratory, with no pathogen-level differences surviving false discovery rate (FDR) correction. A multimodal transformer integrating clinical-laboratory, radiomic, and body-composition features showed numerically higher external-validation area under the receiver operating characteristic curves (AUCs) than selected conventional models. These findings provide a cross-scale framework for clinically interpretable risk stratification in pneumonia-associated sepsis.
+
+## 7. 局部晚期食管癌新辅助化疗和食管切除术后辅助免疫治疗的长期生存。
+
+- 英文题目：Long term survival with adjuvant immunotherapy after neoadjuvant chemoimmunotherapy and esophagectomy in locally advanced ESCC.
+- 主题：全球学术热点
+- 来源：PubMed
+- 期刊/平台：iScience
+- 影响因子：4.1
+- 分区：JCR Q1 / CAS 2区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-22
+- 分数：65
+- PMID：43106771
+- DOI：10.1016/j.isci.2026.118247
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43106771/
+
+中文摘要：术后辅助免疫治疗（aIT）代表了局部晚期食管鳞状细胞癌（LA-ESCC）的一种策略，采用新辅助化学免疫疗法（nCIT）治疗，然后进行食管切除术。该多中心回顾性队列纳入了 418 名接受 nCIT 治疗并随后接受食管切除术的中国 LA-ESCC 患者，分为 aIT 组和监测组。我们通过 1:1 倾向评分匹配 (PSM) 平衡基线混杂因素，并分析总生存期 (OS) 和无事件生存期 (EFS)。中位随访时间为 48.7 个月，aIT 与匹配患者较高的 4 年 OS 相关（78.21% vs. 65.20%，HR = 0.571，p = 0.012），而 EFS（64.45% vs. 59.46%，HR = 0.735，p = 0.114）没有显示组间差异。观察到的 OS 与 aIT 的关联仅限于没有重大病理反应（非 MPR）的患者。在这个回顾性队列中，术后 aIT 与较长的总生存期相关，特别是在 nCIT 后的非 MPR LA-ESCC 患者中。
+
+英文摘要：Postoperative adjuvant immunotherapy (aIT) represents a strategy for locally advanced esophageal squamous cell carcinoma (LA-ESCC) treated with neoadjuvant chemoimmunotherapy (nCIT) followed by esophagectomy. This multicenter retrospective cohort enrolled 418 Chinese LA-ESCC patients treated with nCIT followed by esophagectomy, split into aIT and surveillance groups. We balanced baseline confounders via 1:1 propensity score matching (PSM) and analyzed overall survival (OS) and event-free survival (EFS). With a median 48.7-month follow-up, aIT was associated with higher 4-year OS among matched patients (78.21% vs. 65.20%, HR = 0.571, p = 0.012), while EFS (64.45% vs. 59.46%, HR = 0.735, p = 0.114) showed no intergroup difference. The observed OS association with aIT was limited to patients without major pathological response (non-MPR). In this retrospective cohort, postoperative aIT was associated with longer overall survival specifically among non-MPR LA-ESCC patients following nCIT.
+
+## 8. 一种精确产生醋酸盐的益生菌可以改变 APOE4 症状前小鼠的大脑代谢、减少神经炎症并改变大脑基因表达。
 
 - 英文题目：A precision acetate-producing probiotic alters brain metabolism, reduces neuroinflammation, and modifies brain gene expression in pre-symptomatic APOE4 mice.
 - 主题：全球学术热点
@@ -447,85 +504,9 @@
 
 英文摘要：The apolipoprotein E4 (APOE4) allele is the strongest genetic risk factor for late-onset Alzheimer's disease (AD) and is associated with early cerebral metabolic dysfunction and gut microbial dysbiosis, particularly depletion of acetate-producing bacteria. Here, we first demonstrated reduced acetate utilization and astrocytic oxidative metabolism in 7-8-month-old APOE4 mice compared with APOE3 mice, with statistically significant deficits observed in females. Building on these findings, we evaluated a precision probiotic intervention using the acetate-producing strain Bifidobacterium animalis subsp. lactis ATCC 27536. Treatment began at 3 months of age, before significant brain metabolic deficits emerged, to assess its effects on brain metabolism and neuroinflammation in APOE4 mice. We found that the probiotic supplementation enriched B. animalis and other carbohydrate-fermenting taxa and altered brain metabolite profiles consistent with changes in energy metabolism, with TCA-associated changes particularly evident in females. It also reduced microglial reactivity and, in exploratory spatial transcriptomic analyzes, was associated with transcriptional changes in excitatory and inhibitory neurons within hippocampal and prefrontal cortical circuits. Together, these findings identify early astrocytic metabolic dysfunction as a hallmark of APOE4 and demonstrate that precision probiotics can alter host metabolism and neuroimmune homeostasis, supporting further investigation of this pathway in APOE4 carriers. This work highlights the gut-derived acetate pathway as a candidate mechanism and supports precision microbiome interventions to protect against brain metabolic vulnerability and reduce AD risk in asymptomatic APOE4 carriers.
 
-## 6. 正常小鼠早期眼睛发育的单细胞转录组分析以及 Pax6 在晶状体和嗅基板形成中的作用。
-
-- 英文题目：Single-cell transcriptomic analysis of normal mouse early eye development and role of Pax6 in the formation of lens and olfactory placodes.
-- 主题：全球学术热点
-- 来源：PubMed
-- 期刊/平台：iScience
-- 影响因子：4.1
-- 分区：JCR Q1 / CAS 2区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-22
-- 分数：57
-- PMID：43105808
-- DOI：10.1016/j.isci.2026.118236
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43105808/
-
-中文摘要：双侧眼原基是在原肠胚形成晚期-器官发生早期形成的。在 E9.5 小鼠胚胎中，这些结构由外胚层衍生的晶状体基板、神经外胚层衍生的视神经泡和眼周间充质 (POM) 组成。在这里，我们提出了 E8.5-E9.5-E10.5 眼胚胎发生的单细胞转录组分析 (scRNA-seq)，以定义产生晶状体、嗅觉和腺垂体基板、多能视网膜祖细胞 (RPC)、早期视网膜色素上皮 (RPE) 和视柄的细胞命运决定机制。 E9.5 Pax6 -/- 胚胎缺乏晶状体和嗅觉基板，显示编码细胞粘附分子（CAM）和参与细胞间通讯的其他蛋白质的基因严重失调。这些研究首次揭示了早期小鼠眼睛形态发生的关键轨迹，并鉴定了参与细胞分选事件以生成个体晶状体和嗅觉基板的 CAM。这些数据为开发早期器官发生的综合模型和其他突变模型中异常眼睛发育的研究提供了资源。
-
-英文摘要：The bilateral ocular primordia are formed during late gastrulation-early organogenesis. In E9.5 mouse embryos, these structures are comprised from the ectoderm-derived lens placodes, neuroectoderm-derived optic vesicles, and periocular mesenchyme (POM). Here, we present single cell transcriptomic analysis (scRNA-seq) of E8.5-E9.5-E10.5 eye embryogenesis to define mechanisms of cell fate decisions that generate lens, olfactory and adenohypophyseal placodes, multipotent retinal progenitor cells (RPCs), early retinal pigment epithelium (RPE), and the optic stalk. The E9.5 Pax6 -/- embryos, lacking both lens and olfactory placodes, show major dysregulation of genes encoding cell adhesion molecules (CAMs) and other proteins involved in cell-cell communications. These studies reveal for the first time the critical trajectories underlying early mouse eye morphogenesis and identify CAMs involved in cell sorting events to generate individual lens and olfactory placodes. These data provide a resource to develop comprehensive models of early organogenesis and studies of abnormal eye development in other mutant models.
-
-## 7. 跨治疗阶段的单细胞分析能够精确靶向治疗耐药的神经母细胞瘤。
-
-- 英文题目：Single-cell profiling across treatment stages enables precision targeting of therapy-resistant neuroblastoma.
-- 主题：全球学术热点
-- 来源：PubMed
-- 期刊/平台：iScience
-- 影响因子：4.1
-- 分区：JCR Q1 / CAS 2区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-22
-- 分数：57
-- PMID：43105716
-- DOI：10.1016/j.isci.2026.118092
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43105716/
-
-中文摘要：治疗期间可能会出现少量耐药细胞群，并导致神经母细胞瘤复发，但定义这些细胞的方法仍然有限。我们从 10 名患有高危疾病的儿童中在诊断 (Dx)、化疗后 (Rx) 和复发 (Rel) 时收集的肿瘤生成了纵向单细胞转录组。在 26 个样本（152,366 个细胞）中，我们鉴定出了 80,678 个恶性交感肿瘤细胞。患者特异性假时间和轨迹分析揭示了与耐药相关的转录程序，包括 Stathmin 1 (STMN1) 和 Aly/REF 输出因子 (ALYREF) 的上调。功能性敲低使神经母细胞瘤细胞对化疗敏感。通路分析发现 Hedgehog 信号传导是药物耐受性的反复驱动因素，可能由肿瘤相关雪旺细胞介导。该途径的药理学抑制可恢复体外和体内化疗敏感性。治疗后的肿瘤还显示出促炎蛋白聚糖丝甘氨酸（SRGN）的富集，突出了潜在的治疗相关生物标志物。总之，这些发现表明，纵向单细胞分析可以揭示神经母细胞瘤中患者特异性的耐药机制和可操作的治疗漏洞。
-
-英文摘要：Minor drug-resistant cell populations can emerge during therapy and drive relapse in neuroblastoma, yet methods to define these cells remain limited. We generated longitudinal single-cell transcriptomes from tumors collected at diagnosis (Dx), post-chemotherapy (Rx), and relapse (Rel) in 10 children with high-risk disease. Across 26 samples (152,366 cells), we identified 80,678 malignant sympathetic tumor cells. Patient-specific pseudotime and trajectory analyses revealed transcriptional programs linked to resistance, including upregulation of stathmin 1 (STMN1) and Aly/REF export factor (ALYREF). Functional knockdown sensitized neuroblastoma cells to chemotherapy. Pathway analyses identified Hedgehog signaling as a recurrent driver of drug tolerance, potentially mediated by tumor-associated Schwann cells. Pharmacological inhibition of this pathway restored chemotherapy sensitivity in vitro and in vivo. Post-treatment tumors also showed enrichment of the pro-inflammatory proteoglycan serglycin (SRGN), highlighting a potential treatment-associated biomarker. Together, these findings demonstrate that longitudinal single-cell profiling can uncover patient-specific resistance mechanisms and actionable therapeutic vulnerabilities in neuroblastoma.
-
-## 8. 极光激酶 A/AURKA 和 PHB2 的线粒体内膜伙伴塑造细胞器代谢异质性。
-
-- 英文题目：Mitochondrial inner membrane partners of Aurora kinase A/AURKA and PHB2 shape organelle metabolic heterogeneity.
-- 主题：全球学术热点
-- 来源：PubMed
-- 期刊/平台：iScience
-- 影响因子：4.1
-- 分区：JCR Q1 / CAS 2区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-22
-- 分数：57
-- PMID：43105411
-- DOI：10.1016/j.isci.2026.118279
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43105411/
-
-中文摘要：线粒体调整其活性以支持肿瘤生长，但信号网络如何组织单个细胞内的代谢多样性仍不清楚。我们研究了极光激酶 A (AURKA) 和抑制素 2 (PHB2)（一种线粒体自噬受体）如何与参与呼吸、嵴组织和代谢物运输的线粒体内膜蛋白相关联。使用邻近标记蛋白质组学、荧光寿命成像和超分辨率显微镜，我们确定了 NDUFA9、ATP5F1A、ATP5F1B、SAMM50 和 SLC25A13 作为候选 AURKA/PHB2 近端伙伴。 AURKA 过表达重塑了 NDUFA9 和 ATP 合酶的近端蛋白质环境，而不破坏它们的纳米级膜邻近性，而 AURKA/PHB2 靶向化合物 HMBB 恢复了这些相互作用组。 SLC25A13 的耗竭降低了线粒体 ATP 的产生并改变了 ATP 相关微域的空间分布。这些发现确定了与空间 ATP 调节相关的线粒体内膜信号传导平台，并为理解线粒体组织如何促进癌细胞代谢多样性提供了框架。
-
-英文摘要：Mitochondria adapt their activity to support tumor growth, but how signaling networks organize metabolic diversity within individual cells remains unclear. We investigated how Aurora kinase A (AURKA) and prohibitin-2 (PHB2), a mitophagy receptor, associate with inner mitochondrial membrane proteins involved in respiration, cristae organization, and metabolite transport. Using proximity-labeling proteomics, fluorescence lifetime imaging, and super-resolution microscopy, we identified NDUFA9, ATP5F1A, ATP5F1B, SAMM50, and SLC25A13 as candidate AURKA/PHB2-proximal partners. AURKA overexpression remodeled the proximal protein environments of NDUFA9 and ATP synthase without disrupting their nanoscale membrane proximity, whereas the AURKA/PHB2-targeting compound HMBB restored these interactomes. Depletion of SLC25A13 lowered mitochondrial ATP production and altered the spatial distribution of ATP-associated microdomains. These findings identify an inner mitochondrial membrane signaling platform associated with spatial ATP regulation and provide a framework for understanding how mitochondrial organization contributes to metabolic diversity in cancer cells.
-
 # 国内外医学与医药新闻
 
-## 1. 世界上最大规模的机器人膝关节置换试验揭示了令人惊讶的结果
-
-- 英文题目：World’s largest trial of robotic knee replacement reveals surprising results
-- 主题：国内外医学与医药新闻
-- 来源：ScienceDaily Health Medicine
-- 期刊/平台：ScienceDaily Health Medicine
-- 影响因子：待核实
-- 分区：待核实
-- 指标来源：未匹配
-- 日期：Wed, 25 No
-- 分数：48
-- PMID：N/A
-- DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/11/261124055904.htm
-
-中文摘要：机器人辅助膝关节置换手术提供了更高的手术精度，但一项具有里程碑意义的临床试验揭示了一个令人惊讶的局限性。尽管技术先进，但与传统手术相比，一年后患者的疼痛、活动能力或恢复情况没有明显改善。
-
-英文摘要：Robot-assisted knee replacement surgery offers greater surgical precision, but a landmark clinical trial has revealed a surprising limitation. Despite the advanced technology, patients experienced no meaningful improvements in pain, mobility, or recovery compared with conventional surgery after one year.
-
-## 2. 这种膳食补充剂可能对大脑有意想不到的好处
+## 1. 这种膳食补充剂可能对大脑有意想不到的好处
 
 - 英文题目：This dietary supplement may have an unexpected benefit for the brain
 - 主题：国内外医学与医药新闻
@@ -543,6 +524,25 @@
 中文摘要：一种名为尿石素 A 的天然膳食补充剂可以帮助大脑在最需要的时候获得更多的氧气和营养。在一项涉及 50 名肥胖中年成年人的随机临床试验中，研究人员发现，在执行具有挑战性的记忆任务时，连续四个星期每天服用补充剂会增加流向大脑的血流量，特别是在涉及工作记忆的区域。
 
 英文摘要：A naturally derived dietary supplement called urolithin A may help the brain get more oxygen and nutrients when it needs them most. In a randomized clinical trial involving 50 middle-aged adults with obesity, researchers found that taking the supplement daily for four weeks increased blood flow to the brain during a challenging memory task, particularly in a region involved in working memory.
+
+## 2. 这种抗衰老补充剂只需 60 分钟即可改善血管功能
+
+- 英文题目：This anti-aging supplement improved blood vessel function in just 60 minutes
+- 主题：国内外医学与医药新闻
+- 来源：ScienceDaily Health Medicine
+- 期刊/平台：ScienceDaily Health Medicine
+- 影响因子：待核实
+- 分区：待核实
+- 指标来源：未匹配
+- 日期：Sun, 29 No
+- 分数：48
+- PMID：N/A
+- DOI：N/A
+- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/11/261128014303.htm
+
+中文摘要：在一项为期六个月的临床试验中，一种针对多种衰老机制的营养补充剂改善了血管功能，降低了动脉僵硬度，并降低了血压。第一次给药后仅一小时内就出现了一些改善，为靶向衰老生物学如何支持心血管健康提供了有希望的线索。
+
+英文摘要：A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the biology of aging could support cardiovascular health.
 
 ## 3. 空气污染会重新编程大脑免疫细胞，使痴呆症风险增加 25%
 
@@ -563,26 +563,7 @@
 
 英文摘要：<a href="https://neurosciencenews.com/air-pollution-neuroinflammation-dementia-32433/" rel="nofollow" title="Air Pollution Reprograms Brain Immune Cells, Raises Dementia Risk by 25%"><img alt="This shows a brain and a smoke stack. Caption reads &quot;Air Pollution Reprograms Brain Immune Cells&quot;." class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/11/Air-Pollution-Reprograms-Brain-Immune-Cells-1155x770.jpg" style="float: left; margin-right: 5px;" width="1155" /></a>How do microscopic soot and wildfire smoke particles injure the brain? Combining health records from 500,000 people with inhalation experiments, researchers foundPM2.5 air pollution raises dementia risk by 25% and reprograms brain immune cells.
 
-## 4. 科学家发现身体燃烧卡路里的方式发生了惊人的变化
-
-- 英文题目：Scientists discover a surprising twist in how the body burns calories
-- 主题：国内外医学与医药新闻
-- 来源：ScienceDaily Health Medicine
-- 期刊/平台：ScienceDaily Health Medicine
-- 影响因子：待核实
-- 分区：待核实
-- 指标来源：未匹配
-- 日期：Wed, 25 No
-- 分数：40
-- PMID：N/A
-- DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/11/261124055856.htm
-
-中文摘要：研究人员发现，一种药物可以显着增加身体的能量消耗，而不会明显激活燃烧卡路里的棕色脂肪。这一意想不到的发现揭示了开发利用人体自然脂肪燃烧机制的肥胖疗法的新挑战。
-
-英文摘要：Researchers have discovered that a drug can significantly increase the body's energy expenditure without clearly activating calorie-burning brown fat. The unexpected finding reveals a new challenge in developing obesity treatments that harness the body's natural fat-burning machinery.
-
-## 5. 斯坦福大学科学家发现多动症和焦虑背后的 3 种隐藏大脑类型
+## 4. 斯坦福大学科学家发现多动症和焦虑背后的 3 种隐藏大脑类型
 
 - 英文题目：Stanford scientists discover 3 hidden brain types behind ADHD and anxiety
 - 主题：国内外医学与医药新闻
@@ -601,7 +582,7 @@
 
 英文摘要：An AI-powered analysis of thousands of children's brain scans has revealed three distinct brain types underlying ADHD and anxiety that do not neatly fit traditional diagnoses. These hidden biological patterns can appear before a diagnosis is made, potentially enabling earlier detection and more effective, personalized treatments.
 
-## 6. 新的滴鼻剂可恢复年轻记忆并对抗衰老小鼠的阿尔茨海默病
+## 5. 新的滴鼻剂可恢复年轻记忆并对抗衰老小鼠的阿尔茨海默病
 
 - 英文题目：New nose drops restore youthful memory and fight Alzheimer’s in aging mice
 - 主题：国内外医学与医药新闻
@@ -620,7 +601,7 @@
 
 英文摘要：A revolutionary new nasal treatment has restored youthful learning and memory performance in aging mice while preventing severe cognitive decline in mice with Alzheimer’s-like disease. Developed using technology similar to COVID-19 mRNA vaccines, the nose drops stimulate production of a brain-protecting protein that strengthens neurons and supports memory. Remarkably, the treatment preserved brain function without removing Alzheimer’s-associated plaques, suggesting a completely different way to combat cognitive decline.
 
-## 7. 新的每日一次药丸可将“坏”胆固醇降低高达 65%
+## 6. 新的每日一次药丸可将“坏”胆固醇降低高达 65%
 
 - 英文题目：New once-daily pill slashes “bad” cholesterol by up to 65%
 - 主题：国内外医学与医药新闻
@@ -638,6 +619,25 @@
 中文摘要：一种新批准的每日一次药丸可以将“坏”胆固醇降低高达 65%，无需针头即可提供强效注射降胆固醇药物的益处。由于副作用相对较少，enlicitide 可以为努力控制胆固醇的人们开辟新的治疗可能性。
 
 英文摘要：A newly approved once-daily pill can slash "bad" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side effects, enlicitide could open up new treatment possibilities for people struggling to control their cholesterol.
+
+## 7. 为什么受损的神经难以愈合可能归结为单一蛋白质
+
+- 英文题目：Why damaged nerves struggle to heal may come down to a single protein
+- 主题：国内外医学与医药新闻
+- 来源：ScienceDaily Health Medicine
+- 期刊/平台：ScienceDaily Health Medicine
+- 影响因子：待核实
+- 分区：待核实
+- 指标来源：未匹配
+- 日期：Sat, 28 No
+- 分数：40
+- PMID：N/A
+- DOI：N/A
+- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/11/261128005831.htm
+
+中文摘要：西奈山的科学家发现了一种隐藏的分子制动器，可以限制受损神经纤维的再生。释放这种制动器可以改善受伤小鼠的运动和感觉恢复，为脊髓损伤和其他神经系统疾病的新疗法带来希望。
+
+英文摘要：Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.
 
 ## 8. 新的抗癌药物可以摧毁肿瘤壁并释放免疫系统
 
@@ -658,26 +658,7 @@
 
 英文摘要：A promising experimental drug breaks down the protective barriers that many deadly cancers use to hide from the immune system. In mice, it eliminated aggressive pancreatic tumors, prevented breast cancer from spreading, and made otherwise resistant tumors vulnerable to immunotherapy. The treatment also created lasting immune memory that protected animals against future tumors.
 
-## 9. 常见的睡眠和焦虑药物可能会损害衰老的大脑
-
-- 英文题目：Common sleep and anxiety drugs could be harming aging brains
-- 主题：国内外医学与医药新闻
-- 来源：ScienceDaily Health Medicine
-- 期刊/平台：ScienceDaily Health Medicine
-- 影响因子：待核实
-- 分区：待核实
-- 指标来源：未匹配
-- 日期：Wed, 25 No
-- 分数：34
-- PMID：N/A
-- DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/11/261124055854.htm
-
-中文摘要：近三分之一患有痴呆症或其他认知障碍的老年人服用可能有害的药物，这些药物可能会恶化大脑功能并增加住院和过早死亡的风险。尽管过去十年取得了令人鼓舞的进展，但研究人员警告说，与药物相关的危害仍然是健康老龄化的一个主要且可预防的威胁。
-
-英文摘要：Nearly one in three older adults with dementia or other cognitive disorders takes potentially harmful medications that can worsen brain function and increase the risk of hospitalization and premature death. Despite encouraging progress over the past decade, researchers warn that medication-related harm remains a major and potentially preventable threat to healthy aging.
-
-## 10. 思想是由什么构成的？为什么人类意识可能超出人工智能的范围
+## 9. 思想是由什么构成的？为什么人类意识可能超出人工智能的范围
 
 - 英文题目：What is a thought made of? Why human consciousness may be beyond AI’s reach
 - 主题：国内外医学与医药新闻
@@ -695,3 +676,22 @@
 中文摘要：一项新理论表明，大脑可以通过化学方式编码和检索记忆，而不是仅仅依赖电信号。研究人员提出，脑细胞与其周围分子之间的相互作用可以帮助解释记忆、情感和思想之间的密切联系。他们的发现挑战了越来越强大的计算机最终能够发展出类人意识的假设。
 
 英文摘要：A new theory suggests that the brain may chemically encode and retrieve memories rather than relying solely on electrical signals. Researchers propose that interactions between brain cells and their molecular surroundings could help explain the intimate connection between memory, emotion, and thought. Their findings challenge the assumption that increasingly powerful computers could eventually develop human-like consciousness.
+
+## 10. 大脑对普通话的预测与英语的预测不同
+
+- 英文题目：Brain Predicts Spoken Mandarin Differently Than English
+- 主题：国内外医学与医药新闻
+- 来源：Neuroscience News
+- 期刊/平台：Neuroscience News
+- 影响因子：待核实
+- 分区：待核实
+- 指标来源：未匹配
+- 日期：Wed, 25 No
+- 分数：34
+- PMID：N/A
+- DOI：N/A
+- PubMed/原文链接：https://neurosciencenews.com/tonal-language-prediction-neuroscience-32444/
+
+中文摘要：<a href="https://neurosciencenews.com/tonal-language-prediction-neuroscience-32444/" rel="nofollow" title="大脑预测普通话的方式与英语不同"><img alt="这显示了两个头部的轮廓。标题为“声调语言重塑大脑中的预测语音处理”。 class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/11/Tonal-Languages-Reshape-Predictive-Speech-Processing-in-the-Brain-1155x770.jpg" style="float：左；margin-right：5px；" width="1155" /></a>我们如何预测即将到来的演讲的大多数神经科学模型都是基于英语和欧洲语言。研究人员记录了普通话有声读物期间的大脑活动，发现普通话听众依靠声调整合的子音节而不是单个音素来预测语音。
+
+英文摘要：<a href="https://neurosciencenews.com/tonal-language-prediction-neuroscience-32444/" rel="nofollow" title="Brain Predicts Spoken Mandarin Differently Than English"><img alt="This shows the outline of two heads. Caption reads &quot;Tonal Languages Reshape Predictive Speech Processing in the Brain&quot;." class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/11/Tonal-Languages-Reshape-Predictive-Speech-Processing-in-the-Brain-1155x770.jpg" style="float: left; margin-right: 5px;" width="1155" /></a>Most neuroscience models of how we predict upcoming speech are based on English and European languages. Researchers recorded brain activity during a Mandarin audiobook, revealing that Mandarin listeners rely on tone-integrated sub-syllables rather than individual phonemes to anticipate speech.
