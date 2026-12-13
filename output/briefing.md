@@ -1,6 +1,6 @@
 # 神外文献日报 V2
 
-生成时间：2026-12-12 20:29:15
+生成时间：2026-12-13 18:17:41
 核心神外文献数量：10
 全部条目数量：36
 
@@ -25,7 +25,26 @@
 
 英文摘要：Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder characterized by progressive motor neuron degeneration arising from genetic, molecular, metabolic, and cellular abnormalities. Protein aggregation, mitochondrial dysfunction, oxidative and endoplasmic reticulum stress, excitotoxicity, neuroinflammation, impaired axonal transport, and neuromuscular junction disruption collectively contribute to ALS disease progression, creating formidable challenges for effective therapies. Mesenchymal stem cells (MSCs) offer a multifaceted therapeutic strategy capable of targeting several components of this pathological network. Rather than acting primarily through cell replacement, MSCs function as bioactive therapeutic factories that provide neurotrophic support, modulate inflammatory and immune responses, attenuate oxidative stress, promote tissue repair, and potentially preserve motor neurons and neuromuscular junctions. MSC-derived extracellular vesicles and secretomes may further provide cell-free approaches that retain key paracrine benefits while enabling repeated administration. Preclinical studies in various animal models of ALS have demonstrated delayed disease progression, preservation of motor function, and prolonged survival with MSC therapy, while early clinical studies have generally established feasibility and safety but have not demonstrated consistent efficacy. Major translational barriers include heterogeneity in MSC source and potency, dosing, administration route and frequency, limited cell persistence, difficulty to achieve effective delivery to the central nervous system, patient and disease heterogeneity, and the absence of validated biomarkers and standardized potency assays. This review integrates the current understanding of ALS pathogenesis with the underlying molecular mechanisms, preclinical evidence, clinical experience, and translational limitations of MSC-based therapies, and discusses emerging opportunities involving engineered MSCs, extracellular vesicles, biomarker-guided patient stratification, and combinatorial therapeutic strategies.Clinical trial number - not applicable.
 
-## 2. 小脑 ADAMTS18 保持细胞外基质稳态并抑制小脑神经炎症。
+## 2. 经颅磁声刺激对 MPTP 诱导的帕金森病小鼠模型中小胶质细胞和突触相关改变的影响。
+
+- 英文题目：Effects of transcranial magneto-acoustic stimulation on microglial and synapse-associated alterations in an MPTP-induced mouse model of Parkinson's disease.
+- 主题：创伤性脑损伤
+- 来源：PubMed
+- 期刊/平台：Brain research
+- 影响因子：2.6
+- 分区：JCR Q3 / CAS 4区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-12
+- 分数：75
+- PMID：43179960
+- DOI：10.1016/j.brainres.2026.150690
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43179960/
+
+中文摘要：帕金森病 (PD) 的特征是进行性多巴胺能神经变性、运动功能障碍和持续性神经炎症。经颅磁声刺激（TMAS）是一种无创神经调节技术，对神经系统疾病具有潜在的治疗作用，但其在帕金森病中的作用和潜在机制仍不清楚。在本研究中，采用1-甲基-4-苯基-1,2,3,6-四氢吡啶（MPTP）诱导的PD小鼠模型来研究TMAS对运动功能、酪氨酸羟化酶（TH）免疫反应性、小胶质细胞反应性和突触结构的影响。 MPTP 给药后，小鼠连续 14 天接受针对运动皮层的 TMAS。 TMAS 显着改善了选定的行为测量，特别是自发运动活动，并增加了黑质致密部 (SNpc) 的 TH 免疫反应性。在纹状体中，TMAS 减弱了 MPTP 诱导的小胶质细胞形态活化，并减少了 Aif1 和 Cd68 的表达。 TMAS 还增加了 Dlg4 表达和树突棘密度，同时减少了突触后密度蛋白 95 (PSD-95)/离子钙结合接头分子 1 (Iba1) 体积重叠。在施加的刺激条件下，在运动皮层中没有观察到可检测到的组织学损伤。这些发现表明 TMAS 部分缓解了选定的 MPTP 相关异常，并可能影响小胶质细胞反应性和突触相关变化。需要进一步研究来确定 TMAS 的潜在因果机制和治疗相关性。
+
+英文摘要：Parkinson's disease (PD) is characterized by progressive dopaminergic neurodegeneration, motor dysfunction, and persistent neuroinflammation. Transcranial magneto-acoustic stimulation (TMAS) is a noninvasive neuromodulation technique with potential therapeutic effects in neurological disorders, but its effects and underlying mechanisms in PD remain unclear. In this study, a mouse model of PD induced by 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP) was used to investigate the effects of TMAS on motor function, tyrosine hydroxylase (TH) immunoreactivity, microglial reactivity, and synaptic structure. Mice received TMAS targeting the motor cortex for 14 consecutive days following MPTP administration. TMAS significantly improved selected behavioral measures, particularly spontaneous locomotor activity, and increased TH immunoreactivity in the substantia nigra pars compacta (SNpc). In the striatum, TMAS attenuated MPTP-induced microglial morphological activation and reduced the expression of Aif1 and Cd68. TMAS also increased Dlg4 expression and dendritic spine density while reducing postsynaptic density protein 95 (PSD-95) / ionized calcium-binding adaptor molecule 1 (Iba1) volume overlap. No detectable histological damage was observed in the motor cortex under the applied stimulation conditions. These findings suggest that TMAS partially alleviates selected MPTP-associated abnormalities and may influence microglial reactivity and synapse-related changes. Further studies are needed to establish the underlying causal mechanisms and therapeutic relevance of TMAS.
+
+## 3. 小脑 ADAMTS18 保持细胞外基质稳态并抑制小脑神经炎症。
 
 - 英文题目：Cerebellar ADAMTS18 preserves extracellular matrix homeostasis and restrains cerebellar neuroinflammation.
 - 主题：创伤性脑损伤
@@ -44,7 +63,7 @@
 
 英文摘要：The cerebellum, traditionally viewed as a motor coordination center, is increasingly recognized for its role in neuroimmunomodulation. Its unique extracellular matrix (ECM) composition is closely linked to neuroinflammation, yet the underlying mechanisms remain poorly defined. Here we identify cerebellum-enriched metalloprotease ADAMTS18 as a critical regulator of cerebellar ECM homeostasis and inflammatory responses. Genetic deletion of Adamts18 in mice causes spontaneous ataxia and exacerbates ethanol-induced motor dyscoordination. Proteomic profiling and molecular validation revealed robust accumulation of biglycan (BGN) and fibronectin (FN) as well as enhanced S100A8 signaling in the cerebellum of Adamts18 knockout mice. Sustained BGN elevation is attributable to the accumulation of specific GAG-modified forms rather than enhanced core protein stability. Dysregulated ECM metabolism triggers neuroinflammation, with elevated proinflammatory cytokines (Tnf, Il1b, Il6). Additionally, ADAMTS18 deficiency disrupts the cerebellum-specific miR-124-3p/NR4A1 inflammatory inhibitory axis, derepressing NR4A1-mediated pro-inflammatory gene transcription. These pathologies impaired perivascular astrocytic coverage, leading to blood-brain barrier (BBB) dysfunction. In vitro, BGN directly activates microglial inflammation while modulating the miR-124-3p/NR4A1 axis, and conditioned medium from BGN-activated microglia disrupts endothelial tight junctions and modulates neuronal miR-124-3p expression via secreted factors. These findings establish a mechanistic link between ECM dysregulation, neuroinflammation, and BBB dysfunction, converging on microglial activation. Collectively, they place ADAMTS18, FN, and BGN within a coordinated regulatory network, and suggest that ADAMTS18 may serve as a potential biomarker and therapeutic target for cerebellar inflammatory disorders.
 
-## 3. 海马 PLCγ2 信号传导和小胶质细胞激活有助于甲基苯丙胺诱导的小鼠神经炎症和奖赏行为。
+## 4. 海马 PLCγ2 信号传导和小胶质细胞激活有助于甲基苯丙胺诱导的小鼠神经炎症和奖赏行为。
 
 - 英文题目：Hippocampal PLCγ2 signaling and microglial activation contribute to methamphetamine-induced neuroinflammation and reward behavior in mice.
 - 主题：创伤性脑损伤
@@ -63,7 +82,7 @@
 
 英文摘要：Microglial activation and neuroinflammation contribute to psychostimulant-induced behavioral plasticity, yet the underlying intracellular signaling mechanisms remain incompletely understood. Here, we investigated the involvement of phospholipase C γ2 (PLCγ2)-associated signaling in methamphetamine (METH)-induced microglial inflammation and reward-related behavior. Repeated METH exposure induced pronounced activation-associated morphological changes in hippocampal microglia. Lipidomic profiling of isolated hippocampal microglia revealed substantial remodeling of phosphatidylinositol-associated lipids and increased diacylglycerol (DAG) abundance. METH exposure was associated with increased PLCγ2 phosphorylation in hippocampal tissue and primary microglia, while pharmacological inhibition of PLCγ2 attenuated DAG accumulation and proinflammatory mediator expression in N9 microglial cells. Furthermore, pharmacological inhibition of PLCγ2, protein kinase C (PKC), or NF-κB attenuated METH-induced inflammatory responses in N9 cells, and PLCγ2 inhibition additionally reduced NF-κB p65 nuclear translocation. At the behavioral level, intra-hippocampal inhibition of PLCγ2 or PKC significantly attenuated METH-induced conditioned place preference (CPP). Similarly, systemic treatment with PLX3397 or minocycline reduced METH-induced CPP. Collectively, these findings support the involvement of hippocampal PLCγ2-associated signaling and microglial inflammatory processes in METH-induced reward-related behavior, providing evidence for a potential neuroimmune contribution to METH-associated behavioral plasticity.
 
-## 4. CaMKIIα 阳性兴奋性神经元中的 CCK 缺陷会导致与 NF-κB 信号传导失调相关的行为缺陷和神经变性。
+## 5. CaMKIIα 阳性兴奋性神经元中的 CCK 缺陷会导致与 NF-κB 信号传导失调相关的行为缺陷和神经变性。
 
 - 英文题目：CCK deficiency in CaMKIIα-positive excitatory neurons contributes to behavioral deficits and neurodegeneration associated with NF-κB signaling dysregulation.
 - 主题：创伤性脑损伤
@@ -82,10 +101,10 @@
 
 英文摘要：Neurodegeneration is a complex process influenced by genetic and environmental factors, with neuronal integrity and neuroimmune homeostasis being critical determinants of brain health. Despite extensive research, the mechanisms underlying neurodegenerative progression, particularly the endogenous contributors, remain poorly understood. Cholecystokinin (CCK) is an emerging molecule, gaining increasing attention due to its participation in behavioral and immune processes. However, the importance of CCK in excitatory neuronal integrity and its potential involvement in immune modulation during neurodegenerative processes have not been fully elucidated. In this study, we explored the contribution of CCK, which is highly expressed in excitatory neurons, to neuronal function and immune responses. Using an AAV-mediated Cre-driven conditional knockout (cKO) approach in Cck(flox/flox) mice, we examined the effects of CCK deletion on cortical CaMKIIα+ excitatory neurons, the immune response and behavioral changes in vivo. Our results show that CCK deficiency is associated with significant behavioral deficits, including depression-like behaviors and cognitive impairment. Importantly, CCK deletion is accompanied by neurodegeneration and neuronal apoptosis, along with the activation of cleaved caspase-3 signaling. Additionally, we observed biphasic microglial activation in response to excitatory neuron degeneration, suggesting a potential association between microglial pro-inflammatory activation and the progression of neurodegenerative processes. Mice with conditional CCK deletion exhibited altered NF-κB signaling, together with the activation of both pro-inflammatory and apoptotic pathways. These findings identify CCK as a key molecular regulator and critical node potentially involved in the control of neuronal survival and immune balance, with its dysfunction being linked to neurodegeneration, neuroinflammation, and behavioral impairments.
 
-## 5. LHb 环氧二十碳三烯酸缺乏将血浆脂质与小胶质细胞驱动的酒精戒断负面影响联系起来。
+## 6. LHb 环氧二十碳三烯酸缺乏将血浆脂质与小胶质细胞驱动的酒精戒断负面影响联系起来。
 
 - 英文题目：LHb epoxyeicosatrienoic acid deficiency links plasma lipids to microglial-driven negative affect in alcohol withdrawal.
-- 主题：创伤性脑损伤
+- 主题：小胶质细胞与 TREM2
 - 来源：PubMed
 - 期刊/平台：Science advances
 - 影响因子：12.5
@@ -101,7 +120,7 @@
 
 英文摘要：Alcohol use disorder (AUD) features severe negative affect during withdrawal, yet the underlying immunometabolic drivers remain unclear. Using plasma metabolomics in patients with AUD, we identified a marked disruption in arachidonic acid metabolism characterized by reduced anti-inflammatory epoxyeicosatrienoic acids (EETs), which correlated with depressive symptom severity. In chronic ethanol-exposed rats, acute withdrawal induced negative affective behaviors alongside EET depletion in plasma and lateral habenula (LHb), driven peripherally by hepatic sEH up-regulation and centrally by reduced LHb CYP epoxygenase expression. Restoring LHb EET levels or inhibiting sEH attenuated withdrawal-induced anxiety, depression, and excessive drinking while suppressing microglial NF-κB neuroinflammation. Conversely, blocking LHb EET signaling in naive rats reproduced these pathological phenotypes. Microglia-specific, but not astrocyte-specific, GPR40 knockdown abolished the therapeutic effects of 14,15-EET. These findings identify an LHb EET-microglial GPR40 axis that restrains NF-κB neuroinflammation, revealing a therapeutic target for negative affective pathology in AUD.
 
-## 6. 氢吗啡酮通过 Pdcd11 改善 LPS 诱导的小胶质细胞神经炎症。
+## 7. 氢吗啡酮通过 Pdcd11 改善 LPS 诱导的小胶质细胞神经炎症。
 
 - 英文题目：Hydromorphone improving LPS-induced neuroinflammation in microglia via Pdcd11.
 - 主题：小胶质细胞与 TREM2
@@ -120,7 +139,7 @@
 
 英文摘要：Neuroinflammation contributes to perioperative cognitive dysfunction. This study explored whether hydromorphone (HM) improves lipopolysaccharide (LPS)-induced neuroinflammation and cognitive impairment via Pdcd11/NF-κB pathway in both vitro and in vivo models. BV2 microglia were treated with LPS and HM. Cognitive function in mice was assessed by novel object recognition and Morris water maze tests. Pdcd11 was silenced or overexpressed via lentivirus. Inflammatory factors, microglial polarization, and pathway proteins were detected by ELISA, immunofluorescence, RT-qPCR, and Western blot. HM enhanced cell viability, reduced the levels of pro-inflammatory cytokines, inhibited M1 polarization, and promoted M2 polarization. HM suppressed NF-κB p65 phosphorylation. Phosphoproteomics identified Pdcd11 as a key target. Pdcd11 knockdown abolished HM-mediated anti-inflammatory effects, while overexpression enhanced these effects. In mice, HM improved cognitive deficits and inhibited microglial activation; Pdcd11 mediated these neuroprotective effects. HM alleviates LPS-induced neuroinflammation and cognitive impairment by regulating Pdcd11/NF-κB pathway to balance microglial polarization, thereby offering a potential target for perioperative neuroprotection.
 
-## 7. 边缘兴奋性神经元的单细胞分析揭示了帕金森病代谢途径的失调。
+## 8. 边缘兴奋性神经元的单细胞分析揭示了帕金森病代谢途径的失调。
 
 - 英文题目：Single-cell profiling of limbic excitatory neurons reveals dysregulation of metabolic pathways in Parkinson's disease.
 - 主题：小胶质细胞与 TREM2
@@ -139,7 +158,7 @@
 
 英文摘要：The amygdala frequently harbors intraneuronal Lewy bodies in common age-related neurodegenerative disorders, including Parkinson's disease (PD) and Alzheimer's disease with co-existing alpha-synuclein pathology. To better understand how neurons and glia are altered in this limbic region in PD, here we performed single-nucleus RNA sequencing of the amygdala from patients and age-matched controls, yielding 168,270 high-quality transcriptomes. We observed an increase in microglia, accompanied by a shift toward activated states, in PD. Furthermore, we found transcriptional perturbations of genes linked to metabolic pathways in excitatory neurons, including upregulation of TFEB, although not in inhibitory neurons. In induced pluripotent stem cell-derived excitatory neurons, mTOR-dependent activation of the transcription factor TFEB was associated with increased expression of PD risk-associated genes GPNMB and SNCA, the latter encoding alpha-synuclein. Additionally, we identified PD heritability enrichment associated with excitatory neuron gene programs and conducted a meta-analysis of midbrain single-nucleus RNA sequencing PD studies to enable comparisons across brain regions. Our study reveals specific changes in limbic excitatory neurons and may have implications for understanding and treating neuropsychiatric symptoms in Parkinson's disease.
 
-## 8. 先天性和适应性免疫相互作用：神经炎症对认知障碍的影响。
+## 9. 先天性和适应性免疫相互作用：神经炎症对认知障碍的影响。
 
 - 英文题目：Innate and Adaptive Immunity Interactions: Implications of Neuroinflammation in Cognitive Impairment.
 - 主题：小胶质细胞与 TREM2
@@ -158,43 +177,24 @@
 
 英文摘要：Cognitive Impairment (CI) represents a growing burden in modern society with little to no effective treatments currently available. The mechanisms underlying CI remain poorly understood, though neuroinflammation has emerged as a key driver across multiple disorders of the Central Nervous System (CNS). Historically, the CNS was viewed as immune-privileged, fully isolated from our immune system, as the presence of peripheral immune cells in the brain was always associated with a pathological event. Decades of research have refined our understanding of the immune privilege status of the brain, showing that these systems are under continuous and bidirectional communication, supporting neuroimmune functions beyond immune surveillance and protection. Specifically, the crosstalk between CNS-specific T cells and microglia appears to positively contribute to cognitive functions, such as learning and memory. However, under various inflammatory conditions, this crosstalk might be disrupted, with profound implications in cognitive functions. In this review, we explore the evidence of this crosstalk in sustained neuroinflammation as well as in other brain alterations such as demyelination and altered synaptic activity that are intimately associated with CI. We highlight the role of the innate and adaptive immune systems in the CNS, particularly microglia and T cells, respectively, and how their abnormal crosstalk may be a potential driver of the alterations observed in CI across different inflammatory conditions including Aging; Alzheimer´s Disease; Multiple Sclerosis and Viral infections.
 
-## 9. 运动作为抑郁症的候选神经免疫调节剂：整合分子机制和临床转化。
+## 10. 患有急性淋巴细胞白血病的青少年和成人的可测量残留疾病轨迹和移植后结果。
 
-- 英文题目：Exercise as a candidate neuroimmune modulator in depression: integrating molecular mechanisms and clinical translation.
-- 主题：创伤性脑损伤
-- 来源：PubMed
-- 期刊/平台：European archives of psychiatry and clinical neuroscience
-- 影响因子：3.7
-- 分区：JCR Q1 / CAS 2区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-11
-- 分数：73
-- PMID：43167420
-- DOI：10.1007/s00406-026-02422-8
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43167420/
-
-中文摘要：重度抑郁症是全球残疾的主要原因，尽管药物治疗取得了进展，但缓解率仍然不足，且不良反应限制了依从性。体育锻炼是一种低风险、低成本的干预措施，其神经生物学原理虽然尚未得到证实，但似乎是合理的。这篇叙述性综述综合了主要在 2020 年至 2026 年期间发表的 98 个来源的证据，包括随机对照试验、系统评价和荟萃分析，研究了有氧运动、阻力训练、同步训练和高强度间歇训练 (HIIT) 对抑郁症的影响。证据涵盖已诊断的重度抑郁症、经过验证的量表中升高的抑郁症状、阈下抑郁症以及未选择抑郁症的样本；这些层次始终是有区别的，因为未诊断样本的研究结果并不能确定对重度抑郁症的疗效。 2026 年更新的 Cochrane 综述发现，与对照条件相比，运动可以减轻抑郁症状（57 项试验，2,189 名受试者；SMD = - 0.67，95% CI - 0.82 至 - 0.52；低确定性证据），在偏倚风险最低的 7 项试验中效果较小 (SMD = - 0.46)，与心理治疗几乎没有差异（10 项试验，414 名受试者）参与者；中等确定性）或药物治疗（5 项试验，330 名参与者；低确定性）。最大的网络荟萃分析（218 项随机试验，n = 14,170）报告称，与主动对照组相比，g = - 0.42（太极或气功）降低至 g = - 0.62（步行或慢跑），但只有一项纳入的试验符合 Cochrane 低偏倚风险标准，并且对估计的置信度低至极低。老年人（SMD = - 0.23 至 - 0.68，按方式）、产后妇女（SMD = - 0.52）、乳腺癌幸存者（SMD = - 0.63）、儿童和青少年（SMD = - 0.64）、多发性硬化症（Hedges' g = 0.52，有利于运动）和帕金森病（SMD = - 0.71）点的汇总估计值方向相同，但大多数来自未选择抑郁症样本以及偏倚风险较高或不明确的小型试验。 HIIT 和并行训练的具体证据主要包括少量的……
-
-英文摘要：Major depressive disorder is a leading cause of global disability, and despite advances in pharmacological treatment, remission rates remain insufficient and adverse effects limit adherence. Physical exercise is a low-risk, low-cost intervention with a plausible, though not yet demonstrated, neurobiological rationale. This narrative review synthesizes evidence from 98 sources published mainly between 2020 and 2026, including randomized controlled trials, systematic reviews, and meta-analyses, examining the effects of aerobic, resistance, concurrent, and high-intensity interval training (HIIT) on depression. The evidence spans diagnosed major depressive disorder, elevated depressive symptoms on validated scales, subthreshold depression, and samples not selected for depression; these strata are distinguished throughout, since findings from non-diagnosed samples do not establish efficacy in major depressive disorder. The 2026 update of the Cochrane review found that exercise may reduce depressive symptoms compared with control conditions (57 trials, 2,189 participants; SMD = - 0.67, 95% CI - 0.82 to - 0.52; low-certainty evidence), with a smaller effect in the seven trials at lowest risk of bias (SMD = - 0.46) and little to no difference from psychological therapy (10 trials, 414 participants; moderate certainty) or pharmacotherapy (5 trials, 330 participants; low certainty). The largest network meta-analysis (218 randomized trials, n = 14,170) reported reductions versus active controls from g = - 0.42 (tai chi or qigong) to g = - 0.62 (walking or jogging), but only one included trial met Cochrane criteria for low risk of bias and confidence in the estimates was low to very low. Pooled estimates in older adults (SMD = - 0.23 to - 0.68 by modality), postpartum women (SMD = - 0.52), breast cancer survivors (SMD = - 0.63), children and adolescents (SMD = - 0.64), multiple sclerosis (Hedges' g = 0.52 favoring exercise) and Parkinson's disease (SMD = - 0.71) point in the same direction, but most come from samples not selected for depression and from small trials at high or unclear risk of bias. Evidence specific to HIIT and concurrent training consists mainly of small or pilot trials, often in non-diagnosed samples and often without significant between-group differences. At the mechanistic level, exercise has been proposed to act on hypothalamic-pituitary-adrenal (HPA) axis regulation, neurotrophic signaling (BDNF, IGF-1), neuroimmune signaling, and dopaminergic and endogenous opioid systems. In humans this evidence is limited to peripheral surrogate biomarkers whose link to symptom change has not been demonstrated; suppression of TLR4 and NLRP3 signaling has been shown only in rodent models; and in depressed populations meta-analyses have found no consistent chronic effect of exercise on IL-6, IL-1β or TNF-α, one of them reporting a small increase, rather than a decrease, in TNF-α. Exercise preserved hippocampal volume in animal models of depression but not in human studies. The gut-brain axis, myokines such as irisin (FNDC5), extracellular vesicles, and lactate signaling are emerging candidate mechanisms that rest predominantly on preclinical evidence. Risk of bias within trials is the dominant limitation (only one of the 218 trials in the largest network meta-analysis met Cochrane criteria for low risk of bias), alongside expectancy effects inherent to unblinded exercise trials, few and small head-to-head comparisons with established treatments, protocol heterogeneity, and scarce long-term and biomarker follow-up. Future research should prioritize adequately powered trials with active comparators, blinded outcome assessment, and mediation analyses that integrate neuroimaging and biomarker measures. Current evidence, which is of low to very low certainty, supports offering supervised exercise as an adjunct to established treatment for depressive symptoms and, consistent with current guidelines, as an option that may be considered for people with mild depression who prefer it, with monitoring of response. Its favorable risk profile, low cost and broader health benefits make it a reasonable option to discuss with patients. Its position relative to psychotherapy and pharmacotherapy, and its role in moderate-to-severe or treatment-resistant depression, await adequately powered trials with active comparators and low risk of bias.
-
-## 10. 亨廷顿病 YAC128 小鼠模型中的嗅觉辨别缺陷和气味引起的恐惧反应改变。
-
-- 英文题目：Olfactory discrimination deficits and altered odor-cued fear responses in the YAC128 mouse model of Huntington's disease.
+- 英文题目：Measurable Residual Disease Trajectories and Posttransplant Outcomes in Adolescents and Adults with Acute Lymphoblastic Leukemia.
 - 主题：干细胞与外泌体
 - 来源：PubMed
-- 期刊/平台：Behavioural brain research
-- 影响因子：2.3
-- 分区：JCR Q2 / CAS 3区
+- 期刊/平台：Transplantation and cellular therapy
+- 影响因子：4.4
+- 分区：JCR Q1 / CAS 3区
 - 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-11
+- 日期：2026-12-12
 - 分数：73
-- PMID：43172365
-- DOI：10.1016/j.bbr.2026.116617
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43172365/
+- PMID：43179986
+- DOI：10.1016/j.jtct.2026.12.009
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43179986/
 
-中文摘要：亨廷顿病 (HD) 与早期非运动症状相关，这些症状可能先于明显的运动障碍发生。其中，嗅觉功能障碍已成为一种有前景的早期临床特征，尽管其进展和潜在机制仍知之甚少。在这里，我们研究了 HD 早期（2 个月）和症状（5 个月）阶段 YAC128 小鼠模型的嗅觉辨别、气味引发的恐惧记忆和海马神经可塑性。使用自发气味习惯/辨别和嗅觉恐惧调节范式对野生型（WT）和 YAC128 两性小鼠的独立队列进行评估。在另一个队列中，研究了重复鼻内氯胺酮（每天 10 毫克/公斤，持续 15 天）治疗对海马和梨状皮层行为表现和双皮质素 (DCX) 免疫反应性的影响。 YAC128 小鼠在两个年龄段都表现出嗅觉辨别能力受损。相比之下，尽管没有进行直接与年龄相关的比较，但在 5 个月时检测到基因型之间条件性冻结反应的显着差异，但在 2 个月时未检测到显着差异。氯胺酮治疗的 YAC128 小鼠在条件气味呈现过程中表现出比盐水治疗的 YAC128 小鼠更大的冻结（调整后的 p = 0.0371），而没有检测到治疗对辨别指数的影响。然而，基因型×治疗×测试期的相互作用并不显着，排除了关于基因型特异性治疗效果的结论。氯胺酮治疗与较高的齿状回 DCX 阳性细胞计数相关，包括显着的 YAC128 内比较（调整后的 p = 0.0209）。在梨状皮质中未检测到 DCX 阳性计数的基因型或治疗效果。这些发现表明，YAC128 小鼠在幼年时就可以检测到嗅觉辨别能力的变化，而气味引起的恐惧反应在独立评估的群体中表现出不同的模式。他们还表明，重复鼻内氯胺酮可调节特定的行为和细胞结果，但未在这些影响之间建立因果关系。
+中文摘要：背景：急性淋巴细胞白血病（ALL）患者在移植前可测量残留病灶（MRD）无法检测到，可能在诱导后已经检测不到结果，或者可能后来发生了转变。大多数移植系列通过单一的移植前测量对患者进行分类，并且这两种病史是否具有相似的移植后结果尚不确定。目的：比较移植前 MRD 轨迹的移植后结果，特别注意转化与持续不可检测的 MRD。研究设计：多中心 GRELAL 登记纳入了 2014 年 12 月至 2026 年 4 月期间在智利 11 个中心接受同种异体造血干细胞移植 (allo-HSCT) 的 143 名青少年和成人； 2026年9月4日，行政截止日。 MRD 在五个实验室通过八色流式细胞术进行评估，HSCT 前类别将等于或低于 0.01% 报告阈值（不可检测）的值与高于该阈值的值区分开来。在首次完全缓解 (CR1) 时接受移植的 105 名受者中，94 名接受者同时具有两种分类：持续检测不到 (n = 46)、从阳性转为检测不到 (n = 36) 和 HSCT 前阳性 (n = 12)。复发被定义为明显的血液学或髓外疾病。通过 Kaplan-Meier 方法估计生存率，并通过 Aalen-Johansen 方法估计复发，以非复发死亡率 (NRM) 作为竞争事件，使用 Gray 检验、特定原因 Cox 和 Fine-Gray 模型。结果：移植时的中位年龄为 30.8 岁（IQR 22.6-47.2），71% 接受了半相合移植物。在整个队列中，12 个月总生存率 (OS) 为 75.8% (95% CI 68.4-83.9)，无复发生存率 (RFS) 为 62.7% (54.4-72.3)； CR1 接受者的 OS 高于 CR2 接受者（12 个月时分别为 80.6% 和 63.7%；对数秩 p = 0.027）。轨迹队列中位随访时间为 15.9 个月，其中 21 名患者复发，24 名患者死亡。在持续检测不到、转化和 HSCT 前阳性组中，12 个月 OS 分别为 89.4%、73.5% 和 54.5%，复发率分别为 13.2% (95% CI 4.8-25.9)、37.6% (18.3-56.8) 和 45.5% (16.7-70.7)（Gray's p = 0.028）。相对于持续未检测到……
 
-英文摘要：Huntington's disease (HD) is associated with early non-motor symptoms that may precede the onset of overt motor impairment. Among these, olfactory dysfunction has emerged as a promising early clinical feature, although its progression and underlying mechanisms remain poorly understood. Here, we investigated olfactory discrimination, odor-cued fear memory, and hippocampal neuroplasticity in the YAC128 mouse model of HD at early (2 months) and symptomatic (5 months) stages. Independent cohorts of wild-type (WT) and YAC128 mice of both sexes were evaluated using spontaneous odor habituation/discrimination and olfactory fear-conditioning paradigms. In a separate cohort, the effects of repeated intranasal ketamine (10mg/kg daily for 15 days) treatment on behavioral performance and doublecortin (DCX) immunoreactivity in the hippocampus and piriform cortex were examined. YAC128 mice exhibited impaired olfactory discrimination at both ages. In contrast, a significant difference in conditioned freezing responses between genotypes was detected at 5 months, but not at 2 months, although direct age-related comparisons were not performed. Ketamine-treated YAC128 mice showed greater freezing during conditioned odor presentation than saline-treated YAC128 mice (adjusted p = 0.0371), whereas treatment effects on discrimination indices were not detected. However, the genotype × treatment × test period interaction was not significant, precluding conclusions about a genotype-specific treatment effect. Ketamine treatment was associated with higher dentate gyrus DCX-positive cell counts, including a significant within-YAC128 comparison (adjusted p = 0.0209). No genotype or treatment effect on DCX-positive counts was detected in the piriform cortex. These findings indicate that alterations in olfactory discrimination performance can be detected in YAC128 mice at an early age, whereas odor-cued fear responses show a different pattern across the independently evaluated cohorts. They also suggest that repeated intranasal ketamine modulates specific behavioral and cellular outcomes, without establishing a causal relationship between these effects.
+英文摘要：BACKGROUND: Patients with acute lymphoblastic leukemia (ALL) whose measurable residual disease (MRD) is undetectable before transplantation may already have had an undetectable result after induction or may have converted later. Most transplant series classify patients by a single pretransplant measurement, and whether these two histories carry similar posttransplant outcomes is uncertain. OBJECTIVE: To compare posttransplant outcomes across pretransplant MRD trajectories, with particular attention to conversion versus sustained undetectable MRD. STUDY DESIGN: The multicenter GRELAL registry included 143 adolescents and adults who underwent allogeneic hematopoietic stem cell transplantation (allo-HSCT) at 11 Chilean centers between December 2014 and April 2026; September 4, 2026, was the administrative cutoff. MRD was assessed by eight-color flow cytometry at five laboratories, and the pre-HSCT categories distinguished values at or below the 0.01% reporting threshold (undetectable) from values above it. Among 105 recipients transplanted in first complete remission (CR1), 94 had both classifications: sustained undetectable (n = 46), converted from positive to undetectable (n = 36), and pre-HSCT positive (n = 12). Relapse was defined as overt hematologic or extramedullary disease. Survival was estimated by Kaplan-Meier methods, and relapse by Aalen-Johansen methods with non-relapse mortality (NRM) as a competing event, using Gray's tests, cause-specific Cox and Fine-Gray models. RESULTS: Median age at transplantation was 30.8 years (IQR 22.6-47.2), and 71% received a haploidentical graft. In the full cohort, 12-month overall survival (OS) was 75.8% (95% CI 68.4-83.9) and relapse-free survival (RFS) 62.7% (54.4-72.3); CR1 recipients had higher OS than CR2 recipients (80.6% versus 63.7% at 12 months; log-rank p = 0.027). Over a median follow-up of 15.9 months in the trajectory cohort, 21 patients relapsed and 24 died. Twelve-month OS was 89.4%, 73.5% and 54.5%, and relapse incidence 13.2% (95% CI 4.8-25.9), 37.6% (18.3-56.8) and 45.5% (16.7-70.7), in the sustained-undetectable, converted and pre-HSCT-positive groups (Gray's p = 0.028). Relative to sustained undetectable MRD, the cause-specific relapse hazard ratio (HR) was 3.17 (95% CI 1.08-9.30) for conversion and 5.68 (1.73-18.67) for pre-HSCT positivity; subdistribution HRs were 3.19 (1.06-9.60) and 4.49 (1.44-14.02). After Benjamini-Hochberg adjustment, sustained undetectable MRD differed from both other trajectories (p = 0.041 for each). Among 86 patients assessed within 90 days before transplantation, the conversion HR was 2.86 (0.96-8.58; Gray's p = 0.085). The HRs for death were 2.05 (0.73-5.79) for conversion and 6.31 (2.24-17.76) for pre-HSCT positivity. NRM, with six events, was described only. CONCLUSIONS: Among patients transplanted in CR1, sustained undetectable MRD identified the lowest estimated relapse incidence, and pre-HSCT positivity was associated with poorer survival. The post-induction result may distinguish relapse risk even when pretransplant MRD is undetectable, although the conversion estimate was imprecise and its interval spanned 1 under the 90-day restriction. These associations do not establish whether treatment to achieve an undetectable result changes posttransplant outcomes.
 
 # 顶刊神经科学
 
@@ -409,26 +409,7 @@
 
 英文摘要：BACKGROUND: The time course of placebo responses in urinary frequency (UF), nocturnal frequency (NO), and mean voided volume (mUV), and the association between changes remain unclear. OBJECTIVE: This study aimed to quantify the time course of placebo responses and examine these associations. DESIGN SETTING AND PARTICIPANTS: Placebo-arm data from randomized controlled trials (RCTs) involving Japanese participants with overactive bladder were extracted and analyzed. OUTCOME MEASUREMENTS AND STATISTICAL ANALYSIS: Pooled mean differences and ratios of means were estimated. The association between changes in mUV and UF was assessed using inverse-variance weighted random-effects meta-regression and sample-size-weighted linear regression models, with analyses stratified by ≤4 versus ≥5 weeks. RESULTS AND LIMITATIONS: In 27 RCTs (3,564 placebo-treated participants), Week 12 changes from baseline were -1.15 voids/24 h for UF (95% CI, -1.35 to -0.95), -0.34 voids/night for NO (-0.43 to -0.24), and +10.1 mL/void for mUV (7.4 to 12.9). Placebo responses were stronger in the early phase and remained sustained thereafter. Between-study heterogeneity was minimal for mUV but substantial for UF and NO. Over time, changes in mUV showed an inverse association with UF reductions (slope, -0.73; 95% CI, -1.23 to -0.22; p = 0.01). Interpretation is limited by reliance on aggregated study-level data from Japanese populations and incomplete reporting of behavioral factors. CONCLUSIONS: Placebo-related increases in mUV and reductions in UF were consistently observed across studies and were inversely associated at the between-study level. These findings support assessing mUV and UF when interpreting placebo responses and treatment effects in OAB trials and clinical practice.
 
-## 4. 乐伐替尼加派姆单抗与舒尼替尼治疗伴或不伴骨转移的晚期肾细胞癌患者：CLEAR 试验分析。
-
-- 英文题目：Lenvatinib plus Pembrolizumab Versus Sunitinib in Patients with Advanced Renal Cell Carcinoma with or without Bone Metastases: Analysis of the CLEAR Trial.
-- 主题：全球学术热点
-- 来源：PubMed
-- 期刊/平台：European urology open science
-- 影响因子：4.5
-- 分区：JCR Q1 / CAS 2区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2027-01-01
-- 分数：65
-- PMID：43169522
-- DOI：10.1016/j.euros.2026.09.012
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43169522/
-
-中文摘要：背景：在 CLEAR 中，无论基线转移的数量/部位/大小如何，仑伐替尼 + 派姆单抗均比舒尼替尼改善了晚期肾细胞癌 (aRCC) 的疗效。目的：我们扩大比较并报告有/无骨转移患者的预后风险评分和其他健康相关生活质量（HRQoL）数据的时间变化。设计背景和参与者：患者 (N = 1069) 被随机 (1:1:1) 接受每日乐伐替尼 (20 mg) 加静脉注射派姆单抗 (200 mg) 第三周、乐伐替尼 + 依维莫司（未报告）或每日舒尼替尼（50 mg；4 周使用/2 周关闭）。结果测量和统计分析：提供了无进展生存期 (PFS)/总生存期 (OS) 的 Kaplan-Meier 图。肿瘤反应由独立审查确定（根据实体瘤反应评估标准 1.1 版）。分析了治疗开始后 6 个月的国际转移性肾细胞癌数据库联盟 (IMDC) 评分变化。在基线、每个 3 周周期的第 1 天以及治疗后评估 HRQoL。没有使用多次测试/估计的调整。结果和局限性：乐伐替尼 + 派姆单抗/舒尼替尼的中位 PFS 为 17.2/5.6 个月（风险比 [HR] = 0.50 [95% 置信区间 {CI} = 0.33-0.77]），骨转移患者为 27.6/9.9 个月（HR = 0.45 [95% CI = 0.36-0.57]）在没有骨转移的患者中。乐伐替尼 + 派姆单抗/舒尼替尼的中位 OS 在有骨转移的患者中为 36.9/31.5 mo (HR = 0.67 [95% CI = 0.44-1.02])，在无骨转移的患者中未达到 58.8 mo (HR = 0.85 [95% CI = 0.65-1.11])。 lenvatinib + pembrolizumab 的 IMDC/Karnofsky 体能状态评分在 6 个月时普遍改善/保持不变；在舒尼替尼组中，由于缺少基线后数据，解释受到限制。乐伐替尼 + 派姆单抗与舒尼替尼组骨转移患者的疼痛量表从基线到治疗后的最小二乘平均差异为 -7.05（95% CI = -14.67 至 0.56）。分析是探索性的；小亚组导致 HRQoL 比较中的置信区间较宽。结论：研究结果与更广泛的证据一致……
-
-英文摘要：BACKGROUND: In CLEAR, lenvatinib + pembrolizumab improved efficacy versus sunitinib in advanced renal cell carcinoma (aRCC) regardless of the number/site/size of baseline metastases. OBJECTIVE: We expand the comparison and report temporal changes in prognostic risk scores and additional health-related quality of life (HRQoL) data in patients with/without bone metastases. DESIGN SETTING AND PARTICIPANTS: Patients (N = 1069) were randomized (1:1:1) to daily lenvatinib (20 mg) plus intravenous pembrolizumab (200 mg) Q3W, lenvatinib + everolimus (not reported), or daily sunitinib (50 mg; 4-wk on/2-wk off). OUTCOME MEASUREMENTS AND STATISTICAL ANALYSIS: Kaplan-Meier plots for progression-free survival (PFS)/overall survival (OS) are provided. Tumor response was determined by independent review (per Response Evaluation Criteria in Solid Tumors version 1.1). International Metastatic Renal Cell Carcinoma Database Consortium (IMDC) score changes 6 mo after treatment initiation were analyzed. HRQoL was assessed at baseline, day 1 of each 3-wk cycle and posttreatment. No adjustments for multiple testing/estimation were used. RESULTS AND LIMITATIONS: Median PFS with lenvatinib + pembrolizumab/sunitinib was 17.2/5.6 mo (hazard ratio [HR] = 0.50 [95% confidence interval {CI} = 0.33-0.77]) in patients with bone metastases and 27.6/9.9 mo (HR = 0.45 [95% CI = 0.36-0.57]) in patients without bone metastases. Median OS with lenvatinib + pembrolizumab/sunitinib was 36.9/31.5 mo (HR = 0.67 [95% CI = 0.44-1.02]) in patients with bone metastases and not reached/58.8 mo (HR = 0.85 [95% CI = 0.65-1.11]) in patients without bone metastases. IMDC/Karnofsky Performance Status scores with lenvatinib + pembrolizumab generally improved/remained constant at 6 mo; in the sunitinib arm, interpretations were limited because of missing postbaseline data. The least squares mean difference from baseline to posttreatment on the pain scale in lenvatinib + pembrolizumab versus sunitinib cohorts of patients with bone metastases was -7.05 (95% CI = -14.67 to 0.56). Analyses were exploratory; small subgroups resulted in wide CIs in HRQoL comparisons. CONCLUSIONS: Findings are consistent with broader evidence supporting lenvatinib + pembrolizumab as a standard-of-care treatment option in first-line aRCC regardless of baseline bone metastasis status.
-
-## 5. 胰高血糖素样肽-1对肥胖女性脂肪组织炎症相关基因表达的影响。
+## 4. 胰高血糖素样肽-1对肥胖女性脂肪组织炎症相关基因表达的影响。
 
 - 英文题目：Effects of glucagon-like peptide-1 on inflammation-related gene expression in adipose tissue of women with obesity.
 - 主题：全球学术热点
@@ -447,7 +428,7 @@
 
 英文摘要：Glucagon-like peptide-1 (GLP-1) is known to have anti-inflammatory activity; however, its effects on the chronic low-grade inflammation present in the adipose tissue of individuals with obesity remain unclear. This study investigated the effect of GLP-1 infusion on inflammation-related gene expression in the adipose tissue of women with obesity. Eleven women with obesity (BMI > 30 kg/m2), aged 28-63 yr, participated in a single-blind, randomized, crossover study comparing 4 h infusions of synthetic human GLP-1 (7-36) at 0.9 pmol/kg/min and saline after overnight fasting. Total RNA was isolated from subcutaneous adipose tissue biopsies collected before and immediately after each infusion. Expression of 249 inflammation-related genes from the Human Inflammation Panel was assessed. Compared with saline infusion, an approximately twofold increase in circulating GLP-1 induced by GLP-1 infusion significantly downregulated the expression of the proinflammatory genes TNF, C2, CD4, and MAPKAPK2 during the fasting state, with a near-significant reduction in MMP9 and IL8 expression. Upregulation of the anti-inflammatory regulator TOLLIP was also observed. Collectively, these results indicate an anti-inflammatory effect of GLP-1. In addition, MAP2K1, MAP2K4, RIPK2, and PLA2G4A genes involved in adipose tissue remodeling, were upregulated during GLP-1 infusion. These findings suggest that physiological increases in circulating GLP-1 exert predominantly anti-inflammatory effects while also initiating transcriptional pathways associated with early adipose tissue remodeling in women with obesity.NEW & NOTEWORTHY This study provides novel evidence that acute glucagon-like peptide-1 (GLP-1) exposure modulates inflammatory gene expression in human adipose tissue in vivo. Using a randomized crossover design, we identify coordinated changes in immune and inflammatory signaling pathways, extending the actions of GLP-1 beyond its established metabolic effects and providing insight into its direct effects on adipose tissue biology.
 
-## 6. 比较多发性硬化症的免疫机制和淋巴细胞耗竭疗法的疗效。
+## 5. 比较多发性硬化症的免疫机制和淋巴细胞耗竭疗法的疗效。
 
 - 英文题目：Comparing the Immune Mechanisms and Efficacy of Lympho-Depleting Therapies in Multiple Sclerosis.
 - 主题：全球学术热点
@@ -466,7 +447,7 @@
 
 英文摘要：Multiple sclerosis (MS) is a chronic autoimmune disorder of the CNS characterized by aberrant immune responses that drive neuroinflammation and neurodegeneration. The central role of adaptive immunity in MS pathogenesis makes T and B cells key targets for immunomodulatory and immunosuppressive therapies, including lympho-depleting therapies. Established lympho-depleting approaches include autologous hematopoietic stem cell transplantation (AHSCT), alemtuzumab, cladribine, and anti-CD20 monoclonal antibodies, while chimeric antigen receptor T-cell therapies targeting B cells and/or plasma cells are emerging as experimental strategies. Lympho-depleting therapies deplete T-cell and B-cell populations to different extents, leading to distinct quantitative and qualitative changes across the innate and adaptive immune compartments. Shared effects include suppression of proinflammatory immune populations and relative expansion of regulatory subsets, whereas the degree of immune renewal seems to differ across therapies. In particular, AHSCT is the only therapy associated with near-complete T-cell and B-cell repertoire renewal, but its efficacy compared with the other lympho-depleting therapies remains to be established. Ongoing head-to-head studies comparing AHSCT with other lympho-depleting therapies are expected to clarify relative efficacy, mechanisms of action, and immunologic correlates of clinical response. The aim of this review is to summarize the available evidence on the immunologic mechanisms of lympho-depleting therapies, including their qualitative and quantitative effects on the innate and adaptive immune compartments and on T-cell and B-cell repertoires, and to discuss how these changes might relate to the extent and durability of clinical response.
 
-## 7. 用于自身免疫性疾病免疫重编程的抗原特异性耐受性纳米囊泡：机制、证据标准和转化挑战。
+## 6. 用于自身免疫性疾病免疫重编程的抗原特异性耐受性纳米囊泡：机制、证据标准和转化挑战。
 
 - 英文题目：Antigen-specific tolerogenic nanovesicles for immune reprogramming in autoimmune diseases: mechanisms, evidence criteria and translational challenges.
 - 主题：全球学术热点
@@ -485,7 +466,7 @@
 
 英文摘要：Autoimmune diseases persist because immune recognition, tissue repair and peripheral tolerance become uncoupled. Current therapies can blunt inflammation, prevent relapses and limit organ damage, but most do so by broad immune inhibition, cytokine blockade or lymphocyte depletion. They rarely correct the antigen-specific circuits that sustain autoreactivity. Antigen-specific immunotherapy therefore sets a sharper therapeutic goal: to restrain pathogenic self-reactive T- and B-cell responses while preserving protective immunity. Nanovesicles, including extracellular vesicles, engineered extracellular vesicles, exosome-mimetic vesicles and selected biomimetic membrane vesicles, are attractive in this setting because they can package antigenic cargo together with membrane-associated context, regulatory nucleic acids and tissue-targeting features. Their promise, however, is also their problem. A vesicle that reduces cytokines or improves an animal disease score is not necessarily tolerogenic, and a tolerogenic effect is not necessarily antigen specific.This narrative review evaluates antigen-specific tolerogenic nanovesicles through that stricter lens. Drawing on English-language preclinical studies, early clinical evidence and relevant extracellular-vesicle guidance available through June 2026, we discuss platform categories, antigen selection and loading, cellular targets of immune reprogramming, disease-specific opportunities in multiple sclerosis, type 1 diabetes, rheumatoid arthritis, systemic lupus erythematosus and inflammatory bowel disease, with celiac disease as a clinical comparator, and the translational tests needed for clinical development. We emphasize where vesicles may offer a real advantage over simpler antigen-delivery or nanomedicine strategies, and where their biological complexity may instead create manufacturing, potency and safety liabilities.
 
-## 8. 慢性鼻窦炎与中风和痴呆的关联：炎症和脑脊液动态。
+## 7. 慢性鼻窦炎与中风和痴呆的关联：炎症和脑脊液动态。
 
 - 英文题目：Association of Chronic Sinusitis With Stroke and Dementia: Inflammation and CSF Dynamics.
 - 主题：全球学术热点
@@ -503,6 +484,25 @@
 中文摘要：背景和目的：慢性鼻窦炎（CS）是一种常见的炎症性疾病，与中风、冠心病（CHD）和痴呆的风险增加相关，尽管许多研究都是横断面设计。全身炎症的增加被认为是介导途径，尽管局部感染通过连接鼻粘膜和筛板与颅内室的鼻淋巴途径传播也可能有所贡献。这可能会损害脑脊液动力学，可能与脑小血管疾病（cSVD）有关，其中涉及类淋巴衰竭。我们研究了 CS 与血管和认知结果的关联，并探索了潜在的炎症和脑脊液动力学相关途径。方法：我们在英国生物银行前瞻性队列中研究了 CS 与中风、冠心病和痴呆的关系，并确定循环炎症标志物是否介导任何关联。我们进一步评估了使用 Lund-Mackay 评分量化的鼻旁窦混浊严重程度是否与 cSVD 成像标记物（脑微出血、腔隙和白质高信号 [WMH]）、CSF 动力学和在有症状的 cSVD 队列中通过 11C-PK11195 PET 评估的神经炎症相关。结果：在英国生物银行（n = 499,162；中位年龄 58 岁；54.4% 女性；中位随访时间 14.1 年）中，CS (n = 5,000) 与缺血性中风 (IS) 风险增加相关（风险比 [HR] 1.394，95% CI 1.180-1.648）、CHD（HR 1.166， 95% CI 1.049-1.295）和痴呆（HR 1.692，95% CI 1.476-1.940）。 C反应蛋白、白细胞计数、中性粒细胞与淋巴细胞比率和白细胞介素 6 介导 CS 和 CHD/IS 之间的关联（约 1%-10.7%），其中白细胞介素 6 还介导 2.8% 的 CS 痴呆关联。在 cSVD 队列中（n = 678，中位年龄 67.1 岁；58.0% 女性），较高的 Lund-Mackay 评分与腔隙增加（β = 0.089，95% CI 0.032-0.147）和脑微出血（β = 0.106，95% CI 0.050-0.162）相关，但与白质损伤（WMH 和平均扩散率）也与 11C-PK11195 配体结合或 CSF 动力学标记物无关。讨论：CS 是关联的……
 
 英文摘要：BACKGROUND AND OBJECTIVES: Chronic sinusitis (CS) is a common inflammatory disorder associated with an increased risk of stroke, coronary heart disease (CHD), and dementia, although many studies were cross-sectional design. Increased systemic inflammation has been suggested as mediating pathway, although local infectious spread through nasal lymphatic pathways connecting the nasal mucosa and cribriform plate to intracranial compartments may also contribute. This could impair CSF dynamics, potentially relevant to cerebral small vessel disease (cSVD), in which glymphatic failure has been implicated. We investigated associations of CS with vascular and cognitive outcomes and explored potential inflammatory and CSF dynamics-related pathways. METHODS: We examined relationships of CS with incident stroke, CHD, and dementia in the prospective UK Biobank cohort and determined whether circulating inflammatory markers mediated any association. We further evaluated whether paranasal sinus opacification severity, quantified using Lund-Mackay scores, was associated with cSVD imaging markers (cerebral microbleeds, lacunes, and white matter hyperintensities [WMHs]), CSF dynamics, and neuroinflammation assessed on 11C-PK11195 PET across symptomatic cSVD cohorts. RESULTS: In the UK Biobank (n = 499,162; median age 58 years; 54.4% female; median follow-up 14.1 years), CS (n = 5,000) was associated with increased risks of ischemic stroke (IS) (hazard ratio [HR] 1.394, 95% CI 1.180-1.648), CHD (HR 1.166, 95% CI 1.049-1.295), and dementia (HR 1.692, 95% CI 1.476-1.940). C-reactive protein, white blood cell count, neutrophil-to-lymphocyte ratio, and interleukin-6 mediated associations between CS and CHD/IS (approximately 1%-10.7%), with interleukin-6 also mediating 2.8% of the CS-dementia association. In the cSVD cohort (n = 678, median age 67.1 years; 58.0% female), higher Lund-Mackay scores were associated with increased lacunes (β = 0.089, 95% CI 0.032-0.147) and cerebral microbleeds (β = 0.106, 95% CI 0.050-0.162) but weakly or not associated with white matter damage (WMH and mean diffusivity) nor with 11C-PK11195 ligand binding or CSF dynamics markers. DISCUSSION: CS was associated with increased risks of ischemic stroke, CHD, and dementia, and with cSVD imaging markers, but primarily with its focal lesions such as lacunes and cerebral microbleeds rather than diffuse white matter damage. These associations may be partially related to systemic inflammation. Causal inference remains limited by residual confounding and observational design.
+
+## 8. 单细胞 RNA 测序揭示了噪声引起的耳鸣中与 GLP-1 受体激动剂 exendin-4 相关的小胶质细胞重塑。
+
+- 英文题目：Single‑cell RNA sequencing reveals microglial remodelling associated with the GLP‑1 receptor agonist exendin‑4 in noise‑induced tinnitus.
+- 主题：全球学术热点
+- 来源：PubMed
+- 期刊/平台：International journal of molecular medicine
+- 影响因子：5.8
+- 分区：JCR Q1 / CAS 2区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2027-01-01
+- 分数：51
+- PMID：43136033
+- DOI：10.3892/ijmm.2026.6069
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43136033/
+
+中文摘要：胰高血糖素样肽 1 受体 (GLP-1R) 激动剂已成为中枢神经系统神经炎症和神经元弹性的潜在调节剂，但它们对噪声引起的中枢听觉功能障碍的影响仍知之甚少。本研究调查了 GLP-1R 激动剂 exendin-4 (EX-4) 是否通过重塑初级听觉皮层的免疫神经微环境来促进噪声诱发的耳鸣样行为的恢复 (A1)。雄性 Sprague-Dawley 大鼠连续 7 天暴露于 100 dB 声压级的 16 kHz 窄带噪声下，每天 4 小时，并在每次暴露后立即接受 EX-4（1 nmol/kg，腹腔注射）或生理盐水。声惊跳反射的纵向听觉脑干反应、前脉冲抑制和间隙前脉冲抑制评估与 A1 的单细胞 RNA 测序、组织学和蛋白质分析以及互补的大鼠小胶质细胞和小胶质细胞神经元 Transwell 实验相结合。 EX-4 加速了听觉阈值恢复并改善了声惊跳反射 (GPIAS) 性能的间隙预脉冲抑制，而前脉冲抑制没有显着变化，支持耳鸣样行为的改善。单细胞分析显示 EX-4 相关的小胶质细胞状态重塑、白细胞介素 33 (Il33) 表达增加、小胶质细胞 NLR 家族 Pyrin 结构域 3 (Nlrp3) 表达减少以及神经元转录变化伴随脑源性神经营养因子 (Bdnf) 表达增加。在 A1 中，EX-4 减少了 NLRP3 相关的小胶质细胞炎症以及细胞凋亡和细胞焦亡相关的损伤信号，同时增加了 IL-33 阳性小胶质细胞的数量并增强了 BDNF 和神经生长因子 (NGF) 的表达。在体外，EX-4 抑制大鼠小胶质细胞的炎症和细胞死亡相关反应，增加神经元中的神经元核 (NeuN) 和 BDNF 阳性，同时减少裂解的 caspase-3 和末端脱氧核苷酸转移酶 dUTP 缺口标记 (TUNEL) 信号。 IL-33 中和减弱了这些影响。这些发现将 GLP-1R 激动剂的神经保护和免疫调节作用扩展到噪声诱导的……
+
+英文摘要：Glucagon‑like peptide‑1 receptor (GLP‑1R) agonists have emerged as potential modulators of neuroinflammation and neuronal resilience in the central nervous system, but their effects on noise‑induced central auditory dysfunction remain poorly understood. The present study investigated whether exendin‑4 (EX‑4), a GLP‑1R agonist, promotes recovery from noise‑induced tinnitus‑like behaviour by remodelling the immune‑neural microenvironment of the primary auditory cortex (A1). Male Sprague‑Dawley rats were exposed to 16‑kHz narrowband noise at 100 dB sound pressure level for 4 h/day for 7 consecutive days and received EX‑4 (1 nmol/kg, intraperitoneally) or saline immediately after each exposure. Longitudinal auditory brainstem response, prepulse inhibition, and gap prepulse inhibition assessments of the acoustic startle reflex were integrated with single‑cell RNA sequencing of A1, histological and protein analyses, and complementary rat microglial and microglia‑neuron Transwell experiments. EX‑4 accelerated auditory threshold recovery and improved Gap Prepulse Inhibition of the Acoustic Startle Reflex (GPIAS) performance without significant changes in prepulse inhibition, supporting an improvement in tinnitus‑like behaviour. Single‑cell analysis revealed EX‑4‑associated microglial‑state remodelling, increased interleukin‑33 (Il33) expression, reduced microglial NLR family pyrin domain‑containing 3 (Nlrp3) expression, and neuronal transcriptional changes accompanied by increased brain‑derived neurotrophic factor (Bdnf) expression. In A1, EX‑4 reduced NLRP3‑associated microglial inflammation and apoptosis‑ and pyroptosis‑associated injury signals, while increasing IL‑33‑positive microglia and enhancing BDNF and nerve growth factor (NGF) expression. In vitro, EX‑4 suppressed inflammatory and cell‑death‑associated responses in rat microglia and increased neuronal nuclei (NeuN) and BDNF positivity in neurons while reducing cleaved caspase‑3 and terminal deoxynucleotidyl transferase dUTP nick‑end labeling (TUNEL) signals. IL‑33 neutralisation attenuated these effects. These findings extend the neuroprotective and immunomodulatory actions of GLP‑1R agonism to noise‑induced central auditory pathology and identify coordinated suppression of inflammatory injury and enhancement of neurotrophic support, with IL‑33 emerging as a candidate mediator of protective microglia‑neuron communication.
 
 # 国内外医学与医药新闻
 
@@ -563,26 +563,7 @@
 
 英文摘要：Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound. Patients reported menstrual irregularities, chills, hot flashes, and other symptoms that may be underrepresented in clinical trials and official safety documents. Fatigue was also surprisingly common, ranking as the second most frequently reported complaint.
 
-## 4. 吃鱼油吗？一个简单的开关即可帮助您多吸收 25% 的 omega-3
-
-- 英文题目：Taking fish oil? A simple switch could help you absorb 25% more omega-3s
-- 主题：国内外医学与医药新闻
-- 来源：ScienceDaily Health Medicine
-- 期刊/平台：ScienceDaily Health Medicine
-- 影响因子：待核实
-- 分区：待核实
-- 指标来源：未匹配
-- 日期：Tue, 08 De
-- 分数：48
-- PMID：N/A
-- DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261208005149.htm
-
-中文摘要：一项临床试验发现，咀嚼式鱼油补充剂的 omega-3 总体吸收量比传统软胶囊高 25%，血液峰值水平高 50%。研究结果表明，补充剂形式的简单改变可以帮助身体更快、更有效地吸收 omega-3。
-
-英文摘要：A clinical trial found that chewable fish oil supplements delivered 25% greater overall omega-3 absorption and 50% higher peak blood levels than conventional soft-gel capsules. The findings suggest that a simple change in supplement format could help the body absorb omega-3s faster and more efficiently.
-
-## 5. 扭转认知能力下降的看似显而易见的方法却未能通过重大测试
+## 4. 扭转认知能力下降的看似显而易见的方法却未能通过重大测试
 
 - 英文题目：A seemingly obvious way to reverse cognitive decline just failed a major test
 - 主题：国内外医学与医药新闻
@@ -601,7 +582,7 @@
 
 英文摘要：Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especially important for protecting brain health.
 
-## 6. 一种简单的药丸可以显着改善中风后的恢复
+## 5. 一种简单的药丸可以显着改善中风后的恢复
 
 - 英文题目：A simple pill could dramatically improve recovery after a stroke
 - 主题：国内外医学与医药新闻
@@ -619,6 +600,25 @@
 中文摘要：一项重大临床试验发现，口服药物依达拉奉有助于保护大脑免受氧化损伤，从而显着改善中风恢复。近三分之二的接受治疗的患者在 90 天后几乎没有或没有出现残疾，而接受安慰剂的患者中只有不到一半的人出现残疾。
 
 英文摘要：A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.
+
+## 6. 免疫细胞打开青少年大脑中的育儿回路
+
+- 英文题目：Immune Cells Switch On Parenting Circuit in Juvenile Brains
+- 主题：国内外医学与医药新闻
+- 来源：Neuroscience News
+- 期刊/平台：Neuroscience News
+- 影响因子：待核实
+- 分区：待核实
+- 指标来源：未匹配
+- 日期：Thu, 10 De
+- 分数：44
+- PMID：N/A
+- DOI：N/A
+- PubMed/原文链接：https://neurosciencenews.com/microglia-parenting-neuroscience-32477/
+
+中文摘要：<a href="https://neurosciencenews.com/microglia-parenting-neuroscience-32477/" rel="nofollow" title="免疫细胞打开青少年大脑中的育儿电路"><img alt="这显示了小胶质细胞。" class =“webfeedsFeaturedVisual wp-post-image”height =“770”src =“https://neurosciencenews.com/files/2026/12/microglia-parenting-medial-preoptic-area-neuroscience-1155x770.jpg”style =“浮动：左；边距右：5px；” width="1155" /></a>照顾本能的出现比预期要早得多，早在青春期或之前的经历之前。研究人员发现，在幼年小鼠中，称为小胶质细胞的大脑免疫细胞在第 14 天到第 15 天之间会在一夜之间修剪神经连接，从而打开内侧视前区的养育回路。
+
+英文摘要：<a href="https://neurosciencenews.com/microglia-parenting-neuroscience-32477/" rel="nofollow" title="Immune Cells Switch On Parenting Circuit in Juvenile Brains"><img alt="This shows microglia." class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/12/microglia-parenting-medial-preoptic-area-neuroscience-1155x770.jpg" style="float: left; margin-right: 5px;" width="1155" /></a>Caregiving instincts emerge far earlier than expected, long before puberty or prior experience. Researchers discovered that brain immune cells called microglia prune neural connections overnight between days 14 and 15 in juvenile mice, switching on the medial preoptic area parenting circuit.
 
 ## 7. 突破性药物可逆转皮肤衰老迹象并显着加速愈合
 
@@ -662,11 +662,11 @@
 
 - 英文题目：The secret to better brain stimulation may be all in the timing
 - 主题：国内外医学与医药新闻
-- 来源：ScienceDaily Health Medicine
-- 期刊/平台：ScienceDaily Health Medicine
-- 影响因子：待核实
-- 分区：待核实
-- 指标来源：未匹配
+- 来源：ScienceDaily Mind Brain
+- 期刊/平台：ScienceDaily Mind Brain
+- 影响因子：10+
+- 分区：JCR Q1 / CAS 1区
+- 指标来源：内置参考表
 - 日期：Thu, 10 De
 - 分数：40
 - PMID：N/A
@@ -677,25 +677,21 @@
 
 英文摘要：Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make treatments significantly more consistent and precise.
 
-## 10. 植入肌肉的微小磁铁可以让假手感觉真实
+## 10. 科学家破解了拯救生命的抗癌药物的大自然秘密配方
 
-- 英文题目：Tiny magnets implanted in muscles could make prosthetic hands feel real
+- 英文题目：Scientists crack nature’s secret recipe for a lifesaving cancer drug
 - 主题：国内外医学与医药新闻
 - 来源：ScienceDaily Health Medicine
 - 期刊/平台：ScienceDaily Health Medicine
 - 影响因子：待核实
 - 分区：待核实
 - 指标来源：未匹配
-- 日期：Wed, 09 De
-- 分数：34
+- 日期：Sat, 12 De
+- 分数：40
 - PMID：N/A
 - DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261208005152.htm
+- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261212075349.htm
 
-中文摘要：科学家们发现了大脑处理运动的一种令人惊讶的方式，表明它将肌肉感觉解释为协调的模式而不是孤立的信号。这一发现可能有助于创造出感觉和移动更自然的假肢。
+中文摘要：科学家们已经解开了生产强效抗癌药物的完整生物配方，并成功改造了烟草植物来生产这种药物。这一突破可能会改变紫杉醇的生产方式，从而有可能降低成本并扩大获得挽救生命的癌症治疗的机会。
 
-英文摘要：Scientists have uncovered a surprising way the brain processes movement, revealing that it interprets muscle sensations as coordinated patterns rather than isolated signals. The discovery could help create prosthetic limbs that feel and move more naturally.
-
-## 抓取提示
-
-- Medical news Neuroscience News: feed parse failed
+英文摘要：Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.
