@@ -1,12 +1,50 @@
 # 神外文献日报 V2
 
-生成时间：2026-12-20 10:23:52
+生成时间：2026-12-21 10:40:57
 核心神外文献数量：10
 全部条目数量：36
 
 > 医学科研文献雷达；正式引用前请核对原文。
 
-## 1. 使用非厄米特 MXene 光电生物传感器灵敏检测外泌体。
+## 1. 鼻内施用人类脱落乳牙干细胞可改善阿尔茨海默病小鼠的认知障碍和神经炎症：一项机制研究。
+
+- 英文题目：Intranasal administration of stem cells from human exfoliated deciduous teeth ameliorates cognitive impairment and neuroinflammation in Alzheimer's disease mice: a mechanistic study.
+- 主题：创伤性脑损伤
+- 来源：PubMed
+- 期刊/平台：Neuroscience
+- 影响因子：2.8
+- 分区：JCR Q3 / CAS 4区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-19
+- 分数：95
+- PMID：43216705
+- DOI：10.1016/j.neuroscience.2026.12.030
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43216705/
+
+中文摘要：阿尔茨海默病（AD）是一组主要以认知能力下降为特征的神经退行性疾病。由过度神经胶质激活引起的慢性神经炎症是需要新型抗炎疗法的关键病理机制。来自人类脱落乳牙 (SHED) 的干细胞具有独特的免疫调节特性，有望用于神经系统疾病的治疗。本研究探讨了 AD 模型中鼻内 SHED 递送的效果、剂量反应关系和分子机制。来自 C57BL/6 小鼠的淀粉样β肽 1-42 (Aβ1-42) 寡聚物刺激的 BV2 小胶质细胞模型检测到炎症细胞因子（IL-6、TNF-α、IFN-γ、IL-10）、小胶质细胞标记物（CD86、CD206）和 NLRP3 炎性体成分的 mRNA 水平。 Aβ1-42 用于创建 AD 小鼠。通过双侧鼻内滴注给予三种 SHED 浓度（低、中、高），持续 14 天。通过 Morris 水迷宫和 Y 迷宫评估行为表现。我们定量了海马组织和脑脊液 (CSF) 中的细胞因子，并检查了脉络丛 (CP) 上皮细胞中 Toll 样受体 4 (TLR4) 和核因子 κB p65 (NF-κB p65) 的表达，并通过蛋白质印迹进行验证。在体外，SHED 抑制 BV2 促炎表型（减少 CD86），促进抗炎表型（增加 CD206），并抑制 NLRP3 炎性体激活。在体内，SHED 治疗没有引起严重的不良事件。 SHED 剂量依赖性地挽救 AD 小鼠的空间学习缺陷、减弱 Aβ1-42 沉积、平衡细胞因子并抑制 CP TLR4/NF-κB p65 信号传导；中等浓度产生最佳效果。这项研究表明，鼻内 SHED 通过剂量反应曲线调节 TLR4/NF-κB 通路，支持 SHED 转化和个性化 AD 治疗，从而安全地改善 AD 相关的认知障碍和神经炎症。
+
+英文摘要：Alzheimer's disease (AD) is a group of neurodegenerative disorders characterized primarily by cognitive decline. Chronic neuroinflammation driven by excessive glial activation is a key pathological mechanism requiring novel anti-inflammatory therapies. Stem cells from human exfoliated deciduous teeth (SHEDs) have unique immunomodulatory properties and show promise for neurological disease treatment. This study investigates intranasal SHEDs delivery's effects, dose-response relationship, and molecular mechanisms in an AD model. An amyloid-β peptide 1-42 (Aβ1-42) oligomer-stimulated BV2 microglial model from C57BL/6 mice detected mRNA levels of inflammatory cytokines (IL-6, TNF-α, IFN-γ, IL-10), microglial markers (CD86, CD206), and NLRP3 inflammasome components. Aβ1-42 was used to create AD mice. Three SHEDs concentrations (low, medium, high) were given via bilateral intranasal instillation for 14 days. Behavioral performance was assessed with Morris water maze and Y-maze. We quantified cytokines in hippocampal tissue and Cerebrospinal fluid (CSF), and examined Toll-like receptor 4 (TLR4) and nuclear factor κB p65 (NF-κB p65) expression in choroid plexus (CP) epithelial cells, validated by Western blot. In vitro, SHEDs suppressed BV2 pro-inflammatory phenotype (reduced CD86), promoted anti-inflammatory phenotype (increased CD206), and inhibited NLRP3 inflammasome activation. In vivo, SHEDs treatment caused no severe adverse events. SHEDs dose-dependently rescued AD mice's spatial learning deficits, attenuated Aβ1-42 deposition, balanced cytokines and inhibited CP TLR4/NF-κB p65 signaling; medium concentration yielded optimal effects. This study shows intranasal SHEDs safely ameliorate AD-related cognitive impairment and neuroinflammation by regulating the TLR4/NF-κB pathway with a dose-response profile, supporting SHEDs translation and personalized AD therapies.
+
+## 2. 胶质母细胞瘤中的细胞外囊泡：神经分泌组的功能意义、肿瘤微环境和 CD9 的新兴作用。
+
+- 英文题目：Extracellular Vesicles in Glioblastoma: Functional Implications of the Neural Secretome, Tumour Microenvironment, and the Emerging Role of CD9.
+- 主题：创伤性脑损伤
+- 来源：PubMed
+- 期刊/平台：The international journal of biochemistry & cell biology
+- 影响因子：2.8
+- 分区：JCR Q3 / CAS 3区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-19
+- 分数：85
+- PMID：43216651
+- DOI：10.1016/j.biocel.2026.107097
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43216651/
+
+中文摘要：胶质母细胞瘤（GB）是最具侵袭性的成人脑肿瘤，其特点是显着的异质性、表型可塑性和对标准疗法的耐药性。越来越多的证据表明，细胞外囊泡 (EV) 是肿瘤微环境 (TME) 内非细胞自主通讯的中心介质，而四跨膜蛋白 CD9 是 EV 生物发生、货物选择、膜稳定性和摄取的关键组织者。本综述重点关注 GB 中的 CD9-EV 轴，并整合了很少一起考虑的三个观点：（i）CD9 作为 GB 侵袭性的预后标记和功能驱动因素的作用； (ii) CD9 阳性 EV 对肿瘤微环境串扰的贡献； (iii) 神经干细胞 (NSC) 衍生的 EV 的治疗潜力，包括 NSC 和肿瘤细胞之间的双向信号传导。肿瘤源性 EV 通过将致癌蛋白和非编码 RNA 转移至受体细胞来促进免疫抑制、血管生成和侵袭，而 CD9 过度表达与 GB 侵袭性增加和患者预后较差相关。相反，NSC 衍生的 EV 表现出内在的大脑靶向能力，可以穿过血脑屏障（BBB），并携带据报道可以抑制胶质母细胞瘤干细胞生长并诱导细胞凋亡的抗肿瘤分子。新发现还支持双向通讯轴，其中肿瘤衍生因子调节 NSC 衍生的 EV，增强干性相关标记，例如 CD9 和 CD133。总体而言，CD9-EV 通讯轴成为 GB 进展的关键调节因子，也是治疗干预的一个有希望的（尽管在很大程度上仍处于临床前）目标，而 NSC 衍生的 EV 构成了靶向药物输送和抗肿瘤治疗的多功能平台。
+
+英文摘要：Glioblastoma (GB) is the most aggressive adult brain tumour and is characterized by marked heterogeneity, phenotypic plasticity, and resistance to standard therapies. Accumulating evidence indicates that extracellular vesicles (EVs) are central mediators of non-cell-autonomous communication within the tumour microenvironment (TME), and that the tetraspanin CD9 is a key organizer of EV biogenesis, cargo selection, membrane stability, and uptake. This review focuses on the CD9-EV axis in GB and integrates three perspectives that are seldom considered together: (i) the role of CD9 as a prognostic marker and functional driver of GB aggressiveness; (ii) the contribution of CD9-positive EVs to tumour-microenvironment crosstalk; and (iii) the therapeutic potential of neural stem cell (NSC)-derived EVs, including the bidirectional signalling between NSCs and tumour cells. Tumour-derived EVs promote immunosuppression, angiogenesis, and invasion by transferring oncogenic proteins and non-coding RNAs to recipient cells, and CD9 overexpression is associated with increased GB aggressiveness and poorer patient prognosis. Conversely, NSC-derived EVs exhibit intrinsic brain-targeting capacity, can cross the blood-brain barrier (BBB), and carry anti-tumour molecules reported to inhibit glioblastoma stem cell growth and induce apoptosis. Emerging findings also support a bidirectional communication axis in which tumour-derived factors modulate NSC-derived EVs, reinforcing stemness-associated markers such as CD9 and CD133. Overall, the CD9-EV communication axis emerges as a critical regulator of GB progression and a promising, though still largely preclinical, target for therapeutic intervention, whereas NSC-derived EVs constitute a versatile platform for targeted drug delivery and anti-tumour therapy.
+
+## 3. 使用非厄米特 MXene 光电生物传感器灵敏检测外泌体。
 
 - 英文题目：Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor.
 - 主题：干细胞与外泌体
@@ -25,7 +63,7 @@
 
 英文摘要：Refractive-index sensing and fingerprint spectroscopy have enabled label-free, non-destructive and real-time biodetection. However, both approaches face inherent challenges: refractive-index sensing lacks the specificity and subtlety to discriminate similar analytes in trace-level detection, while fingerprint-based identification largely relies on prior knowledge of spectra and struggles with complex multi-component samples. Exosomes, nanoscale extracellular vesicles that serve as critical biomarkers for early cancer detection, exemplify a class of analytes that still remains challenging under the above optical methods. Here we introduce a biosensing strategy that integrates two-dimensional spray-coated MXene nanosheets with a non-Hermitian platform. We successfully distinguish exosomes derived from human gastric carcinoma and gastric epithelial cells-which exhibit nearly identical optical characteristics-achieving a limit of detection of 103 particles per millilitre, while also highlighting the translational potential of this strategy for clinical application. Our sensitive non-Hermitian biosensor and flexible spray-coated testing strategy demonstrate broad applicability in on-chip diagnostics, quantum-material-based sensors and hybrid optoelectronic systems.
 
-## 2. MSC-EV 分泌和货物的生物物理重编程通过 miR-132-3p-HBEGF 靶向赋予疾病微环境依赖性免疫治疗优势。
+## 4. MSC-EV 分泌和货物的生物物理重编程通过 miR-132-3p-HBEGF 靶向赋予疾病微环境依赖性免疫治疗优势。
 
 - 英文题目：Biophysical reprogramming of MSC-EV secretion and cargo confers disease microenvironment-dependent immunotherapeutic superiority via of miR-132-3p-HBEGF targeting.
 - 主题：干细胞与外泌体
@@ -44,7 +82,26 @@
 
 英文摘要：The scalable production of therapeutic extracellular vesicles (EVs) from mesenchymal stem cells (MSCs) remains a critical bottleneck for clinical translation. Here, we engineer a polyethylene terephthalate (PET) fiber fixed-bed bioreactor (Ad60) that supports long-term MSC culture and doubles the yield of EVs compared with a conventional 2D system. Mechanistically, PET fiber-mediated three-dimensional (3D) culture activates SPP1-SRC-PI3K-AKT signaling, which contributes to increased Rab27b GTP loading and enhanced EV secretion. Beyond yield, 3D culture selectively remodels EV cargo. The resulting 3D-EVs are enriched in miR-132-3p, which targets the 3'UTR of heparin-binding EGF (HBEGF), simultaneously blocking EGFR/ERBB4 phosphorylation and suppressing NF-κB, JAK-STAT3, and MAPK signaling in keratinocytes. This cascade reduces proinflammatory cytokine output, indirectly attenuating Th17 differentiation and IL-17 signaling in an imiquimod-induced psoriasis model. In contrast, in bleomycin-induced pulmonary fibrosis, where tissue HBEGF expression is low, 2D- and 3D-EVs exhibited comparable efficacy in restricting Th17 accumulation and attenuating fibrotic remodeling. This functional difference is consistent with a target-contingent response in which the therapeutic advantage of 3D-EVs may depend on the abundance of microenvironmental HBEGF. Collectively, our findings establish an integrated platform that links scalable EV manufacturing to mechanistically defined therapeutic potency. Furthermore, they provide a conceptual framework for understanding how manufacturing conditions shape the immunomodulatory efficacy of EVs in a disease context-dependent manner.
 
-## 3. 在基于美法仑的自体干细胞移植治疗新诊断的多发性骨髓瘤期间，使用 G-CSF 类似物 tbo-Filgrastim 进行化疗增敏：一项随机、开放标签的 II 期试验。
+## 5. 爆炸暴露后持续神经病理变化的证据：机制和候选生物标志物。
+
+- 英文题目：Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers.
+- 主题：创伤性脑损伤
+- 来源：PubMed
+- 期刊/平台：Neuroscience and biobehavioral reviews
+- 影响因子：7.9
+- 分区：JCR Q1 / CAS 1区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-19
+- 分数：73
+- PMID：43216731
+- DOI：10.1016/j.neubiorev.2026.107154
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43216731/
+
+中文摘要：爆炸暴露是否会导致短暂的紊乱或持续的神经病理学仍然悬而未决。本综述重点关注具有明确暴露或临床诊断和定时结果的研究，将临床诊断的爆炸相关创伤性脑损伤 (bTBI) 与未确定 TBI 的重复低水平爆炸暴露 (LLBE) 区分开来。纵向 bTBI 队列显示出异质的残疾轨迹，而 LLBE 队列报告了结果特异性功能成像或短窗口液体变化，同时脑容量、认知和选定的血液标记物没有发现。在实验模型中，爆炸载荷会破坏神经血管单元、神经胶质和外周免疫信号、突触线粒体呼吸、白质完整性和蛋白质稳态；恢复与持久性取决于模型、曝光时间表和曝光间隔。目前的人类证据既没有建立跨暴露环境的共同致病轨迹，也没有建立明确的神经退行性疾病的进展。胶质原纤维酸性蛋白 (GFAP) 和泛素 C 末端水解酶 L1 (UCH-L1) 联合检测可为选定的一般 TBI 设置中的急性头部计算机断层扫描决策提供信息，而神经丝、tau 相关检测和高级神经影像需要纵向爆炸特异性验证以进行监测或预后。临床前干预结果同样取决于治疗时机和随访持续时间，从而确定最迫切需要纵向验证的地方。
+
+英文摘要：Whether blast exposure causes transient disturbance or persistent neuropathology remains unresolved. Focusing on studies with defined exposures or clinical diagnoses and timed outcomes, this review separates clinically diagnosed blast-related traumatic brain injury (bTBI) from repetitive low-level blast exposure (LLBE) without established TBI. Longitudinal bTBI cohorts show heterogeneous disability trajectories, whereas LLBE cohorts report outcome-specific functional imaging or short-window fluid shifts alongside null findings in brain volume, cognition, and selected blood markers. In experimental models, blast loading disrupts the neurovascular unit, glial and peripheral immune signalling, synaptic mitochondrial respiration, white-matter integrity, and protein homeostasis; recovery versus persistence depends on the model, exposure schedule, and inter-exposure interval. Current human evidence establishes neither a shared pathogenic trajectory across exposure contexts nor progression to a defined neurodegenerative disease. Combined glial fibrillary acidic protein (GFAP) and ubiquitin C-terminal hydrolase L1 (UCH-L1) testing informs acute head computed tomography decisions in selected general TBI settings, whereas neurofilament, tau-related assays, and advanced neuroimaging require longitudinal blast-specific validation for monitoring or prognosis. Preclinical intervention outcomes likewise depend on treatment timing and follow-up duration, defining where longitudinal validation is most urgently needed.
+
+## 6. 在基于美法仑的自体干细胞移植治疗新诊断的多发性骨髓瘤期间，使用 G-CSF 类似物 tbo-Filgrastim 进行化疗增敏：一项随机、开放标签的 II 期试验。
 
 - 英文题目：Chemosensitization with the G-CSF Analog tbo-Filgrastim during Melphalan-Based Autologous Stem Cell Transplant for Newly Diagnosed Multiple Myeloma: A Randomized, Open-Label, Phase II Trial.
 - 主题：脑积水与脑脊液循环
@@ -63,45 +120,7 @@
 
 英文摘要：BACKGROUND: Melphalan-based autologous hematopoietic cell transplant (AHCT) remains the standard-of-care in fit patients with newly diagnosed multiple myeloma (NDMM). Attempts to optimize pre-AHCT conditioning have largely led to increased toxicity without improving survival. Prior work has demonstrated that myeloma cells derive significant protection from chemotherapeutic agents from the bone marrow niche, receiving pro-survival signals from a variety of proteins including CXCL12, IGF1, IL-6 and BAFF. Pre-clinical studies have shown that G-CSF analogs can "reprogram" key cell populations within the bone marrow microenvironment and may deprive myeloma cells of key pro-survival signals in the peri-transplant period, potentially leading to higher rates of complete response and improved duration of disease control. OBJECTIVES: The primary objective of this study was to characterize the impact of the G-CSF analog tbo-filgrastim administered prior to melphalan-based conditioning on depth and duration of disease response in patients undergoing AHCT for NDMM. STUDY DESIGN: This is a single center, investigator-initiated, phase II open label randomized trial enrolling patients undergoing AHCT for NDMM. The study enrolled 91 patients undergoing AHCT, who were randomized 1-to-1 to intervention (tbo-filgrastim administered days -7 to -2 prior to AHCT) or control (standard of care). The primary endpoint was complete response rate (CRR) per International Working Group Criteria at day +100 following AHCT. Progression-free survival (PFS) and overall survival (OS) were key secondary endpoints. RESULTS: Between January 2015 and August 2017, 118 patients were consented, 91 patients were randomized and 89 patients underwent transplant and were included in the analysis. Tbo-filgrastim was well-tolerated, with no dose holds due to adverse events, including leukocytosis. Interim analysis demonstrated a similar CRR in the intervention (40%) versus control (38%) group, which met a pre-specified futility threshold. Therefore, study enrollment was stopped. After a median follow-up of 9.1 years, no statistically significant difference in PFS and OS were observed between intervention and control arms. Correlative studies in a subset of patients showed CXCL12, IGF1 and BAFF downregulation following tbo-filgrastim treatment and decreased plasmacytoid dendritic cells in the bone marrow, consistent with prior pre-clinical work. CONCLUSION: This randomized phase II investigator-initiated trial did not meet its primary endpoint of improved CRR and no difference was observed in key clinical secondary endpoints, despite over 9 years of follow-up. Consequently, addition of tbo-filgrastim to standard-of-care AHCT is not warranted. However, we did demonstrate that tbo-filgrastim has a significant impact on the marrow microenvironment and the use of G-CSF analogs with other agents targeting the CXCR4-CXCL12 axis may be a promising area of study in combination with modern immunotherapies for MM.
 
-## 4. HIV 感染患者和同种异体造血干细胞移植受者中的耶氏肺囊虫肺炎：一项比较队列研究。
-
-- 英文题目：Pneumocystis jirovecii Pneumonia in Patients with HIV Infection and Allogeneic Hematopoietic Stem Cell Transplant Recipients: A Comparative Cohort Study.
-- 主题：干细胞与外泌体
-- 来源：PubMed
-- 期刊/平台：Transplantation and cellular therapy
-- 影响因子：4.4
-- 分区：JCR Q1 / CAS 3区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-18
-- 分数：73
-- PMID：43211776
-- DOI：10.1016/j.jtct.2026.12.022
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43211776/
-
-中文摘要：背景：耶氏肺孢子菌肺炎（PJP）仍然是艾滋病毒感染者（PLWH）和异基因造血干细胞移植（allo-HSCT）接受者的重要机会性感染。我们比较了这些人群中 PJP 的临床表现、微生物学特征、治疗和结果。目的：比较 PLWH 和异基因 HSCT 受者之间 PJP 的临床表现、微生物学特征、治疗和结果。研究设计：我们对 2011 年 1 月至 2023 年 12 月期间诊断为 PJP 的 HIV 感染者或有同种异体造血干细胞移植史的成年人进行了一项回顾性多中心队列研究。病例是通过为参与中心提供服务的集中微生物学实验室进行鉴定的。使用单变量分析和简约多变量逻辑回归评估与 90 天全因死亡率或入住重症监护病房 (ICU) 综合结果相关的因素。结果：79 例 PJP 患者中，33 例为 PLWH，46 例为异基因 HSCT 接受者。 PLWH 更常出现呼吸急促（97.0% vs 69.6%；P=.003）和缺氧（69.7% vs 37.0%；P=.006），并且具有较高的耶氏疟原虫真菌负荷，其中 90.0% vs 34.1% 的 PCR 阳性病例具有 >4 log10 拷贝/mL（P<0.001）。 PLWH 中入住 ICU（30.3% vs 8.7%；P=0.02）和机械通气（30.3% vs 10.9%；P=0.04）的频率更高，而异基因 HSCT 接受者中突破性 PJP 更常见（26.1% vs 3.0%；P=0.006）。 PJP 发生的时间中位为异基因 HSCT 后 585 天。尽管存在这些差异，但组间 28 天和 90 天的死亡率相似。 22 名患者达到了 90 天死亡率或入住 ICU 的综合结果。在一项探索性多变量分析中，较高的血清白蛋白与较低的综合结果几率独立相关（OR，0.61；95% CI，0.45-0.84；P=0.003）。结论：PLWH 和异基因 HSCT 受者之间的 PJP 在临床上存在差异。 PLWH 具有更严重的急性呼吸系统严重程度和更高的真菌负荷，而异基因 HSCT 接受者更常出现突破性和迟发性 PJP。尽管存在这些差异，但短期死亡率……
-
-英文摘要：BACKGROUND: Pneumocystis jirovecii pneumonia (PJP) remains an important opportunistic infection in people living with HIV (PLWH) and allogeneic hematopoietic stem cell transplant (allo-HSCT) recipients. We compared the clinical presentation, microbiological characteristics, management, and outcomes of PJP between these populations. OBJECTIVES: To compare the clinical presentation, microbiological characteristics, management, and outcomes of PJP between PLWH and allo-HSCT recipients. STUDY DESIGN: We conducted a retrospective multicentre cohort study of adults with HIV infection or a history of allo-HSCT diagnosed with PJP between January 2011 and December 2023. Cases were identified through a centralized microbiology laboratory serving the participating centres. Factors associated with the composite outcome of 90-day all-cause mortality or intensive care unit (ICU) admission were evaluated using univariable analysis and parsimonious multivariable logistic regression. RESULTS: Among 79 patients with PJP, 33 were PLWH and 46 were allo-HSCT recipients. PLWH more frequently presented with shortness of breath (97.0% vs 69.6%; P=.003) and hypoxia (69.7% vs 37.0%; P=.006) and had higher P. jirovecii fungal burdens, with 90.0% versus 34.1% of PCR-positive cases having >4 log10 copies/mL (P<0.001). ICU admission (30.3% vs 8.7%; P=0.02) and mechanical ventilation (30.3% vs 10.9%; P=0.04) were more frequent among PLWH, whereas breakthrough PJP was more common among allo-HSCT recipients (26.1% vs 3.0%; P=0.006). PJP occurred a median of 585 days after allo-HSCT. Despite these differences, 28-day and 90-day mortality were similar between groups. Twenty-two patients met the composite outcome of 90-day mortality or ICU admission. In an exploratory multivariable analysis, higher serum albumin was independently associated with lower odds of the composite outcome (OR, 0.61; 95% CI, 0.45-0.84; P=0.003). CONCLUSIONS: PJP differed clinically between PLWH and allo-HSCT recipients. PLWH had greater acute respiratory severity and higher fungal burdens, whereas allo-HSCT recipients more frequently developed breakthrough and late-onset PJP. Despite these differences, short-term mortality was similar between groups. These findings highlight the need to optimize prophylaxis in persistently immunosuppressed allo-HSCT recipients and support further evaluation of genotyping in breakthrough PJP.
-
-## 5. 生物能量学作为肌萎缩侧索硬化症的中央调节剂：来自中枢、外周和线粒体动力学的见解。
-
-- 英文题目：Bioenergetics as a central regulator in amyotrophic lateral sclerosis: Insights from central, peripheral, and mitochondrial dynamics.
-- 主题：创伤性脑损伤
-- 来源：PubMed
-- 期刊/平台：Life sciences
-- 影响因子：5.1
-- 分区：JCR Q1 / CAS 3区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-17
-- 分数：73
-- PMID：43205769
-- DOI：10.1016/j.lfs.2026.124848
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43205769/
-
-中文摘要：目的：评估能量代谢紊乱是否会导致肌萎缩侧索硬化症 (ALS)，或者仅仅是其后果，并确定能量约束在运动单位内的作用部位。材料和方法：主要人类队列、神经影像学、代谢组学、遗传和实验证据的叙述综合。定量研究结果已根据他们的主要报告进行了验证。评论不用于支持机械或定量的主张。主要发现：体重指数差异早于诊断数十年，而总胆固醇和甘油三酯升高主要出现在最后六到七年，这种模式更符合疾病的早期后果，而不是长期因果暴露。代谢亢进影响 41-55% 的患者，并预示着病情会加速衰退。下丘脑萎缩、外周代谢重塑和运动神经元线粒体损伤共同缩小了运动神经元所需 ATP 与其产生的 ATP 之间的界限。 ALS 基因通过不同的途径达到这一终点：TDP-43 分解复合物 I，SOD1 损害线粒体蛋白输入并抑制 VDAC1，C9orf72 poly(GR) 降解 ATP5A1。通过渗透性转换孔释放的线粒体 DNA 激活 cGAS-STING 炎症信号传导。由此产生的小胶质细胞和星形胶质细胞反应会撤回代谢支持，并有助于将静态缺陷转变为渐进性缺陷。其中一些损伤在实验上是可逆的。意义：将 ALS 描述为运动单位能量边缘疾病，确定了可测量的分层变量，并解释了为什么代谢药物的试验大多呈阴性，同时表明仅靠患者选择可能是不够的。
-
-英文摘要：AIMS: To assess whether disturbance of energy metabolism contributes causally to Amyotrophic Lateral Sclerosis (ALS) or merely follows from it, and to identify where the energetic constraint acts within the motor unit. MATERIALS AND METHODS: Narrative synthesis of primary human cohort, neuroimaging, metabolomic, genetic and experimental evidence. Quantitative findings were verified against their primary reports. Reviews were not used to support mechanistic or quantitative claims. KEY FINDINGS: Body mass index differences precede diagnosis by decades, whereas raised total cholesterol and triglycerides emerge mainly in the final six to seven years, a pattern more consistent with an early consequence of disease than with a long-term causal exposure. Hypermetabolism affects 41-55% of patients and predicts faster decline. Hypothalamic atrophy, peripheral metabolic remodelling and mitochondrial lesions in motor neurons together narrow the margin between the ATP a motor neuron requires and the ATP it can produce. ALS genes reach this endpoint by distinct routes: TDP-43 disassembles complex I, SOD1 impairs mitochondrial protein import and inhibits VDAC1, and C9orf72 poly(GR) degrades ATP5A1. Mitochondrial DNA released through the permeability transition pore activates cGAS-STING inflammatory signalling. The resulting microglial and astrocytic response withdraws metabolic support and helps convert a static deficit into a progressive one. Several of these lesions are experimentally reversible. SIGNIFICANCE: Characterising ALS as a disorder of the energetic margin of the motor unit identifies measurable stratification variables and explains why trials of metabolic agents have largely been negative, while indicating that patient selection alone is unlikely to be sufficient.
-
-## 6. 早期戒酒期间的反应性星形胶质细胞：性别特异性转录和形态学变化。
+## 7. 早期戒酒期间的反应性星形胶质细胞：性别特异性转录和形态学变化。
 
 - 英文题目：Reactive astrocytes during Early abstinence from binge ethanol: sex-specific transcriptional and morphological changes.
 - 主题：小胶质细胞与 TREM2
@@ -120,7 +139,7 @@
 
 英文摘要：Alcohol use disorders are associated with cognitive impairments and structural brain changes including neurodegeneration, but some deficits improve with abstinence. The mechanisms underlying this recovery remain unclear, but astrocytes, key homeostatic support cells in the brain, may play a role. In this study, male and female rats were exposed to a 4-day binge ethanol model of alcohol dependence followed by one week of abstinence. In one cohort, the entorhinal cortex and hippocampus were isolated and transcriptomic signatures profiled using 3'UTR biased transcriptome sequencing (Tag-seq) while another was processed for immunohistochemistry. Upregulation ofGfapandAqp4was observed in males but not females, and Weighted Gene Coexpression Network Analysis identified a module enriched for reactive astrocyte-associated genes that was significantly elevated in ethanol-treated males but not females. Astrocyte morphology was then assessed using three-dimensional reconstruction, with Sholl analysis revealing subtle changes in morphological complexity in ethanol-treated animals across both sexes and brain regions. Together, these findings suggest that astrocyte reactivity during abstinence may support reparative processes, such as modulation of microglia and promotion of neurogenesis, and that male and female astrocytes may differ in the magnitude or timing of their transcriptional response to alcohol.
 
-## 7. 通过流式病毒测定法检测和表征单个 SARS-CoV-2 病毒颗粒。
+## 8. 通过流式病毒测定法检测和表征单个 SARS-CoV-2 病毒颗粒。
 
 - 英文题目：Detection and characterization of single SARS-CoV-2 viral particles by flow virometry.
 - 主题：干细胞与外泌体
@@ -135,11 +154,11 @@
 - DOI：10.26508/lsa.202603752
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43206098/
 
-中文摘要：受病毒感染的细胞释放出蛋白质含量不同的病毒颗粒，这些病毒颗粒可能具有感染性，也可能不具有感染性。破译这种异质性仍然是一个挑战。我们采用流式病毒测定法来检测严重急性呼吸综合征冠状病毒 2 颗粒并对其进行表型分析。在受感染细胞的上清液中，我们检测到 70-100 nm 的颗粒，其出现与病毒 RNA 和感染性的增加有关，并且在加热或去污剂失活后消失。使用单克隆抗体和脂质膜和核酸染料，我们检测了单个颗粒上的刺突糖蛋白、脂质包膜和 RNA 基因组，并通过电子显微镜证实了病毒颗粒。单独的光散射不能区分病毒颗粒和细胞外囊泡，检测需要超过~106个颗粒/ml。在七种制剂中，尖峰荧光强度比颗粒浓度更接近地追踪感染滴度，尽管这两种关联都不具有统计学意义。针对不同刺突表位的抗体探测了可溶性 ACE2 结合后的构象变化。最后，我们在未经纯化的情况下在 PCR 确认的患者鼻拭子中检测到尖峰阳性颗粒。总之，我们为单一严重急性呼吸综合征冠状病毒2颗粒的研究提供了一个框架。
+中文摘要：受病毒感染的细胞释放出蛋白质含量不同的病毒颗粒，这些病毒颗粒可能具有感染性，也可能不具有感染性。破译这种异质性仍然是一个挑战。我们采用流式病毒测定法来检测严重急性呼吸综合征冠状病毒 2 颗粒并对其进行表型分析。在受感染细胞的上清液中，我们检测到 70-100 nm 的颗粒，其出现与病毒 RNA 和感染性的增加有关，并且在加热或去污剂失活后消失。使用单克隆抗体和脂质膜和核酸染料，我们检测了单个颗粒上的刺突糖蛋白、脂质包膜和 RNA 基因组，并通过电子显微镜证实了病毒粒子。单独的光散射不能区分病毒颗粒和细胞外囊泡，检测需要超过~106个颗粒/ml。在七种制剂中，尖峰荧光强度比颗粒浓度更接近地追踪感染滴度，尽管这两种关联都不具有统计学意义。针对不同刺突表位的抗体探测了可溶性 ACE2 结合后的构象变化。最后，我们在未经纯化的情况下在 PCR 确认的患者鼻拭子中检测到尖峰阳性颗粒。总之，我们为单一严重急性呼吸综合征冠状病毒2颗粒的研究提供了一个框架。
 
 英文摘要：Virus-infected cells release viral particles with variable protein content, which might be infectious or not. Deciphering this heterogeneity remains a challenge. We adapted flow virometry to detect and phenotype severe acute respiratory syndrome coronavirus 2 particles. In supernatants of infected cells, we detected particles of 70-100 nm whose appearance was associated with the increase in viral RNA and infectivity, and which disappeared upon heat or detergent inactivation. Using monoclonal antibodies and dyes for lipid membranes and nucleic acids, we detected the spike glycoprotein, the lipid envelope, and the RNA genome on individual particles, and confirmed virions by electron microscopy. Light scattering alone did not discriminate virions from extracellular vesicles, and detection required more than ∼106 particles/ml. Across seven preparations, spike fluorescence intensity tracked infectious titers more closely than particle concentration, although neither association was statistically significant. Antibodies targeting different spike epitopes probed conformational changes upon soluble ACE2 binding. Lastly, we detected spike-positive particles in PCR-confirmed patient nasal swabs without purification. In summary, we provide a framework for the investigation of single severe acute respiratory syndrome coronavirus 2 particles.
 
-## 8. 在创伤性脑损伤、癫痫发作和癫痫持续状态模型中，呼吸抑制期间脑干腺苷增加。
+## 9. 在创伤性脑损伤、癫痫发作和癫痫持续状态模型中，呼吸抑制期间脑干腺苷增加。
 
 - 英文题目：Brainstem adenosine increases during respiratory suppression in models of traumatic brain injury, seizures, and status epilepticus.
 - 主题：创伤性脑损伤
@@ -158,7 +177,7 @@
 
 英文摘要：Breathing and brain function are reciprocally interdependent processes. Consequently, it is not surprising that failure of central respiratory control is a common and often fatal final pathway across otherwise distinct neurological conditions. Exemplifying this, life-threatening respiratory dysfunction is a common feature of traumatic brain injury, status epilepticus, and sudden unexpected death in epilepsy. Together these conditions cause more than a million deaths each year. A wide range of neuropathological states, including brain injury and seizures, affect adenosine signaling and excessive brainstem adenosine suppresses breathing. However, whether traumatic brain injury, status epilepticus, and acute seizures increase brainstem adenosine, and whether these increases coincide with respiratory arrest, is unknown. Here we use extracellular adenosine and intracellular calcium sensors in a dual-sensor fiber photometry approach to demonstrate that three etiologically distinct rodent models of life-threatening neurological dysfunction increase brainstem adenosine signaling during respiratory arrest. In traumatic brain injury, brainstem adenosine and calcium rapidly spiked and remained elevated. During nonfatal status epilepticus, increases in calcium and forebrain adenosine were observed without substantial concomitant increases in brainstem adenosine. This pattern was inverted in status epilepticus-induced mortality, which was preceded by minutes of ramping brainstem adenosine without concomitant increases in calcium or forebrain adenosine. Conversely, in acute seizures, increased brainstem adenosine was observed in both brain areas regardless of mortality outcome. Fatal seizures featured longer increases in brainstem adenosine compared to nonfatal seizures. Our results indicate that respiratory dysfunction coincides with increased brainstem adenosine in a variety of distinct neuropathophysiological states, a potential common mechanism.
 
-## 9. 肾上腺素能张力的迷走神经调节影响中枢神经系统的有效抗病毒免疫力。
+## 10. 肾上腺素能张力的迷走神经调节影响中枢神经系统的有效抗病毒免疫力。
 
 - 英文题目：Vagal regulation of adrenergic tone impacts effective antiviral immunity in the central nervous system.
 - 主题：创伤性脑损伤
@@ -176,25 +195,6 @@
 中文摘要：自主神经系统积极调节外周炎症，但它是否塑造中枢神经系统（CNS）内的抗病毒免疫仍不清楚。为了解决这个问题，在用小鼠肝炎病毒（JHMV）的神经性 JHM 株进行颅内感染之前，小鼠接受了左颈迷走神经切断术（VGX）。尽管包括 Ifng、Cxcl9 和 Cxcl10 在内的炎症介质表达减少，但 VGX 仍导致病毒负荷增加。与此同时，大脑内病毒特异性 CD8+ T 细胞的积累和效应功能也随之减少。空间转录组分析显示，VGX 抑制小胶质细胞抗原呈递和炎症程序，包括减少 MHC II 类和对 T 细胞募集至关重要的趋化因子的表达。在感染 JHMV 的 VGX 小鼠中，循环儿茶酚胺水平升高，β2-肾上腺素受体的药理学拮抗作用恢复了小胶质细胞活化、T 细胞反应和病毒控制。这些发现确定了一个神经免疫轴，迷走神经信号通过该轴限制 β2 肾上腺素介导的免疫抑制，以促进中枢神经系统有效的抗病毒免疫。
 
 英文摘要：The autonomic nervous system actively regulates peripheral inflammation, but whether it shapes antiviral immunity within the central nervous system (CNS) remains poorly defined. To address this, mice underwent a left cervical vagotomy (VGX) prior to intracranial infection with the neurotropic JHM strain of mouse hepatitis virus (JHMV). VGX resulted in increased viral burden despite reduced expression of inflammatory mediators, including Ifng, Cxcl9, and Cxcl10. This was accompanied by diminished accumulation and effector function of virus-specific CD8+ T cells within the brain. Spatial transcriptomic analysis revealed that VGX suppresses microglial antigen presentation and inflammatory programs, including reduced expression of MHC class II and chemokines critical for T cell recruitment. Circulating catecholamines were elevated in JHMV-infected VGX mice, and pharmacologic antagonism of the β2-adrenergic receptor restored microglial activation, T cell responses, and viral control. These findings identify a neuroimmune axis through which vagal signaling constrains β2-adrenergic-mediated immunosuppression to promote effective antiviral immunity in the CNS.
-
-## 10. 通过TCR/CAR双工程开发干细胞来源的同种异体T细胞，以克服实体瘤的免疫逃避。
-
-- 英文题目：Developing stem cell-derived allogeneic T cells through TCR/CAR dual engineering to overcome immune evasion in solid tumor.
-- 主题：干细胞与外泌体
-- 来源：PubMed
-- 期刊/平台：Proceedings of the National Academy of Sciences of the United States of America
-- 影响因子：9.1
-- 分区：JCR Q1 / CAS 1区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-22
-- 分数：65
-- PMID：43203697
-- DOI：10.1073/pnas.2629072123
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43203697/
-
-中文摘要：实体瘤通过异质抗原表达、抗原丢失和人类白细胞抗原 (HLA) 依赖性识别受损来逃避过继性 T 细胞治疗。为了解决这些逃逸机制，我们开发了一个现成的 T 细胞平台，旨在在存在这些逃逸途径的情况下保持肿瘤控制。脐带血造血干细胞和祖细胞 (HSPC) 被设计为共表达纽约食管鳞状细胞癌 1 (NY-ESO-1) 特异性 T 细胞受体 (TCR) 和靶向间皮素的嵌合抗原受体 (CAR)，然后通过 6 周无饲养层过程分化为同种异体 TCR/CAR 双工程 T (Allo15MCAR-ESO-T) 细胞。这种方法产生了一种高纯度、克隆定义的细胞毒性产品，具有增强的效应子和自然杀伤 (NK) 样程序。功能研究证明肿瘤识别通过三个互补途径：TCR 介导的 HLA-A2/NY-ESO-1 检测、CAR 介导的间皮素识别以及 NK 受体依赖性信号传导。在具有可变抗原谱的卵巢癌和肺癌模型中，Allo15MCAR-ESO-T 细胞有效地消除了抗原多样化的肿瘤群体，限制了抗原逃逸的生长，并在肿瘤球体中表现出增强的浸润和激活。在体内，Allo15MCAR-ESO-T 细胞还在双抗原高和双抗原阴性模型中实现了持久的肿瘤控制和延长的生存期，且没有检测到移植物抗宿主疾病。这些发现将干细胞衍生的 TCR/CAR 双工程 T 细胞确立为可扩展的多受体平台，用于克服实体瘤中的抗原异质性和免疫逃避。
-
-英文摘要：Solid tumors evade adoptive T cell therapies through heterogeneous antigen expression, antigen loss, and impaired human leukocyte antigen (HLA)-dependent recognition. To address these escape mechanisms, we developed an off-the-shelf T cell platform designed to preserve tumor control despite these escape routes. Cord blood hematopoietic stem and progenitor cells (HSPCs) were engineered to coexpress a New York esophageal squamous cell carcinoma 1 (NY-ESO-1)-specific T cell receptor (TCR) and a mesothelin-targeting chimeric antigen receptor (CAR) and then differentiated through a 6-wk feeder-free process into allogeneic TCR/CAR dual-engineered T (Allo15MCAR-ESO-T) cells. This approach generated a highly pure, clonally defined cytotoxic product with enhanced effector and natural killer (NK)-like programs. Functional studies demonstrated tumor recognition through three complementary pathways: TCR-mediated detection of HLA-A2/NY-ESO-1, CAR-mediated recognition of mesothelin, and NK receptor-dependent signaling. Across ovarian and lung cancer models with variable antigen profiles, Allo15MCAR-ESO-T cells efficiently eliminated antigen-diverse tumor populations, limited antigen-escape outgrowth, and showed enhanced infiltration and activation in tumor spheroids. In vivo, Allo15MCAR-ESO-T cells also achieved durable tumor control and prolonged survival in both dual-antigen-high and dual-antigen-negative models without detectable graft-vs.-host disease. These findings establish stem cell-derived TCR/CAR dual-engineered T cells as a scalable multireceptor platform for overcoming antigen heterogeneity and immune evasion in solid tumors.
 
 # 顶刊神经科学
 
@@ -346,7 +346,7 @@
 - DOI：10.1001/jamaneurol.2026.4807
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43185222/
 
-中文摘要：重要性：隐源性中风或短暂性脑缺血发作 (TIA) 后，长期心脏病和复发性中风风险尚不清楚。目的：确定隐源性卒中或 TIA 后 10 年内新发心脏结局和复发性卒中的累积发生率和发生率。数据来源：MEDLINE 和 Embase 的检索时间为从开始到 2026 年 3 月 24 日。研究选择：随机临床试验和队列研究，报告隐源性中风或 TIA 幸存者在至少 1 年随访期间新发心脏结局和/或复发性中风。数据提取和综合：两名评审员按照 PRISMA 指南独立进行数据提取和质量评估。使用随机效应荟萃分析汇总累积发病率和发病率数据。主要结局和措施：主要结局是主要不良心血管事件（MACE）。次要结局包括 MACE 的组成部分（复发性卒中或 TIA、急性冠状动脉综合征、心血管死亡和心力衰竭）。中风后二级预防策略（护理标准、抗凝或卵圆孔未闭封闭）和随访时间长度作为变异来源进行了研究。还对来源不明的栓塞性卒中 (ESUS) 和非 ESUS 研究组/队列进行了亚组分析。结果：分析包括 181 个研究组/队列，代表 57 577 名参与者。对于 MACE，在中位 (IQR) 2.5 (1.4-3.0) 年随访中，总体累积发生率为 14% (95% CI，11-17)，在中位 (IQR) 3.4 (3.3-3.4) 年随访中，总体发病率为 1.73/100 人年 (95% CI，0.34-8.88)。对于接受标准护理的参与者，MACE 的累积发生率随着时间的推移而增加：1 至 2 年随访时为 11% (95% CI, 8-15)，>2 至 5 年随访时为 17% (95% CI, 13-22)。在1至2年和>2至5年的随访中接受标准护理的参与者复发性卒中或TIA的累积发生率分别为7%（95% CI，6-8）和10%（95% CI，8-13），相应的发生率为2.00（95% CI，0.78-5.13）和2.07（95% CI， 1.12-3.82）每100人年。……
+中文摘要：重要性：隐源性中风或短暂性脑缺血发作（TIA）后，长期心脏病和复发性中风风险尚不清楚。目的：确定隐源性卒中或 TIA 后 10 年内新发心脏结局和复发性卒中的累积发生率和发生率。数据来源：MEDLINE 和 Embase 的检索时间为从开始到 2026 年 3 月 24 日。研究选择：随机临床试验和队列研究，报告隐源性中风或 TIA 幸存者在至少 1 年随访期间新发心脏结局和/或复发性中风。数据提取和综合：两名评审员按照 PRISMA 指南独立进行数据提取和质量评估。使用随机效应荟萃分析汇总累积发病率和发病率数据。主要结局和措施：主要结局是主要不良心血管事件（MACE）。次要结局包括 MACE 的组成部分（复发性卒中或 TIA、急性冠状动脉综合征、心血管死亡和心力衰竭）。中风后二级预防策略（护理标准、抗凝或卵圆孔未闭封闭）和随访时间长度作为变异来源进行了研究。还对来源不明的栓塞性卒中 (ESUS) 和非 ESUS 研究组/队列进行了亚组分析。结果：分析包括 181 个研究组/队列，代表 57 577 名参与者。对于 MACE，在中位 (IQR) 2.5 (1.4-3.0) 年随访中，总体累积发生率为 14% (95% CI，11-17)，在中位 (IQR) 3.4 (3.3-3.4) 年随访中，总体发病率为 1.73/100 人年 (95% CI，0.34-8.88)。对于接受标准护理的参与者，MACE 的累积发生率随着时间的推移而增加：1 至 2 年随访时为 11% (95% CI, 8-15)，>2 至 5 年随访时为 17% (95% CI, 13-22)。在1至2年和>2至5年的随访中接受标准护理的参与者复发性卒中或TIA的累积发生率分别为7%（95% CI，6-8）和10%（95% CI，8-13），相应的发生率为2.00（95% CI，0.78-5.13）和2.07（95% CI， 1.12-3.82）每100人年。……
 
 英文摘要：IMPORTANCE: After cryptogenic stroke or transient ischemic attack (TIA), long-term cardiac and recurrent stroke risks are unclear. OBJECTIVE: To determine cumulative incidences and incidence rates of new-onset cardiac outcomes and recurrent stroke up to 10 years after cryptogenic stroke or TIA. DATA SOURCES: MEDLINE and Embase were searched from inception through March 24, 2026. STUDY SELECTION: Randomized clinical trials and cohort studies reporting new-onset cardiac outcomes and/or recurrent stroke during a minimum 1-year follow-up in cryptogenic stroke or TIA survivors. DATA EXTRACTION AND SYNTHESIS: Two reviewers independently performed data extraction and quality assessment following PRISMA guidelines. Cumulative incidence and incidence rate data were pooled using random-effects meta-analysis. MAIN OUTCOMES AND MEASURES: The primary outcome was major adverse cardiovascular events (MACE). Secondary outcomes included components of MACE (recurrent stroke or TIA, acute coronary syndromes, cardiovascular death, and heart failure). Poststroke secondary prevention strategies (standard of care, anticoagulation, or patent foramen ovale closure) and length of follow-up were investigated as sources of variability. Subgroup analyses were also conducted for embolic stroke of undetermined source (ESUS) and non-ESUS study arms/cohorts. RESULTS: The analysis included 181 study arms/cohorts, representing 57 577 participants. For MACE, the overall cumulative incidence was 14% (95% CI, 11-17) over a median (IQR) follow-up of 2.5 (1.4-3.0) years, and the overall incidence rate was 1.73 per 100 person-years (95% CI, 0.34-8.88) over a median (IQR) follow-up of 3.4 (3.3-3.4) years. For participants receiving standard of care, the cumulative incidences of MACE increased with time: 11% (95% CI, 8-15) at 1 to 2 years' and 17% (95% CI, 13-22) at >2 to 5 years' follow-up. The cumulative incidences for recurrent stroke or TIA for participants receiving standard of care at 1 to 2 years' and >2 to 5 years' follow-up were 7% (95% CI, 6-8) and 10% (95% CI, 8-13), respectively, with corresponding incidence rates of 2.00 (95% CI, 0.78-5.13) and 2.07 (95% CI, 1.12-3.82) per 100 person-years. CONCLUSIONS AND RELEVANCE: In this study, the risk of MACE following cryptogenic stroke or TIA extended beyond the acute poststroke period and increased over time. These findings underscore the need for tailored secondary prevention and improving long-term cardiovascular management in this patient population.
 
@@ -390,24 +390,24 @@
 
 英文摘要：BACKGROUND: Medical school interview day is a high-stakes evaluation context in which applicant anxiety is common and may impair authentic performance. Guided imagery has been used to support performance in other high-stakes settings but has not been studied in medical school admissions. METHODS: A five-minute guided imagery exercise was administered to all 2025-2026 interview-day applicants (n = 567) before the multiple mini-interview (MMI) circuit. Pre- and post-exercise pulse surveys (n = 455-533 per item) assessed applicant emotional state, connection to motivation, and perceived readiness. A Post- Interview Day Survey (n = 491, 89% response rate) captured sustained effectiveness ratings and qualitative responses. MMI performance was compared across three cohorts: the intervention year (2025-2026, n = 565) and two preceding comparison cohorts (2024-2025, n = 600; 2023-2024, n = 611) using programmatically established score thresholds and mean-score comparisons. RESULTS: Before the exercise, most applicants reported feeling anxious, yet nearly all felt connected to their motivation to pursue medicine. Immediately after the exercise, the large majority reported feeling calmer and ready to present their authentic self, with no evidence of increased anxiety. At the end of the day, most applicants agreed that the exercise helped them feel calm and prepared, and qualitative comments described the intervention as grounding, welcoming, and reflective of the institution's commitment to wellbeing. Year-over-year comparisons showed no statistically significant differences in the proportions of applicants triggering institutional review thresholds; the overall mean MMI score was slightly lower in the intervention cohort, a statistically significant but small difference in absolute magnitude. Three-year MMI analysis (2023-24, 2024-25, 2025-26) confirmed that performance in the intervention year fell within the expected range of natural year-to-year variation. Qualitative analysis of 130 open-ended responses identified five themes: anxiety reduction/calming (70.0%), values signal and institutional fit (55.4%), grounding and centering (35.4%), authentic self-presentation (28.5%), and belonging and identity affirmation (23.1%). CONCLUSIONS: A brief guided imagery exercise embedded in an interview day can reduce applicant anxiety and support readiness for authentic self-presentation, with high acceptability and no significant change in the proportions of applicants triggering MMI review thresholds. By framing guided imagery around reconnecting with purpose rather than solely reducing anxiety, the intervention aligns with self-determination theory and supports holistic, mission-aligned admissions goals by promoting applicant wellbeing without altering the underlying assessment process. Broaden-and-build theory further illuminates this mechanism: by inducing a positive affective state immediately before the MMI, the exercise may have broadened applicants' momentary thought-action repertoires, enabling the reflective openness and interpersonal presence that the interview is designed to assess. This theoretical account aligns with experimental evidence that positive emotional states enhance attentional flexibility and reduce cognitive interference from performance anxiety.
 
-## 3. 教师连续性和解剖学实践考试作为真正的行为杠杆：课程主题中的通过门槛揭示了学生对综合课程的参与度。
+## 3. 近端交界处预防性骨水泥强化是否与成人脊柱畸形手术后近端交界后凸和失败相关？多中心登记研究。
 
-- 英文题目：Faculty Continuity and Anatomy Practical Exams as the Real Behavioral Levers: What a Passing Threshold in a Curricular Thread Revealed About Student Engagement in an Integrated Curriculum.
+- 英文题目：Is prophylactic cement augmentation at the proximal junction associated with proximal junctional kyphosis and failure after adult spinal deformity surgery? A multicentre registry study.
 - 主题：全球学术热点
 - 来源：PubMed
-- 期刊/平台：Medical science educator
-- 影响因子：1.8
-- 分区：JCR Q2 / CAS 4区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2027-02-01
+- 期刊/平台：Brain & spine
+- 影响因子：10+
+- 分区：JCR Q1 / CAS 1区
+- 指标来源：内置参考表
+- 日期：2027-01-01
 - 分数：65
-- PMID：43168796
-- DOI：10.1007/s40670-026-02966-3
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43168796/
+- PMID：43214885
+- DOI：10.1016/j.bas.2026.107759
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43214885/
 
-中文摘要：目的：整合 Geisel 实习前课程后，USMLE Step 1 分数和实习表现揭示了课程线索 (CT) 知识方面的差距。教师们推测，接触时间的减少和评估中 CT 项目的稀缺导致学生不重视这些主题。本研究探讨了在见习前综合课程中设置 CT 通过门槛是否会提高学生的参与度和表现。方法：Geisel 实施了一项试点干预措施，要求医学博士学生在解剖学和胚胎学 (A&E) CT 中达到 ≥ 70%，作为进入临床培训阶段的先决条件。控制数据来自先前完成相同课程但没有此要求的班级。结果：实验组比对照组有更高的失败率和更低的底线分数。访谈分析确定了六个主题：政策接受度低，对其新颖性认识不足；线程和核心内容的同等学习习惯；考试驱动的低收益或困难主题的优先级降低；对课程主线的构成感到困惑；有效的教学法作为参与和学习的催化剂；特定主题的考试激发了 A&E 学习。结论：结果表明，通过阈值并不能提高 A&E CT 的参与度或表现。相反，参与度是由独立的线索评估和有效的教学法驱动的。了解纵向分布的课程材料中影响表现的因素对于教学设计和评估策略非常重要。
+中文摘要：背景：近端交界处的预防性骨水泥强化旨在预防成人脊柱畸形（ASD）手术中的近端交界后凸和失败（PJK/PJF）；其有效性存在争议。目的：评估记录的骨质疏松/骨质减少 (OP) 是否改变骨水泥增强与 PJK/PJF 之间的关联。方法：对 905 例长后路融合的 ASD 患者（≥2 年随访）的登记数据根据记录的 OP 和骨水泥增强进行分层；在整个随访过程中记录 PJK/PJF。统计分析：中心分层 Cox 模型包括水泥、记录的 OP、它们的相互作用和年龄；敏感性分析（术后 6 周起）添加了 UIV 区域和钩子，或时间依赖性 GAP 评分成分。结果：未记录 OP 的骨水泥患者发生 PJK/PJF 的比例为 27.9%，而未记录 OP 的非骨水泥患者的发生率为 12.8%，记录 OP 的患者为 13.0%，而未记录 OP 的患者则为 21.6%。如果没有记录 OP，水泥与较高的危险相关（HR 3.05，95% CI 1.71-5.43，p < 0.001）。该关联因记录的骨状态而异（交互作用 HR 0.29，95% CI 0.11-0.80，p = 0.017）；记录 OP，HR 0.89（95% CI 0.35-2.26，p = 0.81）。年龄与 PJK/PJF 相关（HR 1.04/年，p < 0.001）。在调整 UIV 区域和钩（HR 2.96，p < 0.001）和 GAP 组件（HR 3.28，p < 0.001）后，没有记录 OP 的水泥关联仍然存在，这改善了模型拟合（p < 0.001）。结论：在这个回顾性队列中，对于没有记录 OP 的患者，水泥与较高的 PJK/PJF 风险相关，根据记录的骨状态而有所不同；不能排除指示造成的混淆。术后排列和年龄与 PJK/PJF 一致相关。不支持常规骨水泥强化；对骨质疏松症患者的任何益处都需要前瞻性证实。
 
-英文摘要：PURPOSE: After integrating the Geisel pre‑clerkship curriculum, USMLE Step 1 scores and clerkship performance revealed gaps in curricular‑thread (CT) knowledge. Faculty hypothesized that fewer contact hours and the scarcity of CT items on assessments caused students to deprioritize these topics. This study explored whether instituting a passing threshold for a CT across a pre‑clerkship integrated curriculum would increase student engagement and performance. METHODS: Geisel implemented a pilot intervention requiring MD students to achieve ≥ 70% in the Anatomy and Embryology (A&E) CT as a prerequisite for progressing to the clinical phase of training. Control data derived from the prior class who completed the same curriculum without this requirement. RESULTS: The experimental cohort had a higher failure rate and lower floor score than the control cohort. Analysis of interviews identified six themes: policy acceptance with low awareness of its novelty; equivalent study habits for threads and core content; exam-driven deprioritization of low-yield or difficult topics; confusion regarding what constituted a curricular thread; effective pedagogy as a catalyst of engagement and learning; and thread-specific exams motivated A&E study. CONCLUSION: Results indicated that a passing threshold did not improve engagement or performance in the A&E CT. Instead, engagement was driven by standalone thread assessments and effective pedagogy. Understanding the factors that influence performance in longitudinally-distributed course materials is important for instructional design and assessment strategies.
+英文摘要：BACKGROUND: Prophylactic cement augmentation at the proximal junction aims to prevent proximal junctional kyphosis and failure (PJK/PJF) in adult spinal deformity (ASD) surgery; its effectiveness is debated. AIMS: To evaluate whether recorded osteoporosis/osteopenia (OP) modifies the association between cement augmentation and PJK/PJF. METHODS: Registry data of 905 ASD patients with long posterior fusions (≥2-year follow-up) were stratified by recorded OP and cement augmentation; PJK/PJF was recorded throughout follow-up. STATISTICAL ANALYSIS: Centre-stratified Cox models included cement, recorded OP, their interaction and age; sensitivity analyses (from 6 weeks postoperatively) added UIV region and hooks, or time-dependent GAP-score components. RESULTS: PJK/PJF occurred in 27.9% of cemented versus 12.8% of non-cemented patients without recorded OP, and 13.0% versus 21.6% of patients with recorded OP. Without recorded OP, cement was associated with a higher hazard (HR 3.05, 95% CI 1.71-5.43, p < 0.001). The association differed by recorded bone status (interaction HR 0.29, 95% CI 0.11-0.80, p = 0.017); with recorded OP, HR 0.89 (95% CI 0.35-2.26, p = 0.81). Age was associated with PJK/PJF (HR 1.04/year, p < 0.001). The cement association without recorded OP persisted after adjustment for UIV region and hooks (HR 2.96, p < 0.001) and for GAP components (HR 3.28, p < 0.001), which improved model fit (p < 0.001). CONCLUSIONS: In this retrospective cohort, cement was associated with a higher PJK/PJF hazard in patients without recorded OP, differing by recorded bone status; confounding by indication cannot be excluded. Postoperative alignment and age were consistently associated with PJK/PJF. Routine cement augmentation is not supported; any benefit in patients with osteoporosis requires prospective confirmation.
 
 ## 4. PDCD4：中枢神经系统疾病的致病机制和转化潜力（综述）。
 
@@ -443,7 +443,7 @@
 - DOI：10.1083/jcb.202602078
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43197653/
 
-中文摘要：泛素 (Ub) 特异性蛋白酶 10 (USP10) 是一种必需的去泛素酶 (DUB)，可调节参与 DNA 损伤修复、细胞周期调节和应激颗粒形成的关键蛋白的稳定性。 USP10 的失调与癌症和神经退行性疾病有关，使其成为一个有前途的治疗靶点。我们对 USP10 进行了综合生化和结构剖析，定义了其 Ub 链特异性，并解析了其在 apo 和 Ub-炔丙基酰胺 (Ub-PA) 结合状态下的催化结构域的高分辨率晶体结构。辅以氢氘交换质谱 (HDX-MS)，这些结构揭示了酶活性的调节机制。我们发现 N 端无序区域 (NDR) 作为底物招募平台，并发现 mRNA 稳定的 La 相关蛋白 (LARP) 作为 USP10 的真正靶标。在胰腺导管腺癌 (PDAC) 中，USP10 高表达与 LARP 水平升高相关。总而言之，这项工作提供了一个结构功能框架，解释了 USP10 如何协调肿瘤发生中的催化和底物识别。
+中文摘要：泛素 (Ub) 特异性蛋白酶 10 (USP10) 是一种必需的去泛素酶 (DUB)，可调节参与 DNA 损伤修复、细胞周期调节和应激颗粒形成的关键蛋白的稳定性。 USP10 的失调与癌症和神经退行性疾病有关，使其成为一个有前途的治疗靶点。我们对 USP10 进行了综合生化和结构剖析，定义了其 Ub 链特异性，并解析了其在 apo 和 Ub-炔丙基酰胺 (Ub-PA) 结合状态下的催化结构域的高分辨率晶体结构。辅以氢氘交换质谱 (HDX-MS)，这些结构揭示了酶活性的调节机制。我们发现 N 端无序区域 (NDR) 作为底物招募平台，并发现 mRNA 稳定的 La 相关蛋白 (LARP) 作为 USP10 的真正靶点。在胰腺导管腺癌 (PDAC) 中，USP10 高表达与 LARP 水平升高相关。总而言之，这项工作提供了一个结构功能框架，解释了 USP10 如何协调肿瘤发生中的催化和底物识别。
 
 英文摘要：Ubiquitin (Ub)-specific protease 10 (USP10) is an essential deubiquitinase (DUB) that regulates the stability of pivotal proteins involved in DNA damage repair, cell cycle regulation, and stress granule formation. Dysregulation of USP10 is implicated in cancer and neurodegeneration, making it a promising therapeutic target. We performed an integrated biochemical and structural dissection of USP10, defining its Ub chain specificity and solving high-resolution crystal structures of its catalytic domain in apo and Ub-propargyl amide (Ub-PA)-bound states. Complemented by hydrogen deuterium exchange-mass spectrometry (HDX-MS), these structures reveal regulatory mechanisms for enzymatic activity. We show that the N-terminal disordered region (NDR) serves as the substrate-recruiting platform and discover mRNA-stabilizing La-related proteins (LARPs) as bona fide targets of USP10. In pancreatic ductal adenocarcinoma (PDAC), high USP10 expression correlates with elevated levels of LARPs. Taken together, this work provides a structure-function framework explaining how USP10 coordinates catalysis and substrate recognition in tumorigenesis.
 
@@ -485,24 +485,24 @@
 
 英文摘要：Idiopathic intracranial hypertension (IIH) is a disorder of sustained, pathologically elevated intracranial pressure (ICP) without an identifiable structural, infectious, inflammatory, hydrocephalic, or venous thrombotic cause, occurring predominantly in women with obesity and characterized by papilledema, disabling headache, visual morbidity, venous sinus abnormalities, and cardiometabolic risk. This narrative review evaluates the biological rationale, clinical evidence, safety considerations, and research priorities for glucagon-like peptide-1 (GLP-1) receptor agonists and dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonists in IIH. Experimental studies indicate that GLP-1 receptor agonism can modify choroid plexus-CSF physiology, blood-brain barrier integrity, cerebral edema, neuroinflammation, and glymphatic function. In humans, the strongest direct evidence comes from a phase 2 randomized controlled trial in active IIH, in which exenatide significantly reduced ICP at 24 hours; the 2.5-hour and 12-week point estimates were directionally similar, but their 95% CIs included the null. In this trial, ICP lowering was observed before substantial weight loss had occurred. Observational studies and electronic health record cohorts suggest that semaglutide, liraglutide, and tirzepatide are associated with weight loss, reduced headache burden, lower papilledema and visual-disturbance outcomes, reduced acetazolamide exposure, and fewer CSF diversion or venous-stenting procedures. Although these findings remain limited by open-label design, nonrandomized allocation, administrative coding, incomplete weight trajectories, sparse serial ICP or CSF opening pressure measurement data, and short follow-up, pooled meta-analytic evidence supports a directionally consistent signal across papilledema, visual outcomes, headache burden, and treatment-escalation end points. Current expert consensus endorses GLP-1 receptor agonists as a therapeutic option for weight management in IIH, particularly when immediate weight loss is warranted, while cautioning that treatment cessation is likely associated with weight regain and that GLP-1 receptor agonist therapy should thus be considered a long-term intervention. GLP-1-based therapies represent a biologically plausible adjunctive strategy in IIH, particularly when obesity, recent weight gain, diabetes, obstructive sleep apnea, cardiometabolic risk factors, or intolerance of standard therapies are present. Well-designed, adequately powered randomized controlled clinical trials should separate weight-mediated disease modification from direct ICP effects in IIH.
 
-## 8. 老年男性的合并症负担和严重勃起功能障碍：一项横断面老年门诊研究。
+## 8. 神经药理学中的新兴分子靶点：从突触调节到精准治疗。
 
-- 英文题目：Comorbidity burden and severe erectile dysfunction among older men: a cross-sectional geriatric outpatient study.
+- 英文题目：Emerging molecular targets in neuropharmacology: From synaptic modulation to precision therapeutics.
 - 主题：全球学术热点
 - 来源：PubMed
-- 期刊/平台：The aging male : the official journal of the International Society for the Study of the Aging Male
-- 影响因子：2.6
-- 分区：JCR Q2 / CAS 3区
+- 期刊/平台：Indian journal of pharmacology
+- 影响因子：1.5
+- 分区：JCR Q4 / CAS 4区
 - 指标来源：2025 CAS/JCR user table
-- 日期：2027-12-31
-- 分数：45
-- PMID：43197758
-- DOI：10.1080/13685538.2026.2778832
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43197758/
+- 日期：2027-01-01
+- 分数：47
+- PMID：43215067
+- DOI：10.4103/ijp.ijp_333_26
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43215067/
 
-中文摘要：背景：我们检查了老年男性勃起功能障碍 (ED) 的频率和严重程度以及与严重 ED 相关的因素。方法：这项单中心横断面研究纳入了三级老年门诊的 105 名年龄≥65 岁的男性。使用国际勃起功能指数（IIEF-EF）的勃起功能域评估勃起功能。评估包括合并症、虚弱、握力、身体表现、人体测量、疼痛和实验室参数。结果：76 名参与者 (72.4%) 存在严重 ED。与患有非严重 ED 的男性相比，患有严重 ED 的男性年龄更大，总查尔森合并症指数 (CCI) 和 FRAIL 评分更高，握力较弱，高密度脂蛋白 (HDL) 胆固醇较低，并且疼痛更频繁。总 CCI 显示出适度的歧视（AUC = 0.688，95% CI 0.584-0.791）。调整后，只有年龄无关的 CCI 仍与严重 ED 相关（aOR，1.38，95% CI 1.07-1.78，p = s 0.012）。模型 AUC 为 0.775 (95% CI 0.677-0.872)，经过乐观引导校正后降至 0.73。结论：在这个选定的队列中，严重 ED 很常见，并且与更大的合并症负担独立相关。由于 68.6% 的参与者报告没有性交尝试，严重范围分数可能反映了性活动不活跃和勃起障碍。更大规模的前瞻性研究应该记录性活动。在选定的三级老年门诊队列中，72.4% 的 IIEF-EF 评分处于严重 ED 范围内，其中 94.7% 的男性报告没有性交尝试。较高的总 CCI 与较低的 IIEF-EF 评分相关，但其对严重 ED 的区分度不大，并且不建议临床使用截止值。当分别输入实足年龄和合并症时，与年龄无关的 CCI 是严重 ED 的唯一独立相关因素。 ED.涉及虚弱、握力、高密度脂蛋白胆固醇和疼痛的研究结果是探索性的。
+中文摘要：神经药理学领域新分子靶点的发展增加了我们对神经系统和神经精神疾病的了解。有强有力的证据表明，突触功能障碍在神经退行性疾病（即阿尔茨海默病和帕金森病）和重度抑郁症的发展中发挥着不可或缺的作用，从而显示了突触调节作为治疗方式的重要性。本综述概述了新型分子突触信号传导领域的进展，以最终为患有此类疾病的患者定义精确的治疗方法。对 2000 年至 2026 年文献的全面回顾强调了谷氨酸能、GABA 能和 sigma-1 受体系统在调节突触可塑性和神经元存活中的作用。此外，涉及肿瘤坏死因子-α和白细胞介素-1β的神经炎症途径也被认为有助于这些疾病的进展。反义寡核苷酸、基因治疗和基于 CRISPR 的基因组编辑等新兴方法为改变疾病过程提供了有希望的机会。此外，纳米技术和人工智能的新进展正在改变我们对药物输送和药物发现的看法。然而，尽管取得了这些进展，仍然存在许多挑战，包括血脑屏障的限制、疾病表现的可变性以及缺乏临床应用。因此，靶向分子（即突触）机制将有助于开发有效的精准疗法来治疗患有这些疾病的患者。
 
-英文摘要：BACKGROUND: We examined the frequency and severity of erectile dysfunction (ED) and factors associated with severe ED in older men. METHODS: This single-center cross-sectional study included 105 men aged ≥65 years at a tertiary geriatric outpatient clinic. Erectile function was assessed using the erectile-function domain of the International Index of Erectile Function (IIEF-EF). Assessment included comorbidity, frailty, handgrip strength, physical performance, anthropometry, pain, and laboratory parameters. RESULTS: Severe ED was present in 76 participants (72.4%). Compared with men with non-severe ED, those with severe ED were older and had higher total Charlson Comorbidity Index (CCI) and FRAIL scores, weaker handgrip and lower high-density lipoprotein (HDL) cholesterol, and more frequent pain. Total CCI showed modest discrimination (AUC = 0.688, 95% CI 0.584-0.791). After adjustment, only the age-independent CCI remained associated with severe ED (aOR, 1.38, 95% CI 1.07-1.78, p =s 0.012). The model AUC was 0.775 (95% CI 0.677-0.872) and decreased to 0.73 after bootstrap correction for optimism. CONCLUSIONS: In this selected cohort, severe ED was common and independently associated with greater comorbidity burden. Because 68.6% of participants reported no intercourse attempts, severe-range scores may reflect both sexual inactivity and erectile impairment. Larger prospective studies should document sexual activity. IIEF-EF scores were in the severe ED range in 72.4% of this selected tertiary geriatric outpatient cohort, and 94.7% of these men reported no intercourse attempts.Higher total CCI was associated with lower IIEF-EF scores, but its discrimination for severe ED was modest, and no cutoff is proposed for clinical use.When chronological age and comorbidity were entered separately, age-independent CCI was the only independent correlate of severe ED.Findings involving frailty, handgrip strength, HDL cholesterol, and pain were exploratory.
+英文摘要：The evolution of new molecular targets in the area of neuropharmacology has increased our knowledge regarding both neurological and neuropsychiatric disorders. There is strong evidence that synaptic dysfunction plays an integral role in the development of neurodegenerative diseases (i.e., Alzheimer's Disease and Parkinson's Disease) and major depressive disorder, thus showing the importance of synaptic modulation as a treatment modality. The present review outlines demonstrated progress in the area of novel molecule synaptic signaling to ultimately define precise therapies for patients suffering from these types of disorders. A thorough review of the literature from 2000 through 2026 highlights the role of the glutamatergic, GABAergic, and sigma-1 receptor systems in regulating both synaptic plasticity and neuronal survival. In addition, pathways of neuroinflammation involving tumor necrosis factor-alpha and interleukin-1 beta have also been implicated to contribute to the progression of these diseases. Emerging approaches, including antisense oligonucleotides, gene therapy, and CRISPR-based genome editing, provide promising opportunities to modify disease processes. In addition, new advances in nanotechnology and artificial intelligence are changing how we think about drug delivery and drug discovery. Despite these advances, however, there are still numerous challenges that remain, including blood-brain barrier limitations, variability of disease presentation, and lack of clinical applications. As such, targeting molecular (i.e., synaptic) mechanisms will facilitate the development of effective precision therapeutics to treat patients suffering from these disorders.
 
 # 国内外医学与医药新闻
 
@@ -563,7 +563,26 @@
 
 英文摘要：A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.
 
-## 4. 脑部手术后，男子开始在人脸上看到猫的眼睛
+## 4. 组织形状和大小指导大脑和脊髓的形成
+
+- 英文题目：Tissue Shape and Size Guide Brain and Spinal Cord Formation
+- 主题：国内外医学与医药新闻
+- 来源：Neuroscience News
+- 期刊/平台：Neuroscience News
+- 影响因子：待核实
+- 分区：待核实
+- 指标来源：未匹配
+- 日期：Thu, 17 De
+- 分数：44
+- PMID：N/A
+- DOI：N/A
+- PubMed/原文链接：https://neurosciencenews.com/spinal-cord-neural-tube-formation-organoids-32499/
+
+中文摘要：<a href="https://neurosciencenews.com/spinal-cord-neural-tube-formation-organoids-32499/" rel="nofollow" title="组织形状和大小引导大脑和脊髓形成"><img alt="这显示了不同大脑类器官中神经管形成的差异。" class =“webfeedsFeaturedVisual wp-post-image”height =“770”src =“https://neurosciencenews.com/files/2026/12/brain-organoid-development-neuroscience-1155x770.jpg”style =“浮动：左；边距右：5px；” width="1155" /></a>化学生长因子并不是塑造早期神经系统的唯一蓝图。研究利用人类干细胞衍生的类器官表明，组织形状、曲率和大小主动指导大脑和脊髓细胞的特性，为脊柱裂提供了新的线索。
+
+英文摘要：<a href="https://neurosciencenews.com/spinal-cord-neural-tube-formation-organoids-32499/" rel="nofollow" title="Tissue Shape and Size Guide Brain and Spinal Cord Formation"><img alt="This shows differences in neural tube formation in different brain organoids." class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/12/brain-organoid-development-neuroscience-1155x770.jpg" style="float: left; margin-right: 5px;" width="1155" /></a>Chemical growth factors aren't the only blueprints sculpting the early nervous system. Studies used human stem cell-derived organoids to show that tissue shape, curvature, and size actively direct brain and spinal cord cell identities, offering new clues into spina bifida.
+
+## 5. 脑部手术后，男子开始在人脸上看到猫的眼睛
 
 - 英文题目：Man starts seeing his cat’s eyes on human faces after brain surgery
 - 主题：国内外医学与医药新闻
@@ -582,7 +601,26 @@
 
 英文摘要：A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious face-processing mechanisms.
 
-## 5. 更好的大脑刺激的秘诀可能就在于时机
+## 6. 基因疗法使视力持久改善 100 倍
+
+- 英文题目：Gene Therapy Delivers Lasting 100-Fold Vision Improvement
+- 主题：国内外医学与医药新闻
+- 来源：Neuroscience News
+- 期刊/平台：Neuroscience News
+- 影响因子：待核实
+- 分区：待核实
+- 指标来源：未匹配
+- 日期：Thu, 17 De
+- 分数：40
+- PMID：N/A
+- DOI：N/A
+- PubMed/原文链接：https://neurosciencenews.com/gene-therapy-visual-restoration-32501/
+
+中文摘要：<a href="https://neurosciencenews.com/gene-therapy-visual-restoration-32501/" rel="nofollow" title="基因疗法实现持久 100 倍视力改善"><img alt="这显示了一只眼睛。说明文字为“一次性眼睛注射可恢复暮光视力三年。”" class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/12/One-Time-Eye-Injection-Restores-Twilight-Vision-for-Three-Years-1155x770.jpg" style="float: left; margin-right: 5px;" width="1155" /></a>患有一种名为 LCA1 的罕见遗传性失明的患者在接受高剂量 ATSN-101 基因治疗后至少三年内视力保持了 100 倍的改善。一项新的研究证实没有严重的副作用，并为 30 人的 3 期试验扫清了道路。
+
+英文摘要：<a href="https://neurosciencenews.com/gene-therapy-visual-restoration-32501/" rel="nofollow" title="Gene Therapy Delivers Lasting 100-Fold Vision Improvement"><img alt="This shows an eye. Caption reads &quot;One-Time Eye Injection Restores Twilight Vision for Three Years.&quot;" class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/12/One-Time-Eye-Injection-Restores-Twilight-Vision-for-Three-Years-1155x770.jpg" style="float: left; margin-right: 5px;" width="1155" /></a>Patients with a rare genetic form of blindness called LCA1 maintained a 100-fold improvement in vision for at least three years after receiving high-dose ATSN-101 gene therapy. A new study confirms no serious side effects and clears the way for a 30-person Phase 3 trial.
+
+## 7. 更好的大脑刺激的秘诀可能就在于时机
 
 - 英文题目：The secret to better brain stimulation may be all in the timing
 - 主题：国内外医学与医药新闻
@@ -601,7 +639,7 @@
 
 英文摘要：Researchers have discovered that the brain’s ongoing activity holds important clues to how it will respond to electrical stimulation. Timing stimulation to specific brain activity patterns could make treatments significantly more consistent and precise.
 
-## 6. 研究估计，近四分之三的已故 NFL 球员患有退行性脑部疾病
+## 8. 研究估计，近四分之三的已故 NFL 球员患有退行性脑部疾病
 
 - 英文题目：Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates
 - 主题：国内外医学与医药新闻
@@ -620,7 +658,7 @@
 
 英文摘要：Researchers estimate that nearly three-quarters of former NFL players who died between 2008 and 2023 had CTE, a degenerative brain disease associated with repeated head impacts. The striking findings reveal the potential extent of football’s long-term neurological toll and highlight the urgent need for better diagnosis, treatment, and prevention.
 
-## 7. 流行的减肥药可能存在用户甚至没有注意到的隐藏健康风险
+## 9. 流行的减肥药可能存在用户甚至没有注意到的隐藏健康风险
 
 - 英文题目：Popular weight-loss drugs may have a hidden health risk that users don’t even notice
 - 主题：国内外医学与医药新闻
@@ -639,7 +677,7 @@
 
 英文摘要：Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study highlights potentially serious gaps in nutritional monitoring and dietary guidance that could compromise patients’ long-term health.
 
-## 8. 长寿的秘诀可能涉及更少的蛋白质，而不是更少的卡路里
+## 10. 长寿的秘诀可能涉及更少的蛋白质，而不是更少的卡路里
 
 - 英文题目：The secret to a longer life may involve less protein, not fewer calories
 - 主题：国内外医学与医药新闻
@@ -657,45 +695,3 @@
 中文摘要：少吃蛋白质可能有助于延长寿命，其作用远远超出了单个细胞的范围。路易斯安那州立大学彭宁顿生物医学研究中心的研究人员提出，蛋白质限制会引发涉及大脑、激素、新陈代谢甚至食物偏好的协调生存反应。这一过程的核心是一种名为 FGF21 的激素，当蛋白质稀缺时，它会向大脑发出信号，并帮助协调整个身体的变化。
 
 英文摘要：Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate changes throughout the body.
-
-## 9. 植入肌肉的微小磁铁可以让假手感觉真实
-
-- 英文题目：Tiny magnets implanted in muscles could make prosthetic hands feel real
-- 主题：国内外医学与医药新闻
-- 来源：ScienceDaily Mind Brain
-- 期刊/平台：ScienceDaily Mind Brain
-- 影响因子：10+
-- 分区：JCR Q1 / CAS 1区
-- 指标来源：内置参考表
-- 日期：Wed, 09 De
-- 分数：34
-- PMID：N/A
-- DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261208005152.htm
-
-中文摘要：科学家们发现了大脑处理运动的一种令人惊讶的方式，表明它将肌肉感觉解释为协调的模式而不是孤立的信号。这一发现可能有助于创造出感觉和移动更自然的假肢。
-
-英文摘要：Scientists have uncovered a surprising way the brain processes movement, revealing that it interprets muscle sensations as coordinated patterns rather than isolated signals. The discovery could help create prosthetic limbs that feel and move more naturally.
-
-## 10. 简单的氨基酸补充剂可显着减少小鼠阿尔茨海默氏症的损害
-
-- 英文题目：Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice
-- 主题：国内外医学与医药新闻
-- 来源：ScienceDaily Health Medicine
-- 期刊/平台：ScienceDaily Health Medicine
-- 影响因子：待核实
-- 分区：待核实
-- 指标来源：未匹配
-- 日期：Tue, 15 De
-- 分数：34
-- PMID：N/A
-- DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261214203101.htm
-
-中文摘要：一种廉价且广泛使用的天然氨基酸可能在对抗阿尔茨海默病方面具有意想不到的前景。近代大学的研究人员发现，在两种动物模型中，口服精氨酸可以减少有毒淀粉样蛋白的积累，而有毒淀粉样蛋白是阿尔茨海默病的主要标志。
-
-英文摘要：A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.
-
-## 抓取提示
-
-- Medical news Neuroscience News: feed parse failed
