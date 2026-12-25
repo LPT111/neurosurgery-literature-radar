@@ -1,12 +1,50 @@
 # 神外文献日报 V2
 
-生成时间：2026-12-24 11:42:56
+生成时间：2026-12-25 11:24:09
 核心神外文献数量：10
 全部条目数量：36
 
 > 医学科研文献雷达；正式引用前请核对原文。
 
-## 1. 通过综合生物信息学分析探索免疫性血小板减少症中巨核细胞衍生的外泌体相关候选基因。
+## 1. 神经炎症和外周创伤中背景依赖性 Galectin-3 相关骨髓转录程序。
+
+- 英文题目：Context-dependent Galectin-3-associated myeloid transcriptional programmes in neuroinflammation and peripheral trauma.
+- 主题：创伤性脑损伤
+- 来源：PubMed
+- 期刊/平台：Brain research bulletin
+- 影响因子：3.7
+- 分区：JCR Q2 / CAS 3区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-23
+- 分数：85
+- PMID：43234110
+- DOI：10.1016/j.brainresbull.2026.112286
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43234110/
+
+中文摘要：背景：半乳糖凝集素 3 (Gal-3) 与骨髓和小胶质细胞反应有关，但在不同的实验环境中将 Gal-3 与转录程序联系起来的证据的强度和范围仍不清楚。方法：我们筛选了十个公开的人类和小鼠 GEO 系列。八个贡献于定量或描述性分析：两个人类创伤系列和六个用于正式或探索性模块分析的数据集，包括 GSE174412。 GSE95426 和 GSE242769 仍保留在筛选清单中，但分别由于基因图谱不充分和载体表达矩阵不完整而未包含在模块级推理中。在数据允许的情况下，酌情使用供体或小鼠作为生物单位，分别分析了七个预定义的骨髓模块，包括 DAM canonical、TREM2-TYROBP-SYK 和 NLRP3 相关模块。结果：在受伤的整个视网膜中，TD139 将七个模块得分中的六个向未受伤的平均值移动（BH 调整 q = 0.032-0.037），而 TLR4 相关模块未达到相同的阈值。 Lag3 缺失显示出年龄分层的转录差异，Trem2/Tyrobp 扰动显示出刺激依赖性效应；然而，这两个实验均不包括匹配的 Gal-3 操作。对于阿尔茨海默病模型与 K/BxN 相互作用，没有模块达到 BH 调整的 q < 0.05。在来自 16 名创伤患者和 4 名健康供体的第 3 天 CD14+ 单核细胞中，LGALS3 表达在创伤后较高（估计值 = 1.93；P = 0.0107），表明未建立 CNS 联系的外周损伤相关状态。结论：Gal-3 参与的证据因数据集而异。人类创伤数据提供了观察性外周关联，而视网膜 TD139 治疗提供了最清晰的干预相关信号。这些发现强调了区分直接 Gal-3 证据与上下文转录比较的重要性，以及需要进行匹配的、谱系解析的研究来建立 Gal-3 依赖性机制。
+
+英文摘要：BACKGROUND: Galectin-3 (Gal-3) is implicated in myeloid and microglial responses, but the strength and scope of evidence linking Gal-3 to transcriptional programmes across distinct experimental contexts remain unclear. METHODS: We screened ten publicly available human and mouse GEO series. Eight contributed to quantitative or descriptive analyses: two human trauma series and six datasets used for formal or exploratory module analyses, including GSE174412. GSE95426 and GSE242769 remained in the screening inventory but were not included in module-level inference because of inadequate gene mapping and an incomplete vehicle expression matrix, respectively. Seven predefined myeloid modules, including DAM canonical, TREM2-TYROBP-SYK and NLRP3-related modules, were analysed separately where data permitted, using donors or mice as biological units, as appropriate. RESULTS: In injured whole retina, TD139 shifted six of seven module scores towards the uninjured mean (BH-adjusted q = 0.032-0.037), whereas the TLR4-related module did not meet the same threshold. Lag3 deletion showed age-stratified transcriptional differences, and Trem2/Tyrobp perturbations showed stimulus-dependent effects; however, neither experiment included matched Gal-3 manipulation. No module reached BH-adjusted q < 0.05 for the Alzheimer-model-by-K/BxN interaction. In day-3 CD14+ monocytes from 16 patients with trauma and four healthy donors, LGALS3 expression was higher after trauma (estimate = 1.93; P = 0.0107), indicating a peripheral injury-associated state without establishing CNS linkage. CONCLUSIONS: Evidence for Gal-3 involvement varied across datasets. Human trauma data provided an observational peripheral association, whereas retinal TD139 treatment provided the clearest intervention-associated signal. These findings highlight the importance of distinguishing direct Gal-3 evidence from contextual transcriptional comparisons and the need for matched, lineage-resolved studies to establish Gal-3-dependent mechanisms.
+
+## 2. 创伤后应激障碍的神经炎症：从外周免疫激活到中枢回路重塑。
+
+- 英文题目：Neuroinflammation in Post-Traumatic Stress Disorder: from Peripheral Immune Activation to Central Circuit Remodeling.
+- 主题：创伤性脑损伤
+- 来源：PubMed
+- 期刊/平台：Biological psychiatry. Cognitive neuroscience and neuroimaging
+- 影响因子：4.8
+- 分区：JCR Q1 / CAS 2区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-23
+- 分数：75
+- PMID：43234193
+- DOI：10.1016/j.bpsc.2026.12.005
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43234193/
+
+中文摘要：创伤后应激障碍 (PTSD) 是一种难治性创伤相关精神疾病，在一线 SSRI 治疗下缓解有限且频繁出现不良反应。由于自2001年以来尚未有新的PTSD药物获得批准，因此迫切需要针对机制的治疗。越来越多的临床和临床前证据表明，持续的周围中枢神经炎症是 PTSD 的关键致病驱动因素。这篇综述描绘了一个病理级联反应：外周免疫紊乱触发血脑屏障（BBB）破坏，从而诱导小胶质细胞和星形胶质细胞过度激活，随后导致杏仁核-海马-前额皮质回路的突触损伤和重塑，最终产生核心的创伤后应激障碍（PTSD）症状。我们强调人类和啮齿动物之间炎症生物标志物的翻译差异阻碍了临床翻译。通过整合神经影像学、死后单细胞转录组学和啮齿动物应激模型，我们总结了七种主要的炎症信号轴及其相互作用，并建立了统一的外周到中枢到回路框架。此外，我们将炎症特征与治疗策略相结合，在一个综合表格中将关键途径、证据水平和干预措施联系起来。尽管包括 NLRP3、NF-κB 和 JAK-STAT 在内的靶标显示出了希望，但通路冗余、BBB 可及性和炎症异质性方面仍然存在挑战。这篇综述定义了当前的争议和转化差距，为 PTSD 的精准抗炎治疗提供了框架。
+
+英文摘要：Post-traumatic Stress Disorder (PTSD) is a refractory trauma-related psychiatric disorder with limited remission and frequent adverse effects under first-line SSRIs. Since no novel PTSD drugs have been approved since 2001, mechanism-targeted therapies are urgently needed. Increasing clinical and preclinical evidence indicates that persistent peripheral-central neuroinflammation is a key pathogenic driver of PTSD. This review delineates a pathological cascade:peripheral immune disturbance triggers blood-brain barrier (BBB) breakdown, which induces overactivation of microglia and astrocytes, followed by synaptic impairment and remodeling of the amygdala-hippocampus-prefrontal cortex circuit, ultimately producing core PTSD symptoms. We highlight translational discrepancies in inflammatory biomarkers between humans and rodents that impede clinical translation. By integrating neuroimaging, postmortem single-cell transcriptomics, and rodent stress models, we summarize seven major inflammatory signaling axes and their interactions, and establish a unified peripheral-to-central-to-circuit framework. Furthermore, we integrate inflammatory signatures with therapeutic strategies, linking key pathways, evidence levels, and interventions in a comprehensive table. Although targets including NLRP3, NF-κB, and JAK-STAT show promise, challenges remain in pathway redundancy, BBB accessibility, and inflammatory heterogeneity. This review defines current controversies and translational gaps, providing a framework for precision anti-inflammatory therapies in PTSD.
+
+## 3. 通过综合生物信息学分析探索免疫性血小板减少症中巨核细胞衍生的外泌体相关候选基因。
 
 - 英文题目：Exploring megakaryocyte-derived exosome-related candidate genes in immune thrombocytopenia via integrated bioinformatics analysis.
 - 主题：干细胞与外泌体
@@ -25,26 +63,7 @@
 
 英文摘要：Primary immune thrombocytopenia (ITP) is an immunologically mediated disorder that poses considerable challenges in diagnosis and clinical management, rendering mechanistic investigations into its pathogenesis particularly critical. Nevertheless, the expression profiles and functional roles of exosome‑related genes in megakaryocytes remain largely unexplored. In this study, we therefore integrated single‑cell transcriptomics with multi‑omics validation to investigate the potential mechanistic contributions of megakaryocyte exosome‑associated genes in ITP. A total of 207 differentially expressed exosome‑related genes were identified from bone marrow CD34+ cells of the overall cohort (ITP and healthy controls combined) by intersecting megakaryocyte‑specific genes with the ExoCarta database, among which Module 3 genes (RAB11A, YWHAZ, ARF1, and RAP1B) were significantly enriched in vesicular transport functions. Their expression patterns were further validated across three independent datasets (GSE49921, GSE24759, and GSE112278) as well as in clinical specimens. A literature‑based transcriptional regulatory network involving NFKB1, STAT3, and SRF was inferred to potentially govern these hub genes. Notably, exploratory Mendelian randomization analysis suggested a potential protective causal relationship between YWHAZ and ITP risk (β =  -0.55, p = 0.028). The diagnostic model achieved an AUC of 0.836 in this exploratory cohort, and computational docking results indicated binding affinities of ARF1 with Brefeldin A (-10.9 kcal/mol) and YWHAZ with Isoimperatorin (-6.5 kcal/mol), suggesting preliminary drug‑target interaction potential. Collectively, this study offers candidate targets for future research; however, extensive experimental validation (e.g. functional assays, exosome cargo measurements) and larger independent cohorts are strictly required.
 
-## 2. 人类多能干细胞来源的心肌细胞的心脏再生：临床前证据和临床转化。
-
-- 英文题目：Cardiac Regeneration With Human Pluripotent Stem Cell-Derived Cardiomyocytes: Preclinical Evidence and Clinical Translation.
-- 主题：干细胞与外泌体
-- 来源：PubMed
-- 期刊/平台：The Kaohsiung journal of medical sciences
-- 影响因子：3.1
-- 分区：JCR Q2 / CAS 4区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-22
-- 分数：73
-- PMID：43229569
-- DOI：10.1002/kjm2.70337
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43229569/
-
-中文摘要：指南指导的药物治疗可以改善缺血性心力衰竭的预后，尽管它不能再生心肌梗死后丢失的心肌细胞。人类多能干细胞来源的心肌细胞（hPSC-CM）提供了一种有前景的恢复收缩性心肌的方法。本综述探讨了 hPSC 衍生心脏产品（包括心血管祖细胞贴片、心肌细胞悬浮液和工程心肌）的临床前证据、转化障碍和新兴临床经验。大型动物研究已证明心肌移植物持续形成并改善心室功能，但强调了细胞保留、移植物相关心律失常、免疫排斥、致瘤性和制造一致性方面的关键局限性。早期临床研究支持程序的可行性，并提供结构、功能和症状改善的初步信号。然而，小队列、异质产品、有限的随访以及伴随的血运重建排除了关于疗效的明确结论。人体数据还表明，移植心律失常可能会持续到术后早期，并且不会被简短的预定记录发现。进一步的翻译需要产品鉴定，其范围超出心肌细胞纯度，包括功能效力、电生理特性、解冻后恢复、基因组稳定性和制造可比性。改善免疫相容性的策略必须与免疫抑制毒性以及与免疫监视减少相关的风险一起进行评估。未来的试验应纳入标准化心律监测、预先设定的心律失常结果以及移植物安全性的长期评估。需要进行足够有力的随机研究来确定 hPSC-CM 治疗是否可以减少心血管死亡或心力衰竭住院率，并提供超越优化护理的持久临床益处。
-
-英文摘要：Guideline-directed medical therapy improves outcomes in ischemic heart failure, although it cannot regenerate cardiomyocytes lost after myocardial infarction. Human pluripotent stem cell-derived cardiomyocytes (hPSC-CMs) offer a promising approach to restore contractile myocardium. This review examines the preclinical evidence, translational barriers, and emerging clinical experiences with hPSC-derived cardiac products, including cardiovascular progenitor patches, cardiomyocyte suspensions, and engineered heart muscle. Large-animal studies have demonstrated sustained myocardial graft formation and improved ventricular function, but highlighted key limitations regarding cell retention, graft-associated arrhythmias, immune rejection, tumorigenicity, and manufacturing consistency. Early clinical studies support procedural feasibility and provide preliminary signals of structural, functional, and symptomatic improvement. However, small cohorts, heterogeneous products, limited follow-up, and concomitant revascularization preclude definitive conclusions regarding efficacy. Human data also show that engraftment arrhythmias can persist past the early postoperative period and go undetected by brief, scheduled recordings. Further translation requires product qualification that extends beyond cardiomyocyte purity to include functional potency, electrophysiological properties, post-thaw recovery, genomic stability, and manufacturing comparability. Strategies to improve immune compatibility must be evaluated alongside immunosuppressive toxicity and the risks associated with reduced immune surveillance. Future trials should incorporate standardized rhythm monitoring, prespecified arrhythmia outcomes, and long-term assessment of graft safety. Adequately powered randomized studies are required to determine whether hPSC-CM therapy reduces cardiovascular death or heart failure hospitalization and provides durable clinical benefits beyond optimized care.
-
-## 3. 通过流式病毒测定法检测和表征单个 SARS-CoV-2 病毒颗粒。
+## 4. 通过流式病毒测定法检测和表征单个 SARS-CoV-2 病毒颗粒。
 
 - 英文题目：Detection and characterization of single SARS-CoV-2 viral particles by flow virometry.
 - 主题：干细胞与外泌体
@@ -59,11 +78,11 @@
 - DOI：10.26508/lsa.202603752
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43206098/
 
-中文摘要：受病毒感染的细胞释放出蛋白质含量不同的病毒颗粒，这些病毒颗粒可能具有感染性，也可能不具有感染性。破译这种异质性仍然是一个挑战。我们采用流式病毒测定法来检测严重急性呼吸综合征冠状病毒 2 颗粒并对其进行表型分析。在受感染细胞的上清液中，我们检测到 70-100 nm 的颗粒，其出现与病毒 RNA 和感染性的增加有关，并且在加热或去污剂失活后消失。使用单克隆抗体和脂质膜和核酸染料，我们检测了单个颗粒上的刺突糖蛋白、脂质包膜和 RNA 基因组，并通过电子显微镜证实了病毒粒子。单独的光散射不能区分病毒颗粒和细胞外囊泡，检测需要超过~106个颗粒/ml。在七种制剂中，尖峰荧光强度比颗粒浓度更接近地追踪感染滴度，尽管这两种关联都不具有统计学意义。针对不同刺突表位的抗体探测了可溶性 ACE2 结合后的构象变化。最后，我们在未经纯化的情况下在 PCR 确认的患者鼻拭子中检测到尖峰阳性颗粒。总之，我们为单一严重急性呼吸综合征冠状病毒2颗粒的研究提供了一个框架。
+中文摘要：受病毒感染的细胞释放出蛋白质含量不同的病毒颗粒，这些病毒颗粒可能具有感染性，也可能不具有感染性。破译这种异质性仍然是一个挑战。我们采用流式病毒测定法来检测严重急性呼吸综合征冠状病毒 2 颗粒并对其进行表型分析。在受感染细胞的上清液中，我们检测到 70-100 nm 的颗粒，其出现与病毒 RNA 和感染性的增加有关，并且在加热或去污剂失活后消失。使用单克隆抗体和脂质膜和核酸染料，我们检测了单个颗粒上的刺突糖蛋白、脂质包膜和 RNA 基因组，并通过电子显微镜证实了病毒颗粒。单独的光散射不能区分病毒颗粒和细胞外囊泡，检测需要超过~106个颗粒/ml。在七种制剂中，尖峰荧光强度比颗粒浓度更接近地追踪感染滴度，尽管这两种关联都不具有统计学意义。针对不同刺突表位的抗体探测了可溶性 ACE2 结合后的构象变化。最后，我们在未经纯化的情况下在 PCR 确认的患者鼻拭子中检测到尖峰阳性颗粒。总之，我们为单一严重急性呼吸综合征冠状病毒2颗粒的研究提供了一个框架。
 
 英文摘要：Virus-infected cells release viral particles with variable protein content, which might be infectious or not. Deciphering this heterogeneity remains a challenge. We adapted flow virometry to detect and phenotype severe acute respiratory syndrome coronavirus 2 particles. In supernatants of infected cells, we detected particles of 70-100 nm whose appearance was associated with the increase in viral RNA and infectivity, and which disappeared upon heat or detergent inactivation. Using monoclonal antibodies and dyes for lipid membranes and nucleic acids, we detected the spike glycoprotein, the lipid envelope, and the RNA genome on individual particles, and confirmed virions by electron microscopy. Light scattering alone did not discriminate virions from extracellular vesicles, and detection required more than ∼106 particles/ml. Across seven preparations, spike fluorescence intensity tracked infectious titers more closely than particle concentration, although neither association was statistically significant. Antibodies targeting different spike epitopes probed conformational changes upon soluble ACE2 binding. Lastly, we detected spike-positive particles in PCR-confirmed patient nasal swabs without purification. In summary, we provide a framework for the investigation of single severe acute respiratory syndrome coronavirus 2 particles.
 
-## 4. 肽诱导的膜重塑是其细胞穿透活性的关键。
+## 5. 肽诱导的膜重塑是其细胞穿透活性的关键。
 
 - 英文题目：Peptide-induced membrane remodeling as a key to their cell-penetrating activity.
 - 主题：干细胞与外泌体
@@ -82,7 +101,26 @@
 
 英文摘要：Arginine-rich peptides can spontaneously cross cellular membranes, making them promising candidates for drug and cargo delivery. Yet, the molecular mechanisms underlying their cellular penetration remain elusive. Here, we investigate the modes of action of nonaarginine (R9) across membranes of increasing compositional and biological complexity. We combine computational, fluorescence microscopy, and cryoelectron microscopy approaches to both visualize the membrane structural changes arising from peptide-lipid interactions and provide a molecular rationale for the observed effects. In large unilamellar vesicles, R9 preferentially interacts with anionic and PE-rich membranes, inducing lipid reorganization, and driving pronounced membrane remodeling, including budding, bifurcations, and time-dependent formation of multilamellar stacks. In cell-derived extracellular vesicles, R9-induced remodeling is largely confined to bilamellar bifurcations. In live cells, fluorescently labeled R9 forms surface puncta that precede cytosolic entry. Correlative cryo-fluorescence and electron tomography reveal that these puncta correspond to strongly folded, multilamellar membrane structures. Together, these findings support a unified mechanism in which R9 induces membrane folding and stacking, with context-dependent outcomes determined by the pool of accessible membrane.
 
-## 5. 性别和年龄对轻度创伤性脑损伤后四种大脑生物标志物水平的影响：一项前瞻性队列研究。
+## 6. A 型流感蛋白 NS1 中的淀粉样原纤维可加速 Aβ1-42 并抑制 Aβ1-40 原纤维形成。
+
+- 英文题目：Amyloid Fibrils from Influenza A Protein NS1 Accelerates Aβ1-42 and Inhibits Aβ1-40 Fibril Formation.
+- 主题：创伤性脑损伤
+- 来源：PubMed
+- 期刊/平台：ACS chemical neuroscience
+- 影响因子：3.9
+- 分区：JCR Q2 / CAS 3区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-24
+- 分数：65
+- PMID：43235837
+- DOI：10.1021/acschemneuro.6c00618
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43235837/
+
+中文摘要：不同的流感毒株可引起多种神经系统疾病表型特征，包括神经炎症、神经变性，以及可能的淀粉样蛋白沉积。这项针对流感病毒蛋白衍生的淀粉样蛋白和阿尔茨海默氏病相关肽 Aβ 的探索性工作表明，来自甲型流感 (H1N1) 病毒蛋白的几个预测的淀粉样蛋白生成肽片段可以作为单体调节 Aβ 淀粉样蛋白聚集，并可以在体外形成淀粉样蛋白原纤维。作为预先形成的原纤维种子，这些淀粉样蛋白具有调节 Aβ 淀粉样蛋白原纤维形成的潜力。至少一种来自非结构蛋白 1 (NS1) 序列 171-194 的肽单体（NS1 肽 2）充当 Aβ1-40 的抑制剂，并相反加速 Aβ1-42 原纤维的形成。此外，一些来自血凝素和 PB1-F2 的流感衍生原纤维种子可以减弱 Aβ1-40 原纤维形成。有趣的是，就像它作为单体一样，NS1 肽 2 现在作为预形成的原纤维种子，再次抑制 Aβ1-40 的聚集，相反加速了 Aβ1-42 原纤维的形成。 Aβ1-40 的抑制和 Aβ1-42 原纤维形成的加速都依赖于种子浓度的化学计量，突出了病毒种子-淀粉样蛋白与 Aβ 底物相互作用的特异性。因此，流感病毒感染可以通过这种机制通过选择性相互作用/交叉播种潜在地调节Aβ1-42/Aβ1-40比率，并推测增加Aβ淀粉样变性的风险，从而推测引发阿尔茨海默病。我们推测，引发阿尔茨海默病的一种机制可能源自病毒编码的淀粉样蛋白种子，可能影响 Aβ 原纤维的形成。
+
+英文摘要：Different influenza strains can cause myriads of neurological disease phenotypical traits, including neuroinflammation, neurodegeneration, and possibly the deposition of amyloids. This exploratory work on influenza virus protein-derived amyloids and the Alzheimer's disease-associated peptide Aβ shows that several predicted amyloidogenic peptide segments originating from Influenza A (H1N1) viral proteins can modulate Aβ amyloid aggregation as a monomer and can form amyloid fibrils in vitro. As preformed fibril seeds, these amyloids have the potential to modulate Aβ amyloid fibril formation. At least one of the peptide monomers from non-structural protein 1 (NS1) sequence 171-194 (NS1 peptide 2) acted as an inhibitor of Aβ1-40 and contrarily accelerated Aβ1-42 fibril formation. Moreover, some influenza-derived fibril seeds from Hemagglutinin and PB1-F2 can attenuate Aβ1-40 fibril formation. Interestingly, just like it acted as a monomer, the NS1 peptide 2, now as a preformed fibril seed, again inhibited the aggregation of Aβ1-40 and in contrast accelerated the Aβ1-42 fibril formation. Both inhibition of Aβ1-40 and acceleration of Aβ1-42 fibril formation were dependent on the stoichiometry of the seed concentration, highlighting the specificity in viral seed-amyloid interaction with the Aβ substrate. Hence, influenza viral infection could through this mechanism potentially modulate the Aβ1-42/Aβ1-40 ratio by selective interaction/cross-seeding and putatively enhance the risk of Aβ-amyloidosis and thereby putatively trigger Alzheimer's disease. We hypothesize that one mechanism for initiation of Alzheimer's disease may originate from virus-encoded protein amyloid seeds, potentially affecting Aβ fibril formation.
+
+## 7. 性别和年龄对轻度创伤性脑损伤后四种大脑生物标志物水平的影响：一项前瞻性队列研究。
 
 - 英文题目：Impact of sex and age on four brain biomarker levels following mild traumatic brain injury: a prospective cohort study.
 - 主题：创伤性脑损伤
@@ -101,100 +139,62 @@
 
 英文摘要：暂无摘要
 
-## 6. 短暂的臂旁外侧下丘脑信号传导导致持续性冷选择性异常性疼痛。
+## 8. 多发性骨髓瘤 CAR T 细胞治疗后，空间骨髓生态位的炎症重塑导致血细胞减少。
 
-- 英文题目：Transient parabrachial-lateral hypothalamic signalling contributes to persistent cold-selective allodynia.
-- 主题：创伤性脑损伤
+- 英文题目：Inflammatory remodeling of the spatial bone marrow niche drives cytopenias after CAR T cell therapy of multiple myeloma.
+- 主题：干细胞与外泌体
 - 来源：PubMed
-- 期刊/平台：Brain : a journal of neurology
-- 影响因子：11.7
+- 期刊/平台：Nature cancer
+- 影响因子：28.5
 - 分区：JCR Q1 / CAS 1区
 - 指标来源：2025 CAS/JCR user table
 - 日期：2026-12-23
 - 分数：65
-- PMID：43229639
-- DOI：10.1093/brain/awag458
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43229639/
+- PMID：43234942
+- DOI：10.1038/s43018-026-01289-x
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43234942/
 
-中文摘要：冷异常性疼痛——对无害的冷刺激的疼痛反应——是慢性神经病的一种使人衰弱且难以治疗的症状，包括周围神经病和创伤性脑损伤 (TBI)。虽然冷异常性疼痛的外周机制现已十分明确，但驱动和维持冷痛的中枢回路仍然很大程度上未知，目前尚无有效的治疗方法。在这里，我们确定了臂旁核（PBN）-下丘脑外侧（LH）通路，其短暂激活会引起持续的冷偏性异常性疼痛。 LH 中 PBN 末端的短暂光遗传学激活诱导持续一个月以上的持续冷异常性疼痛，而不改变机械或热敏感性。 PBNCGRP-LH 投射的激活再现了表型，而 LH 内 CGRP 受体阻断则阻止其诱导。 CGRP 信号传导招募 LH 食欲素神经元并诱导这些神经元中兴奋性突触传递的 LTP 样增强。转录组分析进一步揭示了 PBN 激活后 LH 中与 CGRP 和食欲素信号传导相关的基因表达的改变。一致的是，TBI 模型小鼠出现了类似的冷异常性疼痛表型，并伴有 LH 中 CGRP 免疫反应性的增加。在治疗上，沉默 PBN-LH 回路可部分减轻持续性冷异常性疼痛，而药理学 CGRP 受体拮抗作用可阻止其发展，从而将该轴确立为易于处理的治疗靶点。总之，这些发现确定 PBNCGRP-LHorexin 轴是持续性冷选择性异常性疼痛的中心驱动因素，与 TBI 相关的冷异常性疼痛相关。
+中文摘要：嵌合抗原受体 (CAR) T 细胞疗法是治疗复发性或难治性多发性骨髓瘤的有效方法，但与潜在致命的血液学副作用有关，包括长期、严重或复发性血细胞减少，这种情况也称为免疫效应细胞相关血液毒性 (ICAHT)。为了解决这个问题，我们对接受 CAR T 细胞治疗的个体 (n = 24) 的骨髓 (BM) 核心活检进行了单细胞 RNA 测序和 Xenium 空间转录组学。我们的分析显示，CAR T 细胞持续存在于 ICAHT 患者的骨髓中，其造血干细胞生态位被改变为涉及间充质细胞和单核细胞的炎症细胞网络，并得到来自 T 细胞的干扰素-γ 信号传导的许可。单核细胞和间充质细胞反过来通过 IL-1β 和 IL-6 信号传导相互提供促炎反馈。暴露于该生态位的 ICAHT 个体的造血干细胞上调衰老特征，表明造血功能障碍的原因。我们的研究破译了骨髓生态位相互作用网络，该网络维持长期炎症并损害骨髓再生。
 
-英文摘要：Cold allodynia - painful responses to innocuous cool stimuli - is a debilitating and treatment-resistant symptom of chronic neuropathic conditions, including peripheral neuropathy and traumatic brain injury (TBI). While peripheral mechanisms of cold allodynia are now well established, the central circuits that drive and sustain it remain largely unknown, with no effective treatment currently available. Here, we identify a parabrachial nucleus (PBN)-lateral hypothalamus (LH) pathway whose transient activation induces persistent cold-biased allodynia. Brief optogenetic activation of PBN terminals in LH induced persistent cold allodynia lasting over a month, without altering mechanical or heat sensitivity. Activation of PBNCGRP-LH projections reproduced the phenotype, whereas intra-LH CGRP receptor blockade prevented its induction. CGRP signalling recruited LH orexin neurons and induced LTP-like potentiation of excitatory synaptic transmission in these neurons. Transcriptomic profiling further revealed altered expression of genes associated with CGRP and orexin signalling in the LH following PBN activation. Consistently, TBI model mice developed a similar cold allodynia phenotype, accompanied by increased CGRP immunoreactivity in LH. Therapeutically, silencing the PBN-LH circuit partially attenuated persistent cold allodynia, whereas pharmacological CGRP receptor antagonism prevented its development, establishing this axis as a tractable therapeutic target. Together, these findings identify the PBNCGRP-LHorexin axis as a central driver of persistent cold-selective allodynia, with relevance to TBI-associated cold allodynia.
+英文摘要：Chimeric antigen receptor (CAR) T cell therapy is an effective treatment for relapsed or refractory multiple myeloma but has been linked to potentially fatal hematologic side effects, including prolonged, severe or recurrent cytopenia, a condition also referred to as immune effector cell-associated hematotoxicity (ICAHT). To address this, we performed single-cell RNA sequencing and Xenium spatial transcriptomics on bone marrow (BM) core biopsies of individuals treated with CAR T cells (n = 24). Our analysis revealed that CAR T cells persist in the BM of individuals with ICAHT, whose hematopoietic stem cell niche is altered toward an inflammatory cellular network involving mesenchymal cells and monocytes, licensed by interferon-γ signaling from T cells. Monocytes and mesenchymal cells in turn provide proinflammatory feedback to each other through IL-1β and IL-6 signaling. Hematopoietic stem cells from individuals with ICAHT exposed to this niche upregulate a senescence signature, indicating a cause of dysfunctional hematopoiesis. Our study deciphers a BM niche interaction network that maintains prolonged inflammation and impairs BM regeneration.
 
-## 7. 纤维/脂肪祖细胞在骨骼肌再生的后期驱动肌肉干细胞静止重新获得。
+## 9. 血小板衍生的细胞外囊泡的有效肿瘤抑制子集能够实现靶向治疗。
 
-- 英文题目：Fibro/adipogenic progenitors drive muscle stem cell quiescence re-acquisition at the late stage of skeletal muscle regeneration.
+- 英文题目：A potent tumour-suppressive subset of platelet-derived extracellular vesicles enables targeted therapeutic delivery.
 - 主题：干细胞与外泌体
 - 来源：PubMed
-- 期刊/平台：Cell reports
-- 影响因子：6.9
+- 期刊/平台：Nature biomedical engineering
+- 影响因子：26.6
 - 分区：JCR Q1 / CAS 1区
 - 指标来源：2025 CAS/JCR user table
 - 日期：2026-12-23
 - 分数：65
-- PMID：43231578
-- DOI：10.1016/j.celrep.2026.118532
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43231578/
+- PMID：43234889
+- DOI：10.1038/s41551-026-01859-5
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43234889/
 
-中文摘要：骨骼肌再生是一个涉及肌肉干细胞 (MuSC) 和其他肌肉驻留细胞的暂时调节过程。在再生过程中，MuSC 激活、增殖、分化，并最终重新进入静止状态以补充干细胞生态位。为了了解细胞相互作用组以及其他肌肉驻留细胞对 MuSC 的影响，我们在急性肌肉损伤后 14 天内的 6 个时间点对肌肉来源的单核细胞进行了单细胞 RNA 测序 (scRNA-seq)。我们发现纤维脂肪生成祖细胞 (FAP) 在损伤后表现出明显的时间异质性，并在 FAP 和 MuSC 之间构建了时间分辨的细胞间通讯网络。 FAP 作为信号分子的来源，帮助 MuSC 在肌肉再生的后期重新建立静止状态。在此时间窗口内体内 FAP 的消耗会损害 MuSC 的静止重建。总之，我们的研究揭示了 FAP 的时间异质性，并强调了 FAP 衍生信号在肌肉再生过程中指导 MuSC 静止重新获得的时间贡献。
+中文摘要：血小板通常被认为是癌症进展的促进者。在这里，我们确定了由一群活化的血小板衍生的小细胞外囊泡介导的矛盾的肿瘤抑制功能。通过纯化、分子分析和体内验证，我们分离出了富含 P-选择素和整合素 αIIb 和 β3 的囊泡，它们选择性地结合肿瘤细胞并传递肿瘤抑制性 microRNA。从机制上讲，microRNA-127-3p 诱导细胞周期停滞，而 microRNA-145-5p 抑制上皮间质转化和转移特征。在基于细胞的测定和动物模型中，这些囊泡抑制了肿瘤的生长和扩散。在膀胱癌和急性髓系白血病的人源化患者异种移植模型中，当用作自然递送载体时，它们还增强了化疗和免疫检查点阻断的功效。对患者样本的分析表明，晚期膀胱癌与血小板计数增加但囊泡与血小板比率降低和囊泡货物改变相关，表明循环囊泡谱的阶段依赖性重塑。对小鼠、巴马猪和食蟹猴的安全性研究显示没有毒性。这些发现揭示了血小板在癌症中的双重作用，并建立了血小板衍生的小细胞外囊泡作为靶向癌症治疗的候选平台。
 
-英文摘要：Skeletal muscle regeneration is a temporally regulated process involving muscle stem cells (MuSCs) and other muscle-resident cells. During regeneration, MuSCs activate, proliferate, differentiate, and eventually re-enter quiescence to replenish the stem cell niche. To understand the cellular interactomes and the influence of other muscle-resident cells on MuSCs, we performed single-cell RNA sequencing (scRNA-seq) of muscle-derived mononuclear cells across 6 time points over 14 days following acute muscle injury. We find that fibro-adipogenic progenitors (FAPs) display pronounced temporal heterogeneity after injury and construct time-resolved intercellular communication networks between FAPs and MuSCs. FAPs act as a source of signaling molecules that assist MuSCs in re-establishing quiescence during the late stage of muscle regeneration. In vivo depletion of FAPs within this time window impaired quiescence re-establishment in MuSCs. Together, our study reveals the temporal heterogeneity of FAPs and highlights the timed contribution of FAP-derived signals in guiding MuSC quiescence re-acquisition during muscle regeneration.
+英文摘要：Platelets are generally considered promoters of cancer progression. Here we identify a paradoxical tumour-suppressive function mediated by a population of activated platelet-derived small extracellular vesicles. Using purification, molecular profiling and in vivo validation, we isolated vesicles enriched in P-selectin and integrins αIIb and β3 that selectively bound tumour cells and delivered tumour-suppressive microRNAs. Mechanistically, microRNA-127-3p induced cell-cycle arrest, whereas microRNA-145-5p suppressed epithelial-mesenchymal transition and metastatic traits. Across cell-based assays and animal models, these vesicles inhibited tumour growth and dissemination. In humanized patient-derived xenograft models of bladder cancer and acute myeloid leukaemia, they also enhanced the efficacy of chemotherapy and immune checkpoint blockade when used as natural delivery vehicles. Analysis of patient samples showed that advanced bladder cancer was associated with increased platelet counts but reduced vesicle-to-platelet ratios and altered vesicle cargo, indicating stage-dependent remodelling of circulating vesicle profiles. Safety studies in mice, Bama pigs and cynomolgus macaques revealed no toxicities. These findings uncover a dual role for platelets in cancer and establish platelet-derived small extracellular vesicles as a candidate platform for targeted cancer therapy.
 
-## 8. 强化压力大脑：益生菌干预调节神经炎症、氧化应激和认知功能的综合综述。
+## 10. 缺乏 HOX 基因的人类体细胞发生缺陷。
 
-- 英文题目：Fortifying the stressed brain: A comprehensive review of probiotic interventions in modulating neuroinflammation, oxidative stress, and cognitive function.
-- 主题：创伤性脑损伤
-- 来源：PubMed
-- 期刊/平台：Neuroscience
-- 影响因子：2.8
-- 分区：JCR Q3 / CAS 4区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-22
-- 分数：65
-- PMID：43228182
-- DOI：10.1016/j.neuroscience.2026.12.036
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43228182/
-
-中文摘要：慢性压力会破坏下丘脑-垂体-肾上腺 (HPA) 轴、增加神经炎症并损害氧化稳态，从而导致神经功能障碍。最近的研究强调微生物群-肠-脑（MGB）轴是这些过程的关键调节者。压力引起的生态失调会削弱肠道屏障功能并促进脂多糖易位，从而导致全身免疫激活。色氨酸代谢的改变和短链脂肪酸产生的减少进一步损害海马神经发生和突触可塑性，导致焦虑、抑郁和认知能力下降。益生菌代表了减轻这些影响的潜在治疗方法。在临床前模型中，乳杆菌和双歧杆菌的特定菌株已被实验证明可以恢复微生物多样性、增强紧密连接蛋白表达、减弱 HPA 轴过度活跃并抑制 NF-κB 介导的细胞因子产生。据报道，在动物研究中，这些菌株可以增加脑源性神经营养因子 (BDNF) 水平并调节 GABA 信号传导；然而，人类中可比较的机械效应的直接证据仍然有限，而且人类的发现很大程度上是关联性的，并且源自小型或异质试验。然而，由于益生菌菌株、剂量和个体微生物组特征的差异，临床结果仍然不一致。尽管临床前研究表明氧化还原平衡和情绪调节有显着改善，但人体试验常常受到饮食差异和方法变异的限制。未来的研究应优先考虑个性化的心理生物学干预措施，并采用多组学方法来识别预测恢复力和治疗反应的代谢标志物。
-
-英文摘要：Chronic stress leads to neurological dysfunction by disrupting the hypothalamic-pituitary-adrenal (HPA) axis, increasing neuroinflammation, and impairing oxidative homeostasis. Recent studies highlight the microbiota-gut-brain (MGB) axis as a key regulator of these processes. Stress-induced dysbiosis weakens intestinal barrier function and promotes lipopolysaccharide translocation, resulting in systemic immune activation. Altered tryptophan metabolism and decreased short-chain fatty acid production further impair hippocampal neurogenesis and synaptic plasticity, contributing to anxiety, depression, and cognitive decline. Probiotics represent a potential therapeutic approach to mitigate these effects. In preclinical models, specific strains of Lactobacillus and Bifidobacterium have been experimentally shown to restore microbial diversity, enhance tight junction protein expression, attenuate HPA axis hyperactivity, and suppress NF-κB-mediated cytokine production. These strains have also been reported to increase brain-derived neurotrophic factor (BDNF) levels and to modulate GABAergic signaling in animal studies; however, direct evidence for comparable mechanistic effects in humans remains limited, and human findings are largely associative and derived from small or heterogeneous trials. Nevertheless, clinical outcomes remain inconsistent due to variability in probiotic strains, dosages, and individual microbiome profiles. Although preclinical studies show significant improvements in redox balance and emotional regulation, human trials are often limited by dietary differences and methodological variability. Future research should prioritize personalized psychobiotic interventions and employ multi-omics approaches to identify metabolic markers that predict resilience and therapeutic response.
-
-## 9. 人 iPSC 衍生的 Nogo-A 敲除中脑神经元的表征。
-
-- 英文题目：Characterization of human iPSC-derived Nogo-A knockout midbrain neurons.
+- 英文题目：Defective human somitogenesis in the absence of HOX genes.
 - 主题：干细胞与外泌体
 - 来源：PubMed
-- 期刊/平台：Brain research
-- 影响因子：2.6
-- 分区：JCR Q3 / CAS 4区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-22
-- 分数：65
-- PMID：43228177
-- DOI：10.1016/j.brainres.2026.150693
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43228177/
-
-中文摘要：帕金森病 (PD) 是全球增长最快的神经系统疾病之一，其特征是黑质致密部 (SNpc) 中的多巴胺能神经元逐渐丧失。神经突生长抑制剂 A (Nogo-A) 由网状蛋白 4 (RTN4) 基因编码，在 SNpc 的多巴胺能神经元中表达，与神经元的存活和再生有关。值得注意的是，Nogo-A 拮抗作用已被证明可以提高 PD 大鼠模型中移植的人类多巴胺能神经元的存活率，这表明 Nogo-A 在 PD 病理学中具有潜在作用。在这项研究中，使用 CRISPR/Cas9 介导的基因编辑来生成并表征单克隆 RTN4 敲除 (KO) 诱导的多能干细胞 (iPSC) 系，该系随后分化为多巴胺能神经元。在 KO 细胞中评估神经元表型、发育、突触可塑性以及星形胶质细胞和神经元祖细胞的标记，并与野生型 (WT) 和模拟转染对照进行比较。 RTN4 缺失与酪氨酸羟化酶 (TH) 阳性神经元数量增加相关，表明多巴胺能表型增强。相反，KO 细胞中 α-突触核蛋白免疫反应细胞的数量显着减少。蛋白质印迹分析显示，未成熟 MAP2 同工型的水平降低，成熟同工型的水平增加，这与神经元成熟的变化一致。 KO 细胞中突触素蛋白水平也显着降低，表明突触前标志物表达发生了变化。星形胶质细胞标记物 S100β 没有观察到显着差异。未来使用 PD 中脑类器官模型的研究将有助于阐明 Nogo-A 对疾病相关机制的贡献，并评估其作为治疗靶点的潜力。
-
-英文摘要：Parkinson's disease (PD) is one of the fastest-growing neurological disorder worldwide and characterized by the progressive loss of dopaminergic neurons in the substantia nigra pars compacta (SNpc). Neurite outgrowth inhibitor A (Nogo-A), encoded by the reticulon 4 (RTN4) gene, is expressed in dopaminergic neurons of the SNpc and has been implicated in neuronal survival and regeneration. Notably, Nogo-A antagonism has been shown to increase the survival of transplanted human dopaminergic neurons in a PD rat model of PD, suggesting a potential role for Nogo-A in PD pathology. In this study, CRISPR/Cas9-mediated gene editing was used to generate and characterize a monoclonal RTN4 knockout (KO) induced pluripotent stem cell (iPSC) line, which was subsequently differentiated into dopaminergic neurons. Neuronal phenotype, development, synaptic plasticity, and markers for astrocytes and neuronal progenitors were assessed in KO cells and compared with wild type (WT) and mock- transfected controls. RTN4 deletion was associated with an increased number of tyrosine hydroxylase (TH)-positive neurons, indicating an enhanced dopaminergic phenotype. In contrast, the number of α-synuclein-immunoreactive cells was significantly reduced in KO cells. Western blot analysis revealed decreased levels of the immature MAP2 isoform and increased levels of the mature isoforms, consistent with changes in neuronal maturation. Synaptophysin protein levels were also significantly reduced in KO cells, suggesting alterations in presynaptic marker expression. No significant differences were observed in the astrocyte marker S100β. Future studies using midbrain organoid models of PD will help elucidate the contribution of Nogo-A to disease-related mechanisms and evaluate its potential as therapeutic target.
-
-## 10. 肾上腺素能张力的迷走神经调节影响中枢神经系统的有效抗病毒免疫力。
-
-- 英文题目：Vagal regulation of adrenergic tone impacts effective antiviral immunity in the central nervous system.
-- 主题：小胶质细胞与 TREM2
-- 来源：PubMed
-- 期刊/平台：Proceedings of the National Academy of Sciences of the United States of America
-- 影响因子：9.1
+- 期刊/平台：Nature
+- 影响因子：48.5
 - 分区：JCR Q1 / CAS 1区
 - 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-22
+- 日期：2026-12-23
 - 分数：65
-- PMID：43191625
-- DOI：10.1073/pnas.2622280123
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43191625/
+- PMID：43234365
+- DOI：10.1038/s41586-026-11564-7
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43234365/
 
-中文摘要：自主神经系统积极调节外周炎症，但它是否塑造中枢神经系统（CNS）内的抗病毒免疫仍不清楚。为了解决这个问题，在用小鼠肝炎病毒（JHMV）的神经性 JHM 株进行颅内感染之前，小鼠接受了左颈迷走神经切断术（VGX）。尽管包括 Ifng、Cxcl9 和 Cxcl10 在内的炎症介质表达减少，但 VGX 仍导致病毒负荷增加。与此同时，大脑内病毒特异性 CD8+ T 细胞的积累和效应功能也随之减少。空间转录组分析显示，VGX 抑制小胶质细胞抗原呈递和炎症程序，包括减少 MHC II 类和对 T 细胞募集至关重要的趋化因子的表达。在感染 JHMV 的 VGX 小鼠中，循环儿茶酚胺水平升高，β2-肾上腺素受体的药理学拮抗作用恢复了小胶质细胞活化、T 细胞反应和病毒控制。这些发现确定了一个神经免疫轴，迷走神经信号通过该轴限制 β2 肾上腺素介导的免疫抑制，以促进中枢神经系统有效的抗病毒免疫。
+中文摘要：HOX 基因编码对脊椎动物身体进行区域化的关键转录因子。在哺乳动物中，它们被组织成四个簇，包含 39 个基因1。然而，由于 HOX 功能存在显着的功能冗余，我们对脊椎动物发育中 HOX 功能的理解仍然有限。到目前为止，脊椎动物中仅实现了 HOX 功能的部分丧失，对其发育作用的了解有限。我们最近开发了基于人类多能干细胞的模型，在体外重现体节发育，表现出共线 HOX 表达。在这里，我们在人类多能干细胞系中创建了一系列纯合 HOX 簇缺失，包括所有 HOX 簇的完全缺失 (HOXKO)。 HOXKO 细胞经历与轴旁中胚层形成相关的过早上皮间质转化 (EMT)。尽管 HOXKO 细胞可以产生前体中胚层，但它们无法形成上皮体节，尽管具有功能性时钟和波前系统。这种表型与视黄酸 (RA) 信号传导的下调有关，可以通过重新表达单个 HOX 基因或通过 RA 治疗来挽救。因此，我们的工作揭示了 HOX 基因在体节发生中控制 RA 信号传导的核心功能。它还表明 HOX 基因在发育过程中调节间充质和上皮状态之间的转变中发挥着关键作用。
 
-英文摘要：The autonomic nervous system actively regulates peripheral inflammation, but whether it shapes antiviral immunity within the central nervous system (CNS) remains poorly defined. To address this, mice underwent a left cervical vagotomy (VGX) prior to intracranial infection with the neurotropic JHM strain of mouse hepatitis virus (JHMV). VGX resulted in increased viral burden despite reduced expression of inflammatory mediators, including Ifng, Cxcl9, and Cxcl10. This was accompanied by diminished accumulation and effector function of virus-specific CD8+ T cells within the brain. Spatial transcriptomic analysis revealed that VGX suppresses microglial antigen presentation and inflammatory programs, including reduced expression of MHC class II and chemokines critical for T cell recruitment. Circulating catecholamines were elevated in JHMV-infected VGX mice, and pharmacologic antagonism of the β2-adrenergic receptor restored microglial activation, T cell responses, and viral control. These findings identify a neuroimmune axis through which vagal signaling constrains β2-adrenergic-mediated immunosuppression to promote effective antiviral immunity in the CNS.
+英文摘要：HOX genes encode key transcription factors that regionalize the vertebrate body. In mammals, they are organized in four clusters containing 39 genes1. However, our understanding of HOX functions in vertebrate development remains limited due to their significant functional redundancy. So far, only partial loss of HOX function has been achieved in vertebrates, providing limited insights into their developmental roles. We recently developed human pluripotent stem cell-based models recapitulating somite development in vitro which exhibit collinear HOX expression. Here, we created a series of homozygous HOX cluster deletions in a human pluripotent stem cell line, including a complete deletion of all HOX clusters (HOXKO). HOXKO cells undergo premature epithelial-mesenchymal transition (EMT) associated with paraxial mesoderm formation. Although HOXKO cells can generate presomitic mesoderm, they fail to form epithelial somites, despite a functional clock and wavefront system. This phenotype is associated with downregulation of retinoic acid (RA) signaling and can be rescued by re-expression of a single HOX gene or by RA treatment. Our work thus uncovers core functions of HOX genes in the control of RA signaling in somitogenesis. It also suggests a critical role of HOX genes in regulating transitions between mesenchymal and epithelial states during development.
 
 # 顶刊神经科学
 
@@ -217,7 +217,26 @@
 
 英文摘要：Cold allodynia - painful responses to innocuous cool stimuli - is a debilitating and treatment-resistant symptom of chronic neuropathic conditions, including peripheral neuropathy and traumatic brain injury (TBI). While peripheral mechanisms of cold allodynia are now well established, the central circuits that drive and sustain it remain largely unknown, with no effective treatment currently available. Here, we identify a parabrachial nucleus (PBN)-lateral hypothalamus (LH) pathway whose transient activation induces persistent cold-biased allodynia. Brief optogenetic activation of PBN terminals in LH induced persistent cold allodynia lasting over a month, without altering mechanical or heat sensitivity. Activation of PBNCGRP-LH projections reproduced the phenotype, whereas intra-LH CGRP receptor blockade prevented its induction. CGRP signalling recruited LH orexin neurons and induced LTP-like potentiation of excitatory synaptic transmission in these neurons. Transcriptomic profiling further revealed altered expression of genes associated with CGRP and orexin signalling in the LH following PBN activation. Consistently, TBI model mice developed a similar cold allodynia phenotype, accompanied by increased CGRP immunoreactivity in LH. Therapeutically, silencing the PBN-LH circuit partially attenuated persistent cold allodynia, whereas pharmacological CGRP receptor antagonism prevented its development, establishing this axis as a tractable therapeutic target. Together, these findings identify the PBNCGRP-LHorexin axis as a central driver of persistent cold-selective allodynia, with relevance to TBI-associated cold allodynia.
 
-## 2. 内皮细胞的一种亚型促进三级淋巴结构的形成和脑海绵状血管瘤的发病机制。
+## 2. T 细胞反应可区分进展为癌症的口腔发育不良病例。
+
+- 英文题目：T cell responses distinguish oral dysplasia cases that progressed to cancer.
+- 主题：顶刊神经科学
+- 来源：PubMed
+- 期刊/平台：Nature
+- 影响因子：48.5
+- 分区：JCR Q1 / CAS 1区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-23
+- 分数：79
+- PMID：43234971
+- DOI：10.1038/s41586-026-11460-0
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43234971/
+
+中文摘要：决定哪些口腔癌前病变进展为癌症的因素仍不清楚。对早期病变的免疫反应会导致癌症免疫编辑1，因此其性质和强度的变异可能会影响癌症进展的风险。在这里，我们在人类回顾性队列中表明，T细胞介导的免疫反应在口腔癌前发育不良中出现，早于侵袭性癌症发展的数年，并区分了进展的病变和未进展的病变。进展性病变的特点是 CXCL13+ CD8+ T 细胞在发育异常的上皮细胞和表达干扰素刺激基因（包括 T 细胞招募趋化因子 CXCL9、CXCL10 和 CXCL11）的巨噬细胞附近强烈浸润。浸润的 CXCL13+ CD8+ T 细胞克隆扩增并在恶性转化中持续存在。随着时间的推移，它们的频率和转录谱保持稳定，而骨髓细胞积累，基底上皮细胞上调部分由干扰素-γ诱导的细胞外基质相关转录程序。随后，向侵袭性癌症的转变以组织重塑为标志，伴随着 CXCL13+ CD8+ T 细胞从上皮转移到下面的基质。我们的结果提供了证据，表明干扰素γ驱动的免疫特征可以早期检测到并区分进展的口腔病变。
+
+英文摘要：The factors that determine which oral premalignant lesions progress to cancer remain unclear. Immune responses to early lesions result in cancer immunoediting1, so variability in their nature and strength may influence risk of cancer progression. Here we show in a human retrospective cohort that T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguish lesions that progress from those that do not. Progressing lesions were characterized by robust infiltration of CXCL13+ CD8+ T cells in proximity to dysplastic epithelial cells and macrophages expressing interferon-stimulated genes, including the T cell-recruiting chemokines CXCL9, CXCL10 and CXCL11. Infiltrating CXCL13+ CD8+ T cells were clonally expanded and persisted through malignant transformation. Over time, their frequency and transcriptional profile remained stable, whereas myeloid cells accumulated and basal epithelial cells upregulated an extracellular matrix-associated transcriptional program partly induced by interferon-γ. The transition to invasive cancer was subsequently marked by tissue remodelling accompanied by a shift of the CXCL13+ CD8+ T cells from the epithelium to the underlying stroma. Our results provide evidence that interferon-γ-driven immune signatures are detectable early and distinguish progressing oral lesions.
+
+## 3. 内皮细胞的一种亚型促进三级淋巴结构的形成和脑海绵状血管瘤的发病机制。
 
 - 英文题目：A subtype of endothelial cells promotes tertiary lymphoid structure formation and pathogenesis in cerebral cavernous malformations.
 - 主题：顶刊神经科学
@@ -232,11 +251,11 @@
 - DOI：10.1126/scitranslmed.aea9782
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43233276/
 
-中文摘要：摘要要点：Cerebral cavernous malformations (CCMs) are common vascular lesions causing seizures, intracerebral hemorrhage, and neurological deficits, yet no US Food and Drug Administration-approved therapies exist for patients ineligible for surgery. Although CCMs arise from aberrant endothelial behavior driven by mutations in CCM genes, how mutant endothelial cells (ECs) remodel the microenvironment to influence disease progression remains less well understood. Using single-cell RNA sequencing and histological analysis of human CCM lesions and CCM mouse models with inducible EC-specific knockout of the cerebral cavernous malformation 2 (Ccm2) gene, we identified a high endothelial venule (HEV)-like subset of ECs and confirmed the formation of tertiary lymphoid structure (TLS)-like structures. In a 105-patient cohort, the presence of TLS-like structures was associated with increased lesion burden and a higher prevalence of subacute intracerebral hemorrhage. EC-specific lymphotoxin B receptor (Ltbr) deletion and pharmacologic inhibition of LTβR inhibited the formation of HEVs and reduced lesion progression in CCM mice. These findings demonstrated that HEV-like ECs and TLS-like structures contributed to CCM pathogenesis and identified the HEV-TLS axis as an actionable target.
+中文摘要：脑海绵状血管瘤 (CCM) 是常见的血管病变，可导致癫痫发作、脑出血和神经​​功能缺损，但对于不适合手术的患者，尚无美国食品和药物管理局批准的治疗方法。尽管 CCM 是由 CCM 基因突变驱动的异常内皮行为引起的，但突变内皮细胞 (EC) 如何重塑微环境以影响疾病进展仍不清楚。通过对人类 CCM 病变和诱导性 EC 特异性敲除脑海绵状血管瘤 2 (Ccm2) 基因的 CCM 小鼠模型进行单细胞 RNA 测序和组织学分析，我们鉴定了 EC 的高内皮微静脉 (HEV) 样亚群，并证实了三级淋巴结构 (TLS) 样结构的形成。在一个由 105 名患者组成的队列中，TLS 样结构的存在与病变负担增加和亚急性脑出血患病率较高相关。 EC 特异性淋巴毒素 B 受体 (Ltbr) 缺失和 LTβR 的药理学抑制可抑制 CCM 小鼠中 HEV 的形成并减少病变进展。这些发现表明，HEV 样 EC 和 TLS 样结构有助于 CCM 发病机制，并将 HEV-TLS 轴确定为可行的靶点。
 
 英文摘要：Cerebral cavernous malformations (CCMs) are common vascular lesions causing seizures, intracerebral hemorrhage, and neurological deficits, yet no US Food and Drug Administration-approved therapies exist for patients ineligible for surgery. Although CCMs arise from aberrant endothelial behavior driven by mutations in CCM genes, how mutant endothelial cells (ECs) remodel the microenvironment to influence disease progression remains less well understood. Using single-cell RNA sequencing and histological analysis of human CCM lesions and CCM mouse models with inducible EC-specific knockout of the cerebral cavernous malformation 2 (Ccm2) gene, we identified a high endothelial venule (HEV)-like subset of ECs and confirmed the formation of tertiary lymphoid structure (TLS)-like structures. In a 105-patient cohort, the presence of TLS-like structures was associated with increased lesion burden and a higher prevalence of subacute intracerebral hemorrhage. EC-specific lymphotoxin B receptor (Ltbr) deletion and pharmacologic inhibition of LTβR inhibited the formation of HEVs and reduced lesion progression in CCM mice. These findings demonstrated that HEV-like ECs and TLS-like structures contributed to CCM pathogenesis and identified the HEV-TLS axis as an actionable target.
 
-## 3. 诊断前 Epstein-Barr 病毒 DNA 检测和多发性硬化症的风险。
+## 4. 诊断前 Epstein-Barr 病毒 DNA 检测和多发性硬化症的风险。
 
 - 英文题目：Pre-diagnostic Epstein-Barr virus DNA detection and risk of multiple sclerosis.
 - 主题：顶刊神经科学
@@ -251,11 +270,11 @@
 - DOI：10.1093/brain/awag452
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43229480/
 
-中文摘要：Epstein-Barr virus (EBV) exposure precedes nearly all cases of multiple sclerosis (MS), and anti-EBV antibody titers increase prior to clinical onset.然而，这些措施反映了宿主的反应，并不能直接捕获循环病毒库。 Characterizing EBV persistence in the pre-diagnostic phase has implications for the timing of intervention. Here, we determined whether whole-genome sequencing (WGS)-derived EBV DNA positivity was elevated before MS diagnosis, and evaluated its association with disease stage, neuroaxonal injury, HLA genotype, and disease-modifying therapy. We conducted a nested matched case-control analysis within the UK Biobank, a population-based prospective cohort, which recruited participants from 2006 to 2010 with follow-up through March 2023 (median 14.1 years). EBV DNA positivity was defined as ≥1 WGS read mapping to the EBV genome. The primary analysis matched 2,038 MS cases (459 incident, 1,579 prevalent) 1:10 to 20,380 controls on birth year, sex, ancestry, and proteomic data availability. The primary outcome was incident MS, with secondary outcomes of prevalent MS, plasma neurofilament light chain (NfL), and glial fibrillary acidic protein (GFAP). Baseline EBV DNA positivity was further tested as a predictor of subsequent MS diagnosis in the full cohort (N = 397,906) using Cox regression. In prevalent cases, positivity was compared for interferon beta and glatiramer acetate against no therapy. Among incident MS cases sampled up to 15.2 years before diagnosis (median, 6.3), EBV DNA was detected in 20.0% versus 13.5% of matched controls (adjusted OR, 1.52; 95% CI, 1.18 to 1.96), with similar estimates after adjustment for major HLA alleles. In the full cohort, baseline EBV DNA positivity predicted incident MS diagnosis (adjusted HR, 1.37; 95% CI, 1.09 to 1.72). The association was attenuated in prevalent MS (OR, 1.07; 95% CI, 0.93 to 1.24). Among prevalent cases, EBV DNA detectability was associated with elevated NfL (β, 0.24; 95% CI, 0.04 to 0.44), with no corresponding association in matched controls (Pinteraction = 0.02); GFAP 显示没有关联。 Interferon beta exposure was associated with lower EBV DNA positi……
+中文摘要：几乎所有多发性硬化症 (MS) 病例都会先接触 Epstein-Barr 病毒 (EBV)，并且抗 EBV 抗体滴度在临床发病前就会增加。然而，这些措施反映了宿主的反应，并不能直接捕获循环病毒库。在诊断前阶段表征 EBV 持续性对于干预的时机具有影响。在这里，我们确定了全基因组测序 (WGS) 衍生的 EBV DNA 阳性率在 MS 诊断前是否升高，并评估了其与疾病分期、神经轴索损伤、HLA 基因型和疾病缓解治疗的相关性。我们在英国生物银行（一个基于人群的前瞻性队列）中进行了嵌套匹配病例对照分析，该分析从 2006 年至 2010 年招募了参与者，并随访至 2023 年 3 月（中位时间 14.1 年）。 EBV DNA 阳性定义为 ≥1 个 WGS 读取映射到 EBV 基因组。主要分析将 2,038 例多发性硬化症病例（459 例发病，1,579 例患病）按 1:10 与 20,380 名出生年份、性别、血统和蛋白质组数据可用性的对照进行匹配。主要结局是多发性硬化症，次要结局是流行性多发性硬化症、血浆神经丝轻链 (NfL) 和胶质纤维酸性蛋白 (GFAP)。使用 Cox 回归进一步测试基线 EBV DNA 阳性，作为整个队列 (N = 397,906) 中后续 MS 诊断的预测因子。在常见病例中，将干扰素β和醋酸格拉替雷与不治疗的阳性结果进行比较。在诊断前 15.2 年采样的多发性硬化症病例中（中位数为 6.3），EBV DNA 在匹配对照中的检测率为 20.0%，而匹配对照为 13.5%（调整后 OR，1.52；95% CI，1.18 至 1.96），调整主要 HLA 等位基因后的估计值相似。在整个队列中，基线 EBV DNA 阳性可预测 MS 诊断（调整后 HR，1.37；95% CI，1.09 至 1.72）。在流行的 MS 中这种关联减弱（OR，1.07；95% CI，0.93 至 1.24）。在流行病例中，EBV DNA 可检测性与 NfL 升高相关（β，0.24；95% CI，0.04 至 0.44），而在匹配对照中没有相应的关联（Pinteraction = 0.02）； GFAP 显示没有关联。干扰素β暴露与较低的 EBV DNA 阳性率相关……
 
 英文摘要：Epstein-Barr virus (EBV) exposure precedes nearly all cases of multiple sclerosis (MS), and anti-EBV antibody titers increase prior to clinical onset. However, these measures reflect host response and do not directly capture the circulating viral reservoir. Characterizing EBV persistence in the pre-diagnostic phase has implications for the timing of intervention. Here, we determined whether whole-genome sequencing (WGS)-derived EBV DNA positivity was elevated before MS diagnosis, and evaluated its association with disease stage, neuroaxonal injury, HLA genotype, and disease-modifying therapy. We conducted a nested matched case-control analysis within the UK Biobank, a population-based prospective cohort, which recruited participants from 2006 to 2010 with follow-up through March 2023 (median 14.1 years). EBV DNA positivity was defined as ≥1 WGS read mapping to the EBV genome. The primary analysis matched 2,038 MS cases (459 incident, 1,579 prevalent) 1:10 to 20,380 controls on birth year, sex, ancestry, and proteomic data availability. The primary outcome was incident MS, with secondary outcomes of prevalent MS, plasma neurofilament light chain (NfL), and glial fibrillary acidic protein (GFAP). Baseline EBV DNA positivity was further tested as a predictor of subsequent MS diagnosis in the full cohort (N = 397,906) using Cox regression. In prevalent cases, positivity was compared for interferon beta and glatiramer acetate against no therapy. Among incident MS cases sampled up to 15.2 years before diagnosis (median, 6.3), EBV DNA was detected in 20.0% versus 13.5% of matched controls (adjusted OR, 1.52; 95% CI, 1.18 to 1.96), with similar estimates after adjustment for major HLA alleles. In the full cohort, baseline EBV DNA positivity predicted incident MS diagnosis (adjusted HR, 1.37; 95% CI, 1.09 to 1.72). The association was attenuated in prevalent MS (OR, 1.07; 95% CI, 0.93 to 1.24). Among prevalent cases, EBV DNA detectability was associated with elevated NfL (β, 0.24; 95% CI, 0.04 to 0.44), with no corresponding association in matched controls (Pinteraction = 0.02); GFAP showed no association. Interferon beta exposure was associated with lower EBV DNA positivity (OR, 0.47; 95% CI, 0.22 to 0.92), whereas glatiramer acetate was not (OR, 1.01; 95% CI, 0.37 to 2.34). EBV DNA positivity was elevated years before MS diagnosis and differed by disease stage. In established disease, it tracked with neuroaxonal injury and was lower in interferon beta users. These findings support altered EBV persistence in early MS, beyond host serological responses, and point to a potential window for EBV-directed intervention.
 
-## 4. 物质使用障碍戒断期间缰核功能连接的可塑性。
+## 5. 物质使用障碍戒断期间缰核功能连接的可塑性。
 
 - 英文题目：Habenular functional connectivity plasticity during abstinence in substance use disorders.
 - 主题：顶刊神经科学
@@ -274,7 +293,7 @@
 
 英文摘要：The habenula (Hb) is a key forebrain-midbrain hub involved in aversion and relapse vulnerability, yet its role in prolonged abstinence from substance use disorders remains poorly understood. We examined alterations and abstinence-related changes in habenular resting-state functional connectivity (RSFC) in methamphetamine use disorder (MUD) and heroin use disorder (HUD), and explored their associations with clinical symptoms and ventral tegmental area (VTA) glutamatergic metabolite levels. Resting-state functional MRI was acquired in a cross-sectional MUD sample (n=96), a longitudinal MUD cohort (n=45) scanned at baseline and after 8 months of abstinence, a longitudinal HUD cohort (n=36) assessed at the same interval, and healthy controls (n=37). Seed-based RSFC analyses were performed using a bilateral habenula seed. Clinical assessments included craving in MUD and HUD. In a subset of participants, proton magnetic resonance spectroscopy was used to quantify glutamatergic metabolite level in the ventral tegmental area. Across MUD and HUD, convergent abnormalities in habenular RSFC with striatal and thalamic regions were observed. Additional disorder-related patterns involved prefrontal-cingulate systems in MUD and midbrain-limbic circuits in HUD. Following abstinence, several habenular RSFC showed changes toward control level, although persistent abnormalities remained in specific pathways. Habenular RSFC was associated with craving severity across disorders, and RSFC changes tracked craving changes. Mediation analyses suggested that baseline craving may be more closely associated with Hb-nucleus accumbens connectivity, whereas craving changes during abstinence may be more consistently linked to changes in Hb-caudate RSFC. Exploratory analyses further suggested associations among ventral tegmental area glutamatergic metabolite level, craving severity and Hb-dorsolateral prefrontal RSFC. Habenular RSFC exhibits abstinence-related changes over time and shows potential relevance to craving in both MUD and HUD. These findings support the habenular network as a candidate circuit for future mechanistic and intervention targets in addiction.
 
-## 5. 水通道蛋白 4 免疫球蛋白 G 的血清逆转和视神经脊髓炎谱系疾病的复发风险。
+## 6. 水通道蛋白 4 免疫球蛋白 G 的血清逆转和视神经脊髓炎谱系疾病的复发风险。
 
 - 英文题目：Seroreversion of Aquaporin-4 Immunoglobulin G and Relapse Risk in Neuromyelitis Optica Spectrum Disorder.
 - 主题：顶刊神经科学
@@ -293,62 +312,43 @@
 
 英文摘要：IMPORTANCE: Aquaporin-4 immunoglobulin G (AQP4-IgG) seropositivity with core clinical characteristics supports a diagnosis of neuromyelitis optica spectrum disorder (NMOSD) with AQP4-IgG. Although seroreversion of this disease-specific biomarker can occasionally be found in clinical practice, its implication is still unclear. OBJECTIVE: To investigate whether the seroreversion of AQP4-IgG can be a marker of lower disease activity in NMOSD with AQP4-IgG. DESIGN, SETTING, AND PARTICIPANTS: This cohort study was conducted between January 2006 and August 2025 at 13 tertiary referral hospitals in the Republic of Korea. A total of 465 consecutive patients with AQP4-IgG seropositive NMOSD who underwent longitudinal AQP4-IgG assays (mean number of assays per patient, 4.1; total number of assays, 1925) were included. EXPOSURES: Patients were categorized based on the presence or absence of seroreversion of AQP4-IgG. MAIN OUTCOMES AND MEASURES: A multivariable analysis for clinical and treatment factors associated with relapse. Comparison of relapse risk between the seroreversion and persistent seropositive groups. The prognostic impact of sustained seroreversion and subsequent seroconversion was additionally assessed. RESULTS: Among 465 patients (median [IQR] age at onset, 44.7 [31.9-53.5] years; 417 female [89.7%]; median [IQR] follow-up, 9.1 [5.0-14.2] years), 131 (28.2%) experienced seroreversion of AQP4-IgG at a median (IQR) of 5.1 (1.9-9.3) years after disease onset. These patients showed a lower risk of relapse (adjusted hazard ratio [aHR], 0.27; 95% CI, 0.17-0.43; P < .001) than those who remained seropositive. Among patients in the seroreversion group, 100 (76.3%) underwent further follow-up assays after seroreversion, 59 of whom (59.0%) remained seronegative (sustained seroreversion group; median [IQR] follow-up after seroreversion, 3.5 [1.8-5.0] years; mean [SD] number of assays after seroreversion, 3.5 [1.5]), while 41 (41.0%) reconverted to seropositivity (subsequent seroconversion group: median [IQR] follow-up after seroreversion, 3.9 [2.6-5.8] years; mean [SD] number of assays after seroreversion, 4.8 [2.3]). Sustained seroreversion was associated with the lowest risk of relapse (aHR, 0.20; 95% CI, 0.08-0.50; P < .001), followed by subsequent seroconversion (aHR, 0.46; 95% CI, 0.24-0.89; P = .02), compared with persistent seropositivity. CONCLUSIONS AND RELEVANCE: The findings of this study suggest that seroreversion of AQP4-IgG may serve as a prognostic indicator of a lower relapse risk, particularly when seroreversion persists over time, underscoring the clinical utility of longitudinal AQP4-IgG assays.
 
-## 6. 日本儿童健康与发展的全基因组关联研究。
+## 7. 用于监测和控制盆腔器官功能的高分辨率神经生物电子学。
 
-- 英文题目：Genome-wide association study of child health and development in Japan.
+- 英文题目：High-resolution nerve bioelectronics for monitoring and control of pelvic organ function.
+- 主题：顶刊神经科学
+- 来源：PubMed
+- 期刊/平台：Science (New York, N.Y.)
+- 影响因子：45.8
+- 分区：JCR Q1 / CAS 1区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-24
+- 分数：71
+- PMID：43239893
+- DOI：10.1126/science.aee0655
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43239893/
+
+中文摘要：盆腔器官功能障碍是脊髓损伤（SCI）后残疾的主要驱动因素。脊髓上通讯的丧失会阻碍自主排尿和排便。目前有限的治疗选择使许多患者依赖于终身治疗。在这里，我们提出了一种可植入生物电子平台，该平台与阴部神经连接以监测和控制盆腔器官功能。在麻醉和自由活动的大鼠中，植入物记录了空间上不同的膀胱和肠相关神经信号，选择性调节器官功能，并支持排尿和盆腔皮肤相关活动的机器学习解码。在患有慢性 SCI 的大鼠中，这些记录和刺激能力得以保留，从而实现了膀胱功能的概念验证闭环控制。这种生物电子技术代表了 SCI 后恢复盆腔器官功能的一种有前景的治疗途径。
+
+英文摘要：Pelvic organ dysfunction is a major driver of disability after spinal cord injury (SCI). Loss of supraspinal communication prevents voluntary urination and defecation. Limited therapeutic options currently leave many patients dependent on lifelong management. Here, we present an implantable bioelectronic platform that interfaces with the pudendal nerve to monitor and control pelvic organ function. In anesthetized and freely moving rats, the implant recorded spatially distinct bladder- and bowel-related nerve signals, selectively modulated organ function, and supported machine-learning decoding of urination and pelvic skin-related activity. In rats with chronic SCI, these recording and stimulation capabilities were preserved, enabling proof-of-concept closed-loop control of bladder function. This bioelectronic technology represents a promising therapeutic avenue for restoring pelvic organ function after SCI.
+
+## 8. 通过树突平台诱导的可塑性快速改变新皮质网络。
+
+- 英文题目：Rapid neocortical network changes via dendritic plateau-induced plasticity.
 - 主题：顶刊神经科学
 - 来源：PubMed
 - 期刊/平台：Nature
 - 影响因子：48.5
 - 分区：JCR Q1 / CAS 1区
 - 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-16
-- 分数：79
-- PMID：43199582
-- DOI：10.1038/s41586-026-11450-2
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43199582/
-
-中文摘要：了解遗传和环境对人类健康（尤其是生命早期）的影响对于塑造长期健康至关重要1。在此，我们利用全国性的前瞻性出生队列——日本环境与儿童研究，进行了一项大规模的基于人群的遗传研究，使用每两年一次的问卷调查以及从父母及其子女从怀孕到 4 岁期间收集的生物和身体测量数据2。在父母同意的情况下，对 80,639 名儿童参与者进行全基因组基因分型分析，并从脐带血样本中提取足够的 DNA，代表了日本一般人群的遗传多样性。对 1,255 个儿童健康和发育特征（包括食物过敏、人体测量或 ASQ-3 发育筛查）和父母环境暴露特征（包括汞或全氟烷基物质和多氟烷基物质暴露）进行的系统性全基因组关联研究 (GWAS) 确定了 6,073 个常见基因组位点（其中 2,332 个通过了全表组显着性阈值 P = 4.0 × 10-11）。在这些位点中，18-20% 代表以前未报道的潜在新关联，包括具有潜在治疗相关性的位点。此外，基于代理的遗传相关分析确定了将母亲怀孕期间的环境暴露与出生后的儿童特征联系起来的复合遗传信号。这些发现证明了日本环境与儿童研究作为调查儿童健康和发展的遗传和环境决定因素的资源的独特性和价值。
-
-英文摘要：Understanding the influence of both genetics and environment on human health, especially early in life, is essential for shaping long-term health1. Here we use a nationwide prospective birth cohort, the Japan Environment and Children's Study, to conduct a large-scale population-based genetic study using biannual questionnaire surveys and biological and physical measurements collected from parents and their children from pregnancy through to 4 years of age2. Analyses of genome-wide genotyping for 80,639 child participants with parental consent and sufficient DNA from cord-blood samples represent the genetic diversity of the general population in Japan. Systematic genome-wide association studies (GWASs) of 1,255 child health and developmental traits (including, for example, food allergy, anthropometry measurements or ASQ-3 developmental screening) and parental environmental exposure traits (including, for example, mercury or per- and polyfluoroalkyl substance exposure) identify 6,073 common genomic loci (2,332 of which passed the phenome-wide significance threshold P = 4.0 × 10-11). Of these loci, 18-20% represent potentially new associations not previously reported, including loci with potential therapeutic relevance. In addition, proxy-based genetic correlation analysis identified composite genetic signals linking maternal environmental exposures during pregnancy and child traits after birth. These findings demonstrate the uniqueness and value of the Japan Environment and Children's Study as a resource for investigating the genetic and environmental determinants of child health and development.
-
-## 7. 时间干扰刺激：从机制到基于电路的治疗。
-
-- 英文题目：Temporal interference stimulation: from mechanisms to circuit-based therapeutics.
-- 主题：顶刊神经科学
-- 来源：PubMed
-- 期刊/平台：Brain : a journal of neurology
-- 影响因子：11.7
-- 分区：JCR Q1 / CAS 1区
-- 指标来源：2025 CAS/JCR user table
 - 日期：2026-12-23
 - 分数：71
-- PMID：43231693
-- DOI：10.1093/brain/awag455
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43231693/
+- PMID：43234969
+- DOI：10.1038/s41586-026-11435-1
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43234969/
 
-中文摘要：时间干扰刺激（TIS）是一种新兴的非侵入性神经调节方法，它利用多个千赫兹频率电场的干扰在大脑内产生差频（Δf）的空间可操纵包络。通过将有效调节从浅层皮层转向深层结构，TIS 提供了一种潜在的非侵入性策略，用于参与与神经和精神疾病有关的皮层下和皮质边缘回路，补充了现有的神经调节方法，而尚未建立与深部脑刺激的治疗等效性。自推出以来，TIS 研究迅速扩展到生物物理学、计算模型和临床前神经科学领域，人体和早期临床研究的数量不断增加。然而，关于其机制、目标参与和治疗转化的基本问题仍然存在。在这篇综述中，我们整合了细胞、电路和系统层面的证据，以阐明机械约束如何影响临床可行性。在细胞水平上，实验和建模工作的融合表明，TIS 通过非线性、离子通道介导的高频载波解调起作用，在包络（差）频率上产生阈下极化，而不是直接激活，从而对人体的场强、焦点和剂量输送产生了固有的限制。在网络层面，微妙的时序扰动可以通过循环电路放大，从而导致与治疗目标直接相关的同步性、有效连接性和可塑性方面的频率、状态和任务相关的变化。主要回顾临床前和计算研究，因为它们提供了临床上可行的参数，展示了电极配置、电流比、载波频率和波形设计如何控制深度-焦点权衡，并对安全强度的调制施加生物物理限制。人体研究为运动、认知和边缘回路的可行性、耐受性和参与性提供了证据，同时揭示了由刺激参数、行为驱动的实质性变异性。……
+中文摘要：大脑中的学习与神经元网络活动的变化有关，这些变化被认为是由突触可塑性驱动的。尽管最近对海马体的研究揭示了一些潜在机制1，但人们对新皮质回路如何适应（尤其是在行为过程中）的了解还很少。为了确定新皮质区域是否具有支持在线适应的快速可塑性机制，我们使用光学成像和细胞内膜电位 (Vm) 记录来检查学习任务的小鼠较高视觉区域中第 5 层神经元的活动。新的奖励刺激的引入导致群体活动的快速改变，其特征是单神经元选择性的突然改变。 Vm 记录显示，自然发生的和实验诱导的树突平台电位（平台）都会在平台周围的许多秒内迅速改变神经元的动作电位输出和 Vm 动态，在某些情况下，从一次试验到下一次试验。高频动作电位序列没有效果。最后，对负责在学习过程中启动平台期的远端树突区域进行实验抑制，降低了群体水平的适应率。我们的研究结果表明，高阶视觉皮层的深层具有由平台诱导的突触可塑性介导的快速学习机制。
 
-英文摘要：Temporal interference stimulation (TIS) is an emerging non-invasive neuromodulation approach that exploits the interference of multiple kilohertz-frequency electric fields to generate spatially steerable envelopes at the difference frequency (Δf) within the brain. By shifting effective modulation away from superficial cortex toward deeper structures, TIS offers a potential non-invasive strategy for engaging subcortical and cortico-limbic circuits implicated in neurological and psychiatric disorders, complementing established neuromodulation approaches without established therapeutic equivalence to deep brain stimulation. Since its introduction, TIS research has expanded rapidly across biophysics, computational modelling and preclinical neuroscience, with a growing body of human and early clinical studies. Yet, fundamental questions remain regarding its mechanisms, target engagement and therapeutic translation. In this review, we integrate evidence across cellular, circuit and systems levels to clarify how mechanistic constraints shape clinical feasibility. At the cellular level, converging experimental and modelling work indicates that TIS acts through nonlinear, ion-channel-mediated demodulation of high-frequency carriers, producing subthreshold polarization at the envelope (difference) frequency rather than direct activation, placing inherent limits on field strength, focality and dose delivery in humans. At the network level, subtle timing perturbations can be amplified by recurrent circuitry, leading to frequency-, state- and task-dependent changes in synchrony, effective connectivity and plasticity that are directly relevant to therapeutic targeting. Preclinical and computational studies are reviewed primarily insofar as they inform clinically actionable parameters, demonstrating how electrode configuration, current ratios, carrier frequencies and waveform design govern depth-focality trade-offs and impose biophysical limits on modulation at safe intensities. Human studies provide evidence for the feasibility, tolerability and engagement of motor, cognitive and limbic circuits while revealing substantial variability driven by stimulation parameters, behavioural state and individual anatomy. Emerging clinical investigations in movement disorders, epilepsy and psychiatric conditions underscore both the promise of TIS for circuit-level intervention and the need for rigorous control conditions, individualized targeting and dose verification. Building on these findings, we propose a translational framework linking cellular demodulation, network-level phase-coherent modulation and behavioural outcomes, emphasizing frequency matching, state dependence and personalization as factors that may shape therapeutic efficacy. Finally, we discuss innovations in waveform design, multi-electrode and semi-invasive targeting, and integration with neuroimaging and closed-loop paradigms that may accelerate clinical deployment of TIS.
-
-## 8. 视网膜血管系统是了解多发性硬化症神经血管衰竭的窗口。
-
-- 英文题目：The retinal vasculature as a window into neurovascular failure in multiple sclerosis.
-- 主题：顶刊神经科学
-- 来源：PubMed
-- 期刊/平台：Brain : a journal of neurology
-- 影响因子：11.7
-- 分区：JCR Q1 / CAS 1区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-22
-- 分数：71
-- PMID：43224826
-- DOI：10.1093/brain/awag456
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43224826/
-
-中文摘要：多发性硬化症传统上被视为一种炎症和神经退行性疾病，但越来越多的证据表明，早期和持续的神经血管功能障碍，包括灌注受损、氧代谢改变和神经血管耦合破坏，在疾病病理生理学中发挥着核心作用。视网膜与大脑共享发育起源和微血管组织，并提供了独特的、非侵入性的机会以高空间分辨率询问中枢神经系统神经血管健康状况。本综述旨在通过将功能（灌注、氧合、血管反应性）和结构（血管口径、网络复杂性、微毛细血管密度）指标整合到功能到结构的框架内，从而澄清生物学和临床解释，将多发性硬化症的视网膜血管成像重新构建为中枢神经系统神经血管衰竭的模型。我们在 Embase 和 Medline 中进行了全面的文献检索，并在 Google Scholar 和 PubMed 中进行了手工检索。我们确定了 27 项符合预定纳入标准的研究。我们根据血管参数对研究进行分组，并根据样本量、成像方式、分析方法和主要发现对其进行评估。在多发性硬化症中，即使在既往没有视神经炎的眼睛中也观察到功能异常，例如视网膜灌注减少、氧提取改变和视网膜血管反应性改变，这表明与局灶性炎症损伤无关的早期神经血管失调。结构变化，包括血管数量/口径减少、分形维数降低和 OCT-A 衍生的稀疏化，似乎反映了更多的累积疾病负担，并与残疾和脑萎缩相关。多发性硬化症的视网膜血管受累反映了从早期动态神经血管功能障碍到累积结构重塑的连续过程。通过功能到结构框架解释视网膜血管测量可协调文献中的异质性，并将视网膜成像定位为中枢神经系统神经血管衰竭与新兴转化关系的非侵入性探针……
-
-英文摘要：Multiple sclerosis is traditionally viewed as an inflammatory and neurodegenerative disorder, yet growing evidence indicates that early and persistent neurovascular dysfunction, encompassing impaired perfusion, altered oxygen metabolism, and disrupted neurovascular coupling, plays a central role in disease pathophysiology. The retina shares developmental origin and microvascular organisation with the brain and offers a unique, non-invasive opportunity to interrogate central nervous system neurovascular health at high spatial resolution. This review aims to reframe retinal vascular imaging in multiple sclerosis as a model of central nervous system neurovascular failure by integrating functional (perfusion, oxygenation, vascular responsiveness) and structural (vessel calibre, network complexity, microcapillary density) metrics within a functional-to-structural framework that clarifies biological and clinical interpretation. We performed a comprehensive literature search in Embase and Medline, complemented by hand searches in Google Scholar and PubMed. We identified 27 studies that met predefined inclusion criteria. We grouped the studies by vascular parameters and evaluated them by sample size, imaging modality, analytical approach, and key findings. In multiple sclerosis, functional abnormalities, such as reduced retinal perfusion, altered oxygen extraction, and altered retinal vascular responsiveness, are observed even in eyes without prior optic neuritis, indicating early neurovascular dysregulation independent of focal inflammatory injury. Structural changes, including reduced vessel number/calibre, lower fractal dimension, and OCT-A-derived rarefaction, appear to reflect more cumulative disease burden and correlate with disability and brain atrophy. Retinal vascular involvement in multiple sclerosis reflects a continuum from early, dynamic neurovascular dysfunction to cumulative structural remodelling. Interpreting retinal vascular measures through a functional-to-structural framework reconciles heterogeneity in the literature and positions retinal imaging as a non-invasive probe of central nervous system neurovascular failure with emerging translational relevance.
+英文摘要：Learning in the brain is associated with changes in neuronal network activity that are thought to be driven by synaptic plasticity. Although recent work in the hippocampus has revealed some of the underlying mechanisms1, less is known about how neocortical circuits adapt, especially during behaviour. To determine whether neocortical areas possess rapid plasticity mechanisms that could support online adaptations, we used optical imaging and intracellular membrane potential (Vm) recordings to examine the activity of layer 5 neurons in a higher visual area of mice learning a task. The introduction of a new rewarded stimulus resulted in a rapid modification of population activity that featured abrupt alterations in single-neuron selectivity. Vm recordings revealed that both naturally occurring and experimentally induced dendritic plateau potentials (plateaus) rapidly alter the action potential output and Vm dynamics of neurons over many seconds around the plateau, in some cases from one trial to the next. Trains of high-frequency action potentials had no effect. Finally, experimental inhibition of the distal dendritic region responsible for initiating plateaus during learning reduced the rate of population-level adaptation. Our findings suggest that the deep layers of higher-order visual cortex possess a rapid learning mechanism mediated by plateau-induced synaptic plasticity.
 
 # 全球热点话题｜学术界值得关注
 
@@ -443,11 +443,11 @@
 - DOI：10.1083/jcb.202602078
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43197653/
 
-中文摘要：泛素 (Ub) 特异性蛋白酶 10 (USP10) 是一种必需的去泛素酶 (DUB)，可调节参与 DNA 损伤修复、细胞周期调节和应激颗粒形成的关键蛋白的稳定性。 USP10 的失调与癌症和神经退行性疾病有关，使其成为一个有前途的治疗靶点。我们对 USP10 进行了综合生化和结构剖析，定义了其 Ub 链特异性，并解析了其在 apo 和 Ub-炔丙基酰胺 (Ub-PA) 结合状态下的催化结构域的高分辨率晶体结构。辅以氢氘交换质谱 (HDX-MS)，这些结构揭示了酶活性的调节机制。我们发现 N 端无序区域 (NDR) 作为底物招募平台，并发现 mRNA 稳定的 La 相关蛋白 (LARP) 作为 USP10 的真正靶点。在胰腺导管腺癌 (PDAC) 中，USP10 高表达与 LARP 水平升高相关。总而言之，这项工作提供了一个结构功能框架，解释了 USP10 如何协调肿瘤发生中的催化和底物识别。
+中文摘要：泛素 (Ub) 特异性蛋白酶 10 (USP10) 是一种必需的去泛素酶 (DUB)，可调节参与 DNA 损伤修复、细胞周期调节和应激颗粒形成的关键蛋白的稳定性。 USP10 的失调与癌症和神经退行性疾病有关，使其成为一个有前途的治疗靶点。我们对 USP10 进行了综合生化和结构剖析，定义了其 Ub 链特异性，并解析了其在 apo 和 Ub-炔丙基酰胺 (Ub-PA) 结合状态下的催化结构域的高分辨率晶体结构。辅以氢氘交换质谱 (HDX-MS)，这些结构揭示了酶活性的调节机制。我们发现 N 端无序区域 (NDR) 作为底物招募平台，并发现 mRNA 稳定的 La 相关蛋白 (LARP) 作为 USP10 的真正靶标。在胰腺导管腺癌 (PDAC) 中，USP10 高表达与 LARP 水平升高相关。总而言之，这项工作提供了一个结构功能框架，解释了 USP10 如何协调肿瘤发生中的催化和底物识别。
 
 英文摘要：Ubiquitin (Ub)-specific protease 10 (USP10) is an essential deubiquitinase (DUB) that regulates the stability of pivotal proteins involved in DNA damage repair, cell cycle regulation, and stress granule formation. Dysregulation of USP10 is implicated in cancer and neurodegeneration, making it a promising therapeutic target. We performed an integrated biochemical and structural dissection of USP10, defining its Ub chain specificity and solving high-resolution crystal structures of its catalytic domain in apo and Ub-propargyl amide (Ub-PA)-bound states. Complemented by hydrogen deuterium exchange-mass spectrometry (HDX-MS), these structures reveal regulatory mechanisms for enzymatic activity. We show that the N-terminal disordered region (NDR) serves as the substrate-recruiting platform and discover mRNA-stabilizing La-related proteins (LARPs) as bona fide targets of USP10. In pancreatic ductal adenocarcinoma (PDAC), high USP10 expression correlates with elevated levels of LARPs. Taken together, this work provides a structure-function framework explaining how USP10 coordinates catalysis and substrate recognition in tumorigenesis.
 
-## 6. 论文标题：Epigenetic modulation by panobinostat primes immune readiness in alveolar macrophages.
+## 6. 帕比司他的表观遗传调节可启动肺泡巨噬细胞的免疫准备状态。
 
 - 英文题目：Epigenetic modulation by panobinostat primes immune readiness in alveolar macrophages.
 - 主题：全球学术热点
@@ -481,7 +481,7 @@
 - DOI：10.1007/s40200-026-02126-9
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43207891/
 
-中文摘要：背景：之前的研究提出肌酐与胱抑素 C 比值 (CCR) 作为肌肉减少症的简单替代指标。然而，对此存在不同看法，其对晚期心血管肾代谢综合征（CKM）的预后价值仍不清楚。我们的目的是确定不同标准定义的 CCR 和肌少症是否可以评估患有晚期 CKM 综合征的中老年人的全因死亡风险。 METHODS: This cohort study primarily used data from the China Health and Retirement Longitudinal Study (CHARLS) and the National Health and Nutrition Examination Survey (NHANES).参与者包括患有晚期 CKM 综合征（3-4 期）的中老年人。主要结局是全因死亡率。进行了多变量调整的 Cox 比例风险模型、限制三次样条 (RCS)、Harrell 的 C 指数、分类净重分类改进 (NRI) 和综合判别改进 (IDI)。结果：CHARLS 队列包括 1,842 名患有晚期 CKM 综合征的中老年人，平均年龄为 67.3 ± 7.9 岁，其中 39.3% 为女性。 Fully adjusted Cox regression analysis revealed that a higher CCR was significantly associated with lower all-cause mortality (HR = 0.86, 95% CI: 0.80-0.93).肌肉减少症与全因死亡率之间的关联未达到统计学显着性（HR = 1.68，95% CI：0.88-3.23）。NHANES 和 CHARLS 的敏感性分析显示，不同肌肉减少症定义和肾功能调整策略的结果不一致。结论：较高的 CCR 与患有晚期 CKM 综合征的中老年人全因死亡率降低显着相关，但这种相关性对肾功能的建模方式敏感。然而，肌肉减少症与死亡率之间的关联在不同的数据来源和定义中并不一致。
+中文摘要：背景：之前的研究提出肌酐与胱抑素 C 比值 (CCR) 作为肌肉减少症的简单替代指标。然而，对此存在不同看法，其对晚期心血管肾代谢综合征（CKM）的预后价值仍不清楚。我们的目的是确定不同标准定义的 CCR 和肌少症是否可以评估患有晚期 CKM 综合征的中老年人的全因死亡风险。方法：本队列研究主要使用中国健康与退休追踪研究（CHARLS）和全国健康与营养调查（NHANES）的数据。参与者包括患有晚期 CKM 综合征（3-4 期）的中老年人。主要结局是全因死亡率。进行了多变量调整的 Cox 比例风险模型、限制三次样条 (RCS)、Harrell 的 C 指数、分类净重分类改进 (NRI) 和综合判别改进 (IDI)。结果：CHARLS 队列包括 1,842 名患有晚期 CKM 综合征的中老年人，平均年龄为 67.3 ± 7.9 岁，其中 39.3% 为女性。完全调整的 Cox 回归分析显示，较高的 CCR 与较低的全因死亡率显着相关（HR = 0.86，95% CI：0.80-0.93）。肌肉减少症与全因死亡率之间的关联未达到统计学显着性（HR = 1.68，95% CI：0.88-3.23）。NHANES 和 CHARLS 的敏感性分析显示，不同肌肉减少症定义和肾功能调整策略的结果不一致。结论：较高的 CCR 与患有晚期 CKM 综合征的中老年人全因死亡率降低显着相关，但这种相关性对肾功能的建模方式敏感。然而，肌肉减少症与死亡率之间的关联在不同的数据来源和定义中并不一致。
 
 英文摘要：BACKGROUND: Previous studies have proposed the creatinine-to-cystatin C ratio (CCR) as a simple surrogate marker for sarcopenia. However, there are differing views on this, and its prognostic value in advanced cardiovascular-kidney-metabolic syndrome (CKM) remains unknown. We aimed to determine whether CCR and sarcopenia defined by different criteria can assess all-cause mortality risk in middle-aged and older adults with advanced CKM syndrome. METHODS: This cohort study primarily used data from the China Health and Retirement Longitudinal Study (CHARLS) and the National Health and Nutrition Examination Survey (NHANES). Participants of middle-aged and older adults with advanced CKM syndrome (stages 3-4) were included. The primary outcome was all-cause mortality. Multivariable-adjusted Cox proportional hazards models, restricted cubic spline (RCS), Harrell's C-index, categorical net reclassification improvement (NRI), and integrated discrimination improvement (IDI) were performed. RESULTS: In the CHARLS cohort, which included 1,842 middle-aged and older adults with advanced CKM syndrome, the mean age was 67.3 ± 7.9 years and 39.3% were female. Fully adjusted Cox regression analysis revealed that a higher CCR was significantly associated with lower all-cause mortality (HR = 0.86, 95% CI: 0.80-0.93). The association between sarcopenia and all-cause mortality did not reach statistical significance (HR = 1.68, 95% CI: 0.88-3.23).Sensitivity analyses in NHANES and CHARLS revealed inconsistent findings across different sarcopenia definitions and renal function adjustment strategies. CONCLUSIONS: Higher CCR was significantly associated with reduced all-cause mortality in middle-aged and older adults with advanced CKM syndrome, but this association was sensitive to how renal function was modeled. However, the association between sarcopenia and mortality was inconsistent across data sources and definitions.
 
@@ -500,7 +500,7 @@
 - DOI：10.1212/WNL.0000000000218856
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43204813/
 
-中文摘要：Idiopathic intracranial hypertension (IIH) is a disorder of sustained, pathologically elevated intracranial pressure (ICP) without an identifiable structural, infectious, inflammatory, hydrocephalic, or venous thrombotic cause, occurring predominantly in women with obesity and characterized by papilledema, disabling headache, visual morbidity, venous sinus abnormalities, and cardiometabolic risk.这篇叙述性综述评估了胰高血糖素样肽 1 (GLP-1) 受体激动剂和双葡萄糖依赖性促胰岛素多肽 (GIP)/GLP-1 受体激动剂在 IIH 中的生物学原理、临床证据、安全性考虑因素和研究重点。 Experimental studies indicate that GLP-1 receptor agonism can modify choroid plexus-CSF physiology, blood-brain barrier integrity, cerebral edema, neuroinflammation, and glymphatic function. In humans, the strongest direct evidence comes from a phase 2 randomized controlled trial in active IIH, in which exenatide significantly reduced ICP at 24 hours; the 2.5-hour and 12-week point estimates were directionally similar, but their 95% CIs included the null. In this trial, ICP lowering was observed before substantial weight loss had occurred. Observational studies and electronic health record cohorts suggest that semaglutide, liraglutide, and tirzepatide are associated with weight loss, reduced headache burden, lower papilledema and visual-disturbance outcomes, reduced acetazolamide exposure, and fewer CSF diversion or venous-stenting procedures. Although these findings remain limited by open-label design, nonrandomized allocation, administrative coding, incomplete weight trajectories, sparse serial ICP or CSF opening pressure measurement data, and short follow-up, pooled meta-analytic evidence supports a directionally consistent signal across papilledema, visual outcomes, headache burden, and treatment-escalation end points. Current expert consensus endorses GLP-1 receptor agonists as a therapeutic option for weight management in IIH, particularly when immediate weight loss is warranted, while cautioning that treatment cessation is likely associated with weight regain and that GLP-1 receptor agonist therapy……
+中文摘要：特发性颅内高压 (IIH) 是一种持续性病理性颅内压 (ICP) 升高的疾病，无明显的结构性、感染性、炎症性、脑积水或静脉血栓形成原因，主要发生于肥胖女性，其特征为视乳头水肿、致残性头痛、视力障碍、静脉窦异常和心脏代谢风险。这篇叙述性综述评估了胰高血糖素样肽 1 (GLP-1) 受体激动剂和双葡萄糖依赖性促胰岛素多肽 (GIP)/GLP-1 受体激动剂在 IIH 中的生物学原理、临床证据、安全性考虑因素和研究重点。实验研究表明，GLP-1 受体激动剂可以改变脉络丛-CSF 生理学、血脑屏障完整性、脑水肿、神经炎症和类淋巴功能。在人类中，最有力的直接证据来自活动性 IIH 的 2 期随机对照试验，其中艾塞那肽在 24 小时内显着降低了 ICP； 2.5 小时和 12 周点估计在方向上相似，但它们的 95% CI 包含零值。在这项试验中，在体重大幅减轻之前观察到ICP降低。观察性研究和电子健康记录队列表明，索马鲁肽、利拉鲁肽和替泽帕肽与体重减轻、头痛负担减轻、视乳头水肿和视力障碍结果降低、乙酰唑胺暴露减少以及脑脊液分流或静脉支架置入术减少相关。尽管这些发现仍然受到开放标签设计、非随机分配、管理编码、不完整的体重轨迹、稀疏的连续ICP或CSF开放压力测量数据以及短期随访的限制，但汇总的荟萃分析证据支持在视乳头水肿、视觉结果、头痛负担和治疗升级终点方面的方向一致的信号。目前的专家共识认可 GLP-1 受体激动剂作为 IIH 体重管理的治疗选择，特别是当需要立即减肥时，同时警告停止治疗可能与体重反弹有关，并且 GLP-1 受体激动剂治疗……
 
 英文摘要：Idiopathic intracranial hypertension (IIH) is a disorder of sustained, pathologically elevated intracranial pressure (ICP) without an identifiable structural, infectious, inflammatory, hydrocephalic, or venous thrombotic cause, occurring predominantly in women with obesity and characterized by papilledema, disabling headache, visual morbidity, venous sinus abnormalities, and cardiometabolic risk. This narrative review evaluates the biological rationale, clinical evidence, safety considerations, and research priorities for glucagon-like peptide-1 (GLP-1) receptor agonists and dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonists in IIH. Experimental studies indicate that GLP-1 receptor agonism can modify choroid plexus-CSF physiology, blood-brain barrier integrity, cerebral edema, neuroinflammation, and glymphatic function. In humans, the strongest direct evidence comes from a phase 2 randomized controlled trial in active IIH, in which exenatide significantly reduced ICP at 24 hours; the 2.5-hour and 12-week point estimates were directionally similar, but their 95% CIs included the null. In this trial, ICP lowering was observed before substantial weight loss had occurred. Observational studies and electronic health record cohorts suggest that semaglutide, liraglutide, and tirzepatide are associated with weight loss, reduced headache burden, lower papilledema and visual-disturbance outcomes, reduced acetazolamide exposure, and fewer CSF diversion or venous-stenting procedures. Although these findings remain limited by open-label design, nonrandomized allocation, administrative coding, incomplete weight trajectories, sparse serial ICP or CSF opening pressure measurement data, and short follow-up, pooled meta-analytic evidence supports a directionally consistent signal across papilledema, visual outcomes, headache burden, and treatment-escalation end points. Current expert consensus endorses GLP-1 receptor agonists as a therapeutic option for weight management in IIH, particularly when immediate weight loss is warranted, while cautioning that treatment cessation is likely associated with weight regain and that GLP-1 receptor agonist therapy should thus be considered a long-term intervention. GLP-1-based therapies represent a biologically plausible adjunctive strategy in IIH, particularly when obesity, recent weight gain, diabetes, obstructive sleep apnea, cardiometabolic risk factors, or intolerance of standard therapies are present. Well-designed, adequately powered randomized controlled clinical trials should separate weight-mediated disease modification from direct ICP effects in IIH.
 
@@ -525,26 +525,7 @@
 
 英文摘要：An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.
 
-## 2. 逆转认知能力下降的看似显而易见的方法却未能通过重大测试
-
-- 英文题目：A seemingly obvious way to reverse cognitive decline just failed a major test
-- 主题：国内外医学与医药新闻
-- 来源：ScienceDaily Mind Brain
-- 期刊/平台：ScienceDaily Mind Brain
-- 影响因子：10+
-- 分区：JCR Q1 / CAS 1区
-- 指标来源：内置参考表
-- 日期：Thu, 10 De
-- 分数：48
-- PMID：N/A
-- DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261209060246.htm
-
-中文摘要：一项令人惊讶的临床试验表明，通过重新开放严重阻塞的颈动脉来恢复大脑的血流并不能改善认知能力，而这超出了单独使用药物所能达到的效果。这些发现推翻了一个长期存在的假设，并表明预防动脉阻塞对于保护大脑健康可能特别重要。
-
-英文摘要：Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The findings overturn a longstanding hypothesis and suggest that preventing arterial blockages may be especially important for protecting brain health.
-
-## 3. 甜菜根汁可使高危妊娠的严重并发症减少 70%
+## 2. 甜菜根汁可使高危妊娠的严重并发症减少 70%
 
 - 英文题目：Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies
 - 主题：国内外医学与医药新闻
@@ -563,26 +544,7 @@
 
 英文摘要：A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.
 
-## 4. 一种简单的药丸可以显着改善中风后的恢复
-
-- 英文题目：A simple pill could dramatically improve recovery after a stroke
-- 主题：国内外医学与医药新闻
-- 来源：ScienceDaily Mind Brain
-- 期刊/平台：ScienceDaily Mind Brain
-- 影响因子：10+
-- 分区：JCR Q1 / CAS 1区
-- 指标来源：内置参考表
-- 日期：Fri, 11 De
-- 分数：48
-- PMID：N/A
-- DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261209060232.htm
-
-中文摘要：一项重大临床试验发现，口服药物依达拉奉有助于保护大脑免受氧化损伤，从而显着改善中风恢复。近三分之二的接受治疗的患者在 90 天后几乎没有或没有出现残疾，而接受安慰剂的患者中只有不到一半的人出现残疾。
-
-英文摘要：A major clinical trial found that the oral drug edaravone significantly improved stroke recovery by helping protect the brain from oxidative damage. Nearly two-thirds of treated patients experienced little or no disability after 90 days, compared with fewer than half of those receiving a placebo.
-
-## 5. 研究估计，近四分之三的已故 NFL 球员患有退行性脑部疾病
+## 3. 研究估计，近四分之三的已故 NFL 球员患有退行性脑部疾病
 
 - 英文题目：Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates
 - 主题：国内外医学与医药新闻
@@ -601,7 +563,7 @@
 
 英文摘要：Researchers estimate that nearly three-quarters of former NFL players who died between 2008 and 2023 had CTE, a degenerative brain disease associated with repeated head impacts. The striking findings reveal the potential extent of football’s long-term neurological toll and highlight the urgent need for better diagnosis, treatment, and prevention.
 
-## 6. 为什么有些人提前 40 岁出现心律不齐？
+## 4. 为什么有些人提前 40 岁出现心律不齐？
 
 - 英文题目：Why do some people develop an irregular heartbeat 40 years too early?
 - 主题：国内外医学与医药新闻
@@ -620,7 +582,7 @@
 
 英文摘要：Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for earlier detection and prevention of life-threatening strokes.
 
-## 7. 增强一种蛋白质有助于大脑清除自身的阿尔茨海默病斑块
+## 5. 增强一种蛋白质有助于大脑清除自身的阿尔茨海默病斑块
 
 - 英文题目：Boosting one protein helps the brain clear its own Alzheimer’s plaques
 - 主题：国内外医学与医药新闻
@@ -639,7 +601,7 @@
 
 英文摘要：Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.
 
-## 8. 大脑特征检测出 1 岁幼儿患有严重自闭症的风险
+## 6. 大脑特征检测出 1 岁幼儿患有严重自闭症的风险
 
 - 英文题目：Brain Signature Detects Profound Autism Risk in Toddlers as Young as 1
 - 主题：国内外医学与医药新闻
@@ -658,7 +620,7 @@
 
 英文摘要：<a href="https://neurosciencenews.com/brain-signature-autism-sleep-32514/" rel="nofollow" title="Brain Signature Detects Profound Autism Risk in Toddlers as Young as 1"><img alt="This shows a brain and a baby. Caption reads &quot;Sleep fMRI Spots Early Autism Risk.&quot;" class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/12/Sleep-fMRI-Spots-Early-Autism-Risk-1155x770.jpg" style="float: left; margin-right: 5px;" width="1155" /></a>Profound autism is typically identified at age 8 or older, yet new research shows a distinct brain signature can emerge in toddlers ages 1 to 3. The study paired sleep fMRI responses to social speech with clinical and eye-tracking data to identify three distinct autism risk clusters.
 
-## 9. 斯坦福大学的科学家发现了一种令人惊讶的海鲜，可以逆转衰老迹象
+## 7. 斯坦福大学的科学家发现了一种令人惊讶的海鲜，可以逆转衰老迹象
 
 - 英文题目：Stanford scientists discover a surprising seafood that may reverse signs of aging
 - 主题：国内外医学与医药新闻
@@ -677,7 +639,7 @@
 
 英文摘要：Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.
 
-## 10. 简单的氨基酸补充剂可显着减少小鼠阿尔茨海默病的损害
+## 8. 简单的氨基酸补充剂可显着减少小鼠阿尔茨海默病的损害
 
 - 英文题目：Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice
 - 主题：国内外医学与医药新闻
@@ -692,12 +654,44 @@
 - DOI：N/A
 - PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261214203101.htm
 
-中文摘要：一种廉价且广泛使用的天然氨基酸可能在对抗阿尔茨海默病方面具有意想不到的前景。 Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.
+中文摘要：一种廉价且广泛使用的天然氨基酸可能在对抗阿尔茨海默病方面具有意想不到的前景。近代大学的研究人员发现，在两种动物模型中，口服精氨酸可以减少有毒淀粉样蛋白的积累，而有毒淀粉样蛋白是阿尔茨海默病的主要标志。
 
 英文摘要：A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.
 
-## 抓取提示
+## 9. 科学家发现大脑对抗癌症的秘密武器
 
-- biorxiv: 500 Server Error: Internal Server Error for url: https://api.biorxiv.org/details/biorxiv/2026-12-17/2026-12-24/0
-- medrxiv: 500 Server Error: Internal Server Error for url: https://api.biorxiv.org/details/medrxiv/2026-12-17/2026-12-24/0
-- Medical news WHO News: feed parse failed
+- 英文题目：Scientists discover the brain’s secret weapon against cancer
+- 主题：国内外医学与医药新闻
+- 来源：ScienceDaily Mind Brain
+- 期刊/平台：ScienceDaily Mind Brain
+- 影响因子：10+
+- 分区：JCR Q1 / CAS 1区
+- 指标来源：内置参考表
+- 日期：Tue, 15 De
+- 分数：34
+- PMID：N/A
+- DOI：N/A
+- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261211205622.htm
+
+中文摘要：科学家发现，大脑可能具有针对侵袭性脑肿瘤的天然防御能力。虽然之前的研究表明某些类型的大脑活动会促进癌症的生长，但研究人员现在发现神经回路的作用恰恰相反。通过抑制神经胶质瘤细胞内的钙信号，抑制性神经元有效抑制驱动肿瘤生长的分子机制。
+
+英文摘要：Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives tumor growth.
+
+## 10. 斯坦福大学的科学家发现了一种通过肠道逆转记忆丧失的令人惊讶的方法
+
+- 英文题目：Stanford scientists discover a surprising way to reverse memory loss through the gut
+- 主题：国内外医学与医药新闻
+- 来源：ScienceDaily Health Medicine
+- 期刊/平台：ScienceDaily Health Medicine
+- 影响因子：待核实
+- 分区：待核实
+- 指标来源：未匹配
+- 日期：Thu, 24 De
+- 分数：34
+- PMID：N/A
+- DOI：N/A
+- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261218221310.htm
+
+中文摘要：研究人员发现，老化的肠道细菌会破坏肠道和大脑之间的关键通讯途径，导致小鼠记忆力下降。恢复这种联系可以显着逆转记忆丧失，这表明有一种潜在的对抗认知衰老的新方法。
+
+英文摘要：Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.
