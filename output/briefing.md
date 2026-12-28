@@ -1,6 +1,6 @@
 # 神外文献日报 V2
 
-生成时间：2026-12-27 10:52:27
+生成时间：2026-12-28 11:19:57
 核心神外文献数量：10
 全部条目数量：36
 
@@ -40,11 +40,11 @@
 - DOI：10.1016/j.brainresbull.2026.112286
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43234110/
 
-中文摘要：背景：半乳糖凝集素 3 (Gal-3) 与骨髓和小胶质细胞反应有关，但在不同的实验环境中将 Gal-3 与转录程序联系起来的证据的强度和范围仍不清楚。方法：我们筛选了十个公开的人类和小鼠 GEO 系列。八个贡献于定量或描述性分析：两个人类创伤系列和六个用于正式或探索性模块分析的数据集，包括 GSE174412。 GSE95426 和 GSE242769 仍保留在筛选清单中，但分别由于基因图谱不充分和载体表达矩阵不完整而未包含在模块级推理中。在数据允许的情况下，酌情使用供体或小鼠作为生物单位，分别分析了七个预定义的骨髓模块，包括 DAM canonical、TREM2-TYROBP-SYK 和 NLRP3 相关模块。结果：在受伤的整个视网膜中，TD139 将七个模块得分中的六个向未受伤的平均值移动（BH 调整 q = 0.032-0.037），而 TLR4 相关模块未达到相同的阈值。 Lag3 缺失显示出年龄分层的转录差异，Trem2/Tyrobp 扰动显示出刺激依赖性效应；然而，这两个实验均不包括匹配的 Gal-3 操作。对于阿尔茨海默病模型与 K/BxN 的相互作用，没有模块达到 BH 调整的 q < 0.05。在来自 16 名创伤患者和 4 名健康供体的第 3 天 CD14+ 单核细胞中，LGALS3 表达在创伤后较高（估计值 = 1.93；P = 0.0107），表明未建立 CNS 联系的外周损伤相关状态。结论：Gal-3 参与的证据因数据集而异。人类创伤数据提供了观察性外周关联，而视网膜 TD139 治疗提供了最清晰的干预相关信号。这些发现强调了区分直接 Gal-3 证据与上下文转录比较的重要性，以及需要进行匹配的、谱系解析的研究来建立 Gal-3 依赖性机制。
+中文摘要：背景：半乳糖凝集素 3 (Gal-3) 与骨髓和小胶质细胞反应有关，但在不同的实验环境中将 Gal-3 与转录程序联系起来的证据的强度和范围仍不清楚。方法：我们筛选了十个公开的人类和小鼠 GEO 系列。八个贡献于定量或描述性分析：两个人类创伤系列和六个用于正式或探索性模块分析的数据集，包括 GSE174412。 GSE95426 和 GSE242769 仍保留在筛选清单中，但分别由于基因图谱不充分和载体表达矩阵不完整而未包含在模块级推理中。在数据允许的情况下，酌情使用供体或小鼠作为生物单位，分别分析了七个预定义的骨髓模块，包括 DAM canonical、TREM2-TYROBP-SYK 和 NLRP3 相关模块。结果：在受伤的整个视网膜中，TD139 将七个模块得分中的六个向未受伤的平均值移动（BH 调整 q = 0.032-0.037），而 TLR4 相关模块未达到相同的阈值。 Lag3 缺失显示出年龄分层的转录差异，Trem2/Tyrobp 扰动显示出刺激依赖性效应；然而，这两个实验均不包括匹配的 Gal-3 操作。对于阿尔茨海默病模型与 K/BxN 相互作用，没有模块达到 BH 调整的 q < 0.05。在来自 16 名创伤患者和 4 名健康供体的第 3 天 CD14 + 单核细胞中，LGALS3 表达在创伤后较高（估计值 = 1.93；P = 0.0107），表明未建立 CNS 联系的外周损伤相关状态。结论：Gal-3 参与的证据因数据集而异。人类创伤数据提供了观察性外周关联，而视网膜 TD139 治疗提供了最清晰的干预相关信号。这些发现强调了区分直接 Gal-3 证据与上下文转录比较的重要性，以及需要进行匹配的、谱系解析的研究来建立 Gal-3 依赖性机制。
 
-英文摘要：BACKGROUND: Galectin-3 (Gal-3) is implicated in myeloid and microglial responses, but the strength and scope of evidence linking Gal-3 to transcriptional programmes across distinct experimental contexts remain unclear. METHODS: We screened ten publicly available human and mouse GEO series. Eight contributed to quantitative or descriptive analyses: two human trauma series and six datasets used for formal or exploratory module analyses, including GSE174412. GSE95426 and GSE242769 remained in the screening inventory but were not included in module-level inference because of inadequate gene mapping and an incomplete vehicle expression matrix, respectively. Seven predefined myeloid modules, including DAM canonical, TREM2-TYROBP-SYK and NLRP3-related modules, were analysed separately where data permitted, using donors or mice as biological units, as appropriate. RESULTS: In injured whole retina, TD139 shifted six of seven module scores towards the uninjured mean (BH-adjusted q = 0.032-0.037), whereas the TLR4-related module did not meet the same threshold. Lag3 deletion showed age-stratified transcriptional differences, and Trem2/Tyrobp perturbations showed stimulus-dependent effects; however, neither experiment included matched Gal-3 manipulation. No module reached BH-adjusted q < 0.05 for the Alzheimer-model-by-K/BxN interaction. In day-3 CD14+ monocytes from 16 patients with trauma and four healthy donors, LGALS3 expression was higher after trauma (estimate = 1.93; P = 0.0107), indicating a peripheral injury-associated state without establishing CNS linkage. CONCLUSIONS: Evidence for Gal-3 involvement varied across datasets. Human trauma data provided an observational peripheral association, whereas retinal TD139 treatment provided the clearest intervention-associated signal. These findings highlight the importance of distinguishing direct Gal-3 evidence from contextual transcriptional comparisons and the need for matched, lineage-resolved studies to establish Gal-3-dependent mechanisms.
+英文摘要：BACKGROUND: Galectin-3 (Gal-3) is implicated in myeloid and microglial responses, but the strength and scope of evidence linking Gal-3 to transcriptional programmes across distinct experimental contexts remain unclear. METHODS: We screened ten publicly available human and mouse GEO series. Eight contributed to quantitative or descriptive analyses: two human trauma series and six datasets used for formal or exploratory module analyses, including GSE174412. GSE95426 and GSE242769 remained in the screening inventory but were not included in module-level inference because of inadequate gene mapping and an incomplete vehicle expression matrix, respectively. Seven predefined myeloid modules, including DAM canonical, TREM2-TYROBP-SYK and NLRP3-related modules, were analysed separately where data permitted, using donors or mice as biological units, as appropriate. RESULTS: In injured whole retina, TD139 shifted six of seven module scores towards the uninjured mean (BH-adjusted q = 0.032-0.037), whereas the TLR4-related module did not meet the same threshold. Lag3 deletion showed age-stratified transcriptional differences, and Trem2/Tyrobp perturbations showed stimulus-dependent effects; however, neither experiment included matched Gal-3 manipulation. No module reached BH-adjusted q < 0.05 for the Alzheimer-model-by-K/BxN interaction. In day-3 CD14 + monocytes from 16 patients with trauma and four healthy donors, LGALS3 expression was higher after trauma (estimate = 1.93; P = 0.0107), indicating a peripheral injury-associated state without establishing CNS linkage. CONCLUSIONS: Evidence for Gal-3 involvement varied across datasets. Human trauma data provided an observational peripheral association, whereas retinal TD139 treatment provided the clearest intervention-associated signal. These findings highlight the importance of distinguishing direct Gal-3 evidence from contextual transcriptional comparisons and the need for matched, lineage-resolved studies to establish Gal-3-dependent mechanisms.
 
-## 3. 来自鹿角母细胞祖细胞的工程脑靶向细胞外囊泡通过减弱跨器官 APP-CD74 信号传导来改善共病抑郁和骨质流失。
+## 3. 来自鹿角母细胞祖细胞的工程脑靶向细胞外囊泡通过减弱跨器官 APP-CD74 信号传导改善共病抑郁和骨质流失。
 
 - 英文题目：Engineered Brain-Targeting Extracellular Vesicles from Antler Blastema Progenitor Cells Ameliorate Comorbid Depression and Bone Loss by Attenuating Cross-Organ APP-CD74 Signaling.
 - 主题：干细胞与外泌体
@@ -63,7 +63,26 @@
 
 英文摘要：Depression disrupts bone homeostasis, leading to an increased risk of osteoporosis (OP), but the underlying mechanisms remain unclear. Here, we showed that depression promoted OP via an exosome-mediated amyloid precursor protein (APP)-CD74 signaling axis. In clinical cohorts, accelerated brain aging statistically mediated the association between depression and OP in patients with comorbid conditions, and cortical atrophy patterns correlated with regional vulnerability to dysregulated amyloid-β (Aβ) metabolism. In preclinical models, depressed mice exhibited elevated APP expression in brain astrocytes. APP was packaged into brain-derived exosomes and transported to bone, where it bound to CD74 on myeloid cells, activating the NF-κB pathway to promote osteoclast differentiation and bone loss. To therapeutically block this axis, extracellular vesicles from antler blastema progenitor cells (ABPC-EVs) were engineered with the brain-targeting peptide Angiopep-2 and loaded with siAPP, enabling efficient brain targeting and selective suppression of APP expression. These engineered EVs effectively disrupted the APP-CD74-NF-κB signaling cascade, attenuated osteoclastogenesis, and rescued bone loss in depressive mice. Notably, we demonstrated that ABPC-EVs alleviated depression-induced brain aging and improved depressive-like behaviors. The findings identify a novel brain-bone crosstalk mechanism and highlight Angiopep-2-functionalized, siAPP-loaded ABPC-EVs as a promising therapeutic platform for targeting depression-associated brain aging, affective dysfunction, and bone loss.
 
-## 4. 靶向星形胶质细胞 ALKBH5 可减弱与神经炎症途径调节相关的癫痫易感性。
+## 4. 迷走神经和微生物群相关机制有助于经皮耳迷走神经刺激对血管性认知障碍的认知和神经免疫作用。
+
+- 英文题目：Vagal and microbiota-associated mechanisms contribute to the cognitive and neuroimmune effects of transcutaneous auricular vagus nerve stimulation in vascular cognitive impairment.
+- 主题：创伤性脑损伤
+- 来源：PubMed
+- 期刊/平台：Brain, behavior, and immunity
+- 影响因子：7.6
+- 分区：JCR Q1 / CAS 1区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-26
+- 分数：75
+- PMID：43243252
+- DOI：10.1016/j.bbi.2026.107358
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43243252/
+
+中文摘要：目的：研究经皮耳迷走神经刺激（taVNS）对血管性认知障碍（VCI）的认知和神经免疫影响，重点关注迷走神经信号传导和微生物群相关机制。方法：对大鼠进行短暂性双侧颈总动脉闭塞（tBCCAO）以诱导 VCI，然后进行 taVNS。使用莫里斯水迷宫和新物体识别测试评估认知表现。我们评估了脑损伤、肠道微生物群组成、肠道屏障完整性、微生物代谢物、周围炎症、Th17/Treg 平衡、海马小胶质细胞极化、补体和 C/EBPβ 信号传导、血脑屏障完整性、神经血管标志物、神经营养因子和突触蛋白。采用膈下迷走神经切断术、粪便微生物群移植（FMT）和直接短链脂肪酸（SCFA）补充剂来评估迷走神经信号、肠道微生物群及其代谢物的各自贡献。结果：在 tBCCAO 大鼠中，taVNS 缩短了逃避潜伏期，增加了平台穿越并改善了新物体辨别能力（所有 P < 0.001）。微生物丰富度增加（F(3, 44) = 38.51，η2 = 0.72），各组间微生物群落结构差异显着（PERMANOVA R2 = 0.264，P = 0.001）。 ANCOM-BC2 显示，经 tBCCAO 改变的 24 个属中有 17 个在 taVNS 后沿相反方向发生变化 (q < 0.05)。粪便、血清和脑组织中的乙酸盐、丙酸盐和丁酸盐浓度增加。这些变化伴随着外周 Th17/Treg 比率的降低（P < 0.001）、海马 C/EBPβ 表达和补体相关信号的降低以及神经营养和突触标记物的表达升高。迷走神经切断术减弱了其中一些反应，而来自 taVNS 治疗的供体的 FMT 部分再现了神经保护作用并增加了脑丁酸盐浓度 (P = 0.007)。直接补充 SCFA 增加脑中乙酸盐、丙酸盐和丁酸盐浓度（均 P < 0.05），降低海马 IL-1β 水平和 C/EBPβ 蛋白表达，并增加 BDNF 和 VEGF 表达。 MOFA2 揭示了两种不同的模式……
+
+英文摘要：OBJECTIVE: To investigate the cognitive and neuroimmune effects of transcutaneous auricular vagus nerve stimulation (taVNS) in vascular cognitive impairment (VCI), with a focus on vagal signalling and microbiota-associated mechanisms. METHODS: Rats underwent transient bilateral common carotid artery occlusion (tBCCAO) to induce VCI, followed by taVNS. Cognitive performance was assessed using the Morris water maze and novel object recognition test. We assessed brain injury, gut microbiota composition, intestinal barrier integrity, microbial metabolites, peripheral inflammation, the Th17/Treg balance, hippocampal microglial polarisation, complement and C/EBPβ signalling, blood-brain barrier integrity, neurovascular markers, neurotrophic factors and synaptic proteins. Subdiaphragmatic vagotomy, faecal microbiota transplantation (FMT) and direct short-chain fatty acid (SCFA) supplementation were used to assess the respective contributions of vagal signalling, the gut microbiota and its metabolites. RESULTS: In tBCCAO rats, taVNS shortened escape latency, increased platform crossings and improved novel object discrimination (all P < 0.001). Microbial richness increased (F(3, 44) = 38.51, η2 = 0.72), and microbial community structure differed significantly among groups (PERMANOVA R2 = 0.264, P = 0.001). ANCOM-BC2 showed that 17 of the 24 genera altered by tBCCAO changed in the opposite direction following taVNS (q < 0.05). Acetate, propionate and butyrate concentrations increased in faeces, serum and brain tissue. These changes were accompanied by a reduction in the peripheral Th17/Treg ratio (P < 0.001), lower hippocampal C/EBPβ expression and complement-associated signals, and higher expression of neurotrophic and synaptic markers. Vagotomy attenuated several of these responses, whereas FMT from taVNS-treated donors partially reproduced the neuroprotective effects and increased brain butyrate concentrations (P = 0.007). Direct SCFA supplementation increased brain acetate, propionate and butyrate concentrations (all P < 0.05), reduced hippocampal IL-1β levels and C/EBPβ protein expression, and increased BDNF and VEGF expression. MOFA2 revealed two distinct patterns of variation associated with host inflammation and behaviour (group effect, η2 = 0.65) and microbial composition (group effect, η2 = 0.58). Exploratory mediation analysis estimated a combined indirect effect through Lactobacillus of - 0.92 SD (95% CI [-1.83, -0.08]), corresponding to 67% of the estimated total effect of taVNS on escape latency. CONCLUSION: taVNS improved cognitive performance in tBCCAO rats, accompanied by changes in gut microbial composition, SCFA metabolism, peripheral immune responses and hippocampal neuroinflammation. Findings from vagotomy, faecal microbiota transplantation and targeted SCFA supplementation further supported the involvement of vagal signalling and microbiota-associated mechanisms in these effects. Integrative analyses identified potential links between gut microbiota, SCFA metabolism and cognitive outcomes, providing a basis for further mechanistic investigation.
+
+## 5. 靶向星形胶质细胞 ALKBH5 可减弱与神经炎症途径调节相关的癫痫易感性。
 
 - 英文题目：Targeting Astrocytic ALKBH5 Attenuates Seizure Susceptibility associated with Regulation of the Neuroinflammatory Pathway.
 - 主题：创伤性脑损伤
@@ -82,7 +101,7 @@
 
 英文摘要：Epilepsy, a chronic neurological condition defined by abnormal synchronized neuronal firing, involves critical contributions from neuroinflammation and glial dysfunction. N6-methyladenosine (m6A) is the most common post-transcriptional RNA modification in the nervous system. However, its specific functions in glial cells during the development of epilepsy are not well understood. In this study, we utilized a kainic acid-induced acute epilepsy model in mice, along with astrocyte-specific adeno‑associated virus (AAV) manipulation, quantitative proteomics, and co-culture assays, to explore the role of the m6A demethylase ALKBH5 in neuroinflammation mediated by astrocytes and in the susceptibility to epilepsy. Our findings showed that ALKBH5 was specifically upregulated in hippocampal astrocytes during acute epilepsy, while m6A regulatory proteins were generally downregulated in neurons. Overexpression of ALKBH5 in astrocytes significantly changed the proteins they secrete, leading to a marked increase in SERPINA3 secretion. This increase subsequently drove pro-inflammatory activation of microglia through paracrine signaling. Targeted knockdown of ALKBH5 in astrocytes suppressed reactive astrogliosis, restored the morphology of resting astrocytes, and reduced seizure susceptibility in mice. Additionally, supplementation with the methyl donor betaine exerted moderate antiepileptic effects. Overall, this study reveals a novel crosstalk axis between astrocytes and microglia that is regulated by ALKBH5 and involves SERPINA3.
 
-## 5. 创伤后应激障碍中的神经炎症：从外周免疫激活到中枢回路重塑。
+## 6. 创伤后应激障碍的神经炎症：从外周免疫激活到中枢回路重塑。
 
 - 英文题目：Neuroinflammation in Post-Traumatic Stress Disorder: from Peripheral Immune Activation to Central Circuit Remodeling.
 - 主题：小胶质细胞与 TREM2
@@ -101,7 +120,7 @@
 
 英文摘要：Post-traumatic Stress Disorder (PTSD) is a refractory trauma-related psychiatric disorder with limited remission and frequent adverse effects under first-line SSRIs. Since no novel PTSD drugs have been approved since 2001, mechanism-targeted therapies are urgently needed. Increasing clinical and preclinical evidence indicates that persistent peripheral-central neuroinflammation is a key pathogenic driver of PTSD. This review delineates a pathological cascade:peripheral immune disturbance triggers blood-brain barrier (BBB) breakdown, which induces overactivation of microglia and astrocytes, followed by synaptic impairment and remodeling of the amygdala-hippocampus-prefrontal cortex circuit, ultimately producing core PTSD symptoms. We highlight translational discrepancies in inflammatory biomarkers between humans and rodents that impede clinical translation. By integrating neuroimaging, postmortem single-cell transcriptomics, and rodent stress models, we summarize seven major inflammatory signaling axes and their interactions, and establish a unified peripheral-to-central-to-circuit framework. Furthermore, we integrate inflammatory signatures with therapeutic strategies, linking key pathways, evidence levels, and interventions in a comprehensive table. Although targets including NLRP3, NF-κB, and JAK-STAT show promise, challenges remain in pathway redundancy, BBB accessibility, and inflammatory heterogeneity. This review defines current controversies and translational gaps, providing a framework for precision anti-inflammatory therapies in PTSD.
 
-## 6. 通过综合生物信息学分析探索免疫性血小板减少症中巨核细胞衍生的外泌体相关候选基因。
+## 7. 通过综合生物信息学分析探索免疫性血小板减少症中巨核细胞衍生的外泌体相关候选基因。
 
 - 英文题目：Exploring megakaryocyte-derived exosome-related candidate genes in immune thrombocytopenia via integrated bioinformatics analysis.
 - 主题：干细胞与外泌体
@@ -120,7 +139,7 @@
 
 英文摘要：Primary immune thrombocytopenia (ITP) is an immunologically mediated disorder that poses considerable challenges in diagnosis and clinical management, rendering mechanistic investigations into its pathogenesis particularly critical. Nevertheless, the expression profiles and functional roles of exosome‑related genes in megakaryocytes remain largely unexplored. In this study, we therefore integrated single‑cell transcriptomics with multi‑omics validation to investigate the potential mechanistic contributions of megakaryocyte exosome‑associated genes in ITP. A total of 207 differentially expressed exosome‑related genes were identified from bone marrow CD34+ cells of the overall cohort (ITP and healthy controls combined) by intersecting megakaryocyte‑specific genes with the ExoCarta database, among which Module 3 genes (RAB11A, YWHAZ, ARF1, and RAP1B) were significantly enriched in vesicular transport functions. Their expression patterns were further validated across three independent datasets (GSE49921, GSE24759, and GSE112278) as well as in clinical specimens. A literature‑based transcriptional regulatory network involving NFKB1, STAT3, and SRF was inferred to potentially govern these hub genes. Notably, exploratory Mendelian randomization analysis suggested a potential protective causal relationship between YWHAZ and ITP risk (β =  -0.55, p = 0.028). The diagnostic model achieved an AUC of 0.836 in this exploratory cohort, and computational docking results indicated binding affinities of ARF1 with Brefeldin A (-10.9 kcal/mol) and YWHAZ with Isoimperatorin (-6.5 kcal/mol), suggesting preliminary drug‑target interaction potential. Collectively, this study offers candidate targets for future research; however, extensive experimental validation (e.g. functional assays, exosome cargo measurements) and larger independent cohorts are strictly required.
 
-## 7. 高压氧治疗在创伤性脑损伤恢复阶段的有效性：系统评价和荟萃分析。
+## 8. 高压氧治疗在创伤性脑损伤恢复阶段的有效性：系统评价和荟萃分析。
 
 - 英文题目：Effectiveness of hyperbaric oxygen therapy in the recovery phase of traumatic brain injury: a systematic review and meta-analysis.
 - 主题：创伤性脑损伤
@@ -139,7 +158,26 @@
 
 英文摘要：OBJECTIVE: To conduct a systematic review and meta-analysis of randomized controlled trials (RCTs) evaluating the effectiveness of hyperbaric oxygen therapy (HBOT) compared to control interventions in patients recovering from traumatic brain injury (TBI). METHODS: We systematically searched PubMed, Embase, Web of Science, and the Cochrane Central Register of Controlled Trials from inception to February 2026. Eligible studies were RCTs comparing HBOT with sham, standard care, or no-treatment controls in adults (≥18 years) with TBI of any severity who were at least three months post-injury. Primary outcomes included post-concussion symptoms (PCS), PTSD symptoms, depressive symptoms, and quality of life. Data were pooled using random-effects models and expressed as standardized mean differences (SMD) with 95% confidence intervals (CI). Risk of bias was assessed using the Cochrane RoB 2.0 tool. RESULTS: Six RCTs were included. Meta-analyses revealed no statistically significant benefits of HBOT over control interventions for PCS (SMD = 0.95, 95% CI -0.32 to 2.21, p = 0.14; I2 = 92%), PTSD symptoms (SMD = 0.10, 95% CI -0.42 to 0.62, p = 0.70; I2 = 70%), depressive symptoms (SMD = 0.19, 95% CI -0.88 to 1.25, p = 0.73; I2 = 90%), or quality of life (SMD = 0.46, 95% CI -0.48 to 1.40, p = 0.34; I2 = 90%). CONCLUSIONS: Current evidence from RCTs does not demonstrate a clear benefit of HBOT over control interventions for patient-important outcomes in TBI recovery. The substantial heterogeneity across studies highlights the need for standardized protocols, larger multicenter trials, and identification of patient subgroups most likely to benefit from HBOT.
 
-## 8. 移植前肺活量 Z 评分与同种异体造血细胞移植后早期急性呼吸衰竭的关联。
+## 9. 握力和VO
+
+- 英文题目：Handgrip Strength and VO
+- 主题：干细胞与外泌体
+- 来源：PubMed
+- 期刊/平台：Transplantation and cellular therapy
+- 影响因子：4.4
+- 分区：JCR Q1 / CAS 3区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2026-12-26
+- 分数：73
+- PMID：43243119
+- DOI：10.1016/j.jtct.2026.12.176
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43243119/
+
+中文摘要：背景：同种异体干细胞移植（allo-SCT）前的风险分层仍然具有挑战性，因为既定的临床评分主要反映合并症和器官功能障碍，可能无法完全反映患者的生理储备。目的：我们研究了移植前握力和峰值摄氧量 (VO2peak) 是否与异体 SCT 后 12 个月死亡率相关，以及这些功能性测量是否提供了造血细胞移植合并症指数 (HCT-CI) 之外的额外预后信息。研究设计：在这项前瞻性观察研究中，计划在乌尔姆大学医学中心接受异体干细胞移植的连续患者接受了移植前握力、心肺运动测试摄氧量峰值和身体成分的评估。总共纳入了 410 名随后接受异基因 SCT 的患者。使用 Cox 比例风险回归分析全因死亡率，使用 Fine-Gray 竞争风险回归分析非复发死亡率，并将复发作为竞争事件。通过模型比较和一致性分析，评估了超出 HCT-CI 的握力和 VO2 峰值、年龄、性别和体重指数的增量预后价值。结果：较高的握力与较低的 12 个月全因死亡率相关（HR，0.98/kg；p=0.045），但与作为连续变量的非复发死亡率不显着相关（HR，0.99；p=0.160）。较高的相对摄氧量峰值与较低的全因死亡率（HR，0.94；p=0.005）和较低的非复发死亡率（亚分布 HR，0.93；p=0.002）相关。低于年龄和性别特异性握力参考值第 10 个百分位的患者以及摄氧量峰值低于预测值约 70% 至 80% 的患者代表了临床相关的高风险阶层。将握力和 VO2peak 添加到包含 HCT-CI 和临床协变量的模型中，可显着改善模型拟合度（似然比 χ2=14.72；p<0.001），并将一致性从 0.57 提高到 0.63。结论：移植前功能评估提供的预后信息超出了异基因 SCT 中传统的基于合并症的风险分层。手柄……
+
+英文摘要：BACKGROUND: Risk stratification before allogeneic stem cell transplantation (allo-SCT) remains challenging because established clinical scores primarily capture comorbidity and organ dysfunction and may not fully reflect a patient's physiological reserve. OBJECTIVE(S): We investigated whether pretransplant handgrip strength and peak oxygen uptake (VO₂peak) are associated with 12-month mortality after allo-SCT and whether these functional measures provide additional prognostic information beyond the Hematopoietic Cell Transplantation-Comorbidity Index (HCT-CI). STUDY DESIGN: In this prospective observational study, consecutive patients scheduled for allo-SCT at Ulm University Medical Center underwent pretransplant assessment of handgrip strength, VO₂peak by cardiopulmonary exercise testing, and body composition. A total of 410 patients who subsequently underwent allo-SCT were included. All-cause mortality was analyzed using Cox proportional hazards regression, and non-relapse mortality using Fine-Gray competing-risk regression with relapse as a competing event. The incremental prognostic value of handgrip strength and VO₂peak beyond HCT-CI, age, sex, and body mass index was assessed by model comparison and concordance analysis. RESULTS: Higher handgrip strength was associated with lower 12-month all-cause mortality (HR, 0.98 per kg; p=0.045), but not significantly with non-relapse mortality as a continuous variable (HR, 0.99; p=0.160). Higher relative VO₂peak was associated with both lower all-cause mortality (HR, 0.94; p=0.005) and lower non-relapse mortality (subdistribution HR, 0.93; p=0.002). Patients below the 10th percentile of age- and sex-specific handgrip reference values and those with VO₂peak below approximately 70% to 80% of predicted values represented clinically relevant high-risk strata. Adding handgrip strength and VO₂peak to a model including HCT-CI and clinical covariates significantly improved model fit (likelihood-ratio χ²=14.72; p<0.001) and increased concordance from 0.57 to 0.63. CONCLUSION(S): Pretransplant functional assessment provides prognostic information beyond conventional comorbidity-based risk stratification in allo-SCT. Handgrip strength and VO₂peak may help identify patients with reduced physiological reserve and support more individualized pretransplant assessment and supportive strategies.
+
+## 10. 移植前肺活量 Z 评分与同种异体造血细胞移植后早期急性呼吸衰竭的关联。
 
 - 英文题目：Association of Pretransplant Spirometric Z-scores With Early Acute Respiratory Failure Following Allogeneic Hematopoietic Cell Transplantation.
 - 主题：干细胞与外泌体
@@ -157,44 +195,6 @@
 中文摘要：背景：肺功能障碍与异基因造血干细胞移植（allo-HSCT）后的不良后果相关。先前的研究已经确定了移植前肺功能的预后相关性，并描述了与早期呼吸系统并发症的分级关联。仍然需要进一步表征移植前 1 秒用力呼气量 (FEV1) 与临床定义的早期急性呼吸衰竭 (ARF) 之间的关联，将 ARF 之前的死亡解释为竞争事件。目的：评估移植前肺活量 z 分数（特别是 FEV1）与异基因 HSCT 后 120 天内的 ARF 之间的关联，同时将 ARF 之前的死亡视为竞争事件，并估计选定 FEV1 z 分数值的模型标准化累积发生率。研究设计：我们回顾性筛选了 2017 年 5 月至 2023 年 12 月期间接受首次异基因造血干细胞移植的 1,251 名患者，其中包括 1,137 名成年受者。在成年受者中，797 人进行了可评估的移植前肺活量测定，并构成了分析队列。随访不完整的患者在最后一次有记录的接触时被保留并进行审查。 FEV1 z 分数是预先指定的主要肺活量暴露；用力肺活量 (FVC)、FEV1/FVC 和最大呼气中期流量 (MMEF) z 分数作为探索性暴露进行评估。使用 Fine-Gray 竞争风险模型估计与 120 天 ARF 的关联，并根据年龄、全身照射调理、未缓解疾病状态、分化簇 34 阳性 (CD34⁺) 细胞剂量、东部肿瘤合作组表现状态、排除肺部合并症成分后重新计算的造血细胞移植特异性合并症指数 (HCT-CI) 评分和移植前肺部感染进行调整。受限三次样条和特定原因 Cox 模型用于补充分析。结果：120天内，62名患者出现ARF，47名患者在ARF前死亡； ARF 的累积发生率为 7.8%（95% 置信区间 [CI], 6.1%-9.9%）。肺部感染是 ARF 的主要原因 (35/62; 56.5%)。……
 
 英文摘要：BACKGROUND: Pulmonary dysfunction is associated with adverse outcomes after allogeneic hematopoietic stem cell transplantation (allo-HSCT). Previous studies have established the prognostic relevance of pretransplant pulmonary function and have described graded associations with early respiratory complications. Further characterization of the association between pretransplant forced expiratory volume in 1 second (FEV1) and clinically defined early acute respiratory failure (ARF), accounting for death before ARF as a competing event, remains warranted. OBJECTIVES: To evaluate the association between pretransplant spirometric z-scores, particularly FEV1, and ARF within 120 days after allo-HSCT while accounting for death before ARF as a competing event, and to estimate model-standardized cumulative incidences at selected FEV1 z-score values. STUDY DESIGN: We retrospectively screened 1,251 patients undergoing their first allo-HSCT between May 2017 and December 2023, including 1,137 adult recipients. Among the adult recipients, 797 had evaluable pretransplant spirometry and constituted the analytic cohort. Patients with incomplete follow-up were retained and censored at their last documented contact. The FEV1 z-score was the prespecified primary spirometric exposure; forced vital capacity (FVC), FEV1/FVC, and maximal mid-expiratory flow (MMEF) z-scores were evaluated as exploratory exposures. Associations with 120-day ARF were estimated using Fine-Gray competing-risk models adjusted for age, total body irradiation-based conditioning, nonremission disease status, cluster of differentiation 34-positive (CD34⁺) cell dose, Eastern Cooperative Oncology Group performance status, the Hematopoietic Cell Transplantation-specific Comorbidity Index (HCT-CI) score recalculated after excluding the pulmonary comorbidity component, and pretransplant pulmonary infection. Restricted cubic splines and cause-specific Cox models were used for complementary analyses. RESULTS: Within 120 days, 62 patients developed ARF and 47 died before ARF; the cumulative incidence of ARF was 7.8% (95% confidence interval [CI], 6.1%-9.9%). Pulmonary infection was the leading cause of ARF (35/62; 56.5%). Each 1-unit decrease in FEV1 z-score was associated with a higher subdistribution hazard of ARF (adjusted subdistribution hazard ratio [sHR], 1.25; 95% CI, 1.07-1.47; P = 0.006). A similar association was observed for MMEF (adjusted sHR, 1.24; 95% CI, 1.02-1.51; P = 0.027), whereas associations for FVC and FEV1/FVC were not statistically significant after adjustment. The overall association between FEV1 and ARF was statistically significant (P for overall association = 0.009), and no statistically significant departure from linearity was detected (P for nonlinearity = 0.500). Model-standardized 120-day ARF incidence increased from 5.8% (95% CI, 3.9%-8.1%) at an FEV1 z-score of 0 to 8.1% (95% CI, 6.1%-10.1%) at the lower limit of normal (LLN; z = -1.645), 9.6% at -2.5, and 12.8% at -4. Cause-specific Cox analysis yielded a consistent association for FEV1 (adjusted hazard ratio, 1.28; 95% CI, 1.08-1.51; P = 0.005). CONCLUSIONS: Lower pretransplant FEV1 z-scores were associated with a progressively higher risk of early ARF after adjustment for selected clinical and transplant-related factors. These findings complement previous evidence on the prognostic relevance of pretransplant pulmonary function by quantifying the association between FEV1 z-scores and early ARF using a competing-risk framework.
-
-## 9. S1647 在内侧前额皮质的局部给药可减轻产前丙戊酸暴露小鼠中特定的自闭症相关行为和神经生物学异常。
-
-- 英文题目：Local Administration of S1647 in the Medial Prefrontal Cortex Attenuates Selected Autism-Relevant Behavioral and Neurobiological Abnormalities in Prenatally Valproate-Exposed Mice.
-- 主题：小胶质细胞与 TREM2
-- 来源：PubMed
-- 期刊/平台：Brain research bulletin
-- 影响因子：3.7
-- 分区：JCR Q2 / CAS 3区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-25
-- 分数：73
-- PMID：43241833
-- DOI：10.1016/j.brainresbull.2026.112292
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43241833/
-
-中文摘要：产前丙戊酸 (VPA) 暴露会导致持续的自闭症相关行为和神经生物学异常，但 SLC10A6/SOAT 在内侧前额叶皮层 (mPFC) 中的参与仍知之甚少。本研究检查了 mPFC SLC10A6/SOAT 表达，并确定局部施用 S1647 是否可以减轻 VPA 暴露小鼠的这些异常。怀孕的 C57BL/6J 小鼠在胚胎第 12.5 天接受 VPA（600mg/kg，腹膜内注射）或盐水。对雄性后代的 mPFC 进行转录组分析和蛋白质分析。在不同的队列中，从出生后第 50 天到第 56 天，每天一次将载体或 S1647（5 或 10μM）双侧注入 mPFC，然后进行行为评估。随后将 10μM 浓度用于炎症、结构、突触和电生理学分析。产前 VPA 暴露与较高的 mPFC SLC10A6/SOAT 表达和探索性免疫相关转录组谱相关。 S1647 增加了社交性和中心区域探索并减少了大理石埋藏，在 10μM 时效果更加一致；没有发现社交新奇偏好有统计学上的显着改善。 10μM 时，S1647 降低了小胶质细胞相关的免疫反应性和促炎细胞因子水平，增加了估计的神经元胞体分布密度、树突棘密度以及选定的突触和神经营养蛋白测量值，降低了流变碱，并增加了动作电位幅度和自发兴奋性突触事件频率。平均诱发放电频率、TEM 衍生的突触分布密度和抑制性突触测量的治疗差异不具有统计学意义。总之，这些研究结果表明，局部 S1647 给药可减轻特定的自闭症相关行为异常，同时改善 VPA 暴露的 mPFC 中的神经炎症反应和兴奋性突触功能，强调了 SLC10A6/SOAT 相关过程作为药理学靶点的潜在相关性。
-
-英文摘要：Prenatal valproic acid (VPA) exposure induces persistent autism-relevant behavioral and neurobiological abnormalities, but the involvement of SLC10A6/SOAT in the medial prefrontal cortex (mPFC) remains poorly understood. This study examined mPFC SLC10A6/SOAT expression and determined whether local administration of S1647 could attenuate these abnormalities in VPA-exposed mice. Pregnant C57BL/6J mice received VPA (600mg/kg, intraperitoneally) or saline on embryonic day 12.5. Transcriptomic profiling and protein analyses were performed in the mPFC of male offspring. In separate cohorts, vehicle or S1647 (5 or 10μM) was infused bilaterally into the mPFC once daily from postnatal days 50 to 56, followed by behavioral assessment. The 10μM concentration was subsequently used for inflammatory, structural, synaptic, and electrophysiological analyses. Prenatal VPA exposure was associated with higher mPFC SLC10A6/SOAT expression and an exploratory immune-related transcriptomic profile. S1647 increased sociability and center-zone exploration and reduced marble burying, with more consistent effects at 10μM; no statistically significant improvement in social-novelty preference was detected. At 10μM, S1647 reduced microglia-associated immunoreactivity and pro-inflammatory cytokine levels, increased estimated neuronal soma profile density, dendritic spine density, and selected synaptic and neurotrophic protein measures, lowered rheobase, and increased action-potential amplitude and spontaneous excitatory synaptic-event frequency. Treatment differences in mean evoked firing frequency, TEM-derived synaptic profile density, and inhibitory synaptic measures were not statistically significant. Together, these findings indicate that local S1647 administration attenuates selected autism-relevant behavioral abnormalities, accompanied by improvements in neuroinflammatory responses and excitatory synaptic function in the VPA-exposed mPFC, highlighting the potential relevance of SLC10A6/SOAT-associated processes as pharmacological targets.
-
-## 10. 成年期急性白血病同种异体造血干细胞移植后的妇科和生殖结局：GYNEGRAFT 研究。
-
-- 英文题目：Gynecological and reproductive outcomes after allogeneic haematopoietic stem cell transplantation for acute leukaemia in adulthood: The GYNEGRAFT study.
-- 主题：干细胞与外泌体
-- 来源：PubMed
-- 期刊/平台：Transplantation and cellular therapy
-- 影响因子：4.4
-- 分区：JCR Q1 / CAS 3区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2026-12-24
-- 分数：73
-- PMID：43240696
-- DOI：10.1016/j.jtct.2026.12.035
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43240696/
-
-中文摘要：背景：同种异体造血干细胞移植（HSCT）的长期女性幸存者面临妇科、性和生殖并发症的风险；然而，全面的数据仍然有限。目的：评估接受急性白血病治疗的成年女性同种异体造血干细胞移植后 2 年妇科并发症的患病率，并评估长期妇科护理、性健康和生殖结局。研究设计：我们进行了一项单中心观察性研究，将医疗记录的回顾性审查与横断面患者报告的数据收集相结合。该研究纳入了 2010 年至 2024 年间因急性髓系或淋巴细胞白血病接受同种异体 HSCT 的 18 至 45 岁女性，并存活至少 2 年且未复发。主要终点是 HSCT 后 2 年妇科并发症的发生率，包括卵巢活动停止、外阴阴道移植物抗宿主病 (GVHD) 或宫颈异常。次要结局包括妇科随访、性健康和生殖结局。结果：纳入 50 名女性，HSCT 时的中位年龄为 33 岁，中位随访时间为 6.8 年。 2 年时，92% 的患者观察到卵巢活动停止，20% 的患者出现宫颈异常，12% 的患者出现外阴阴道 GVHD。 76% 的患者接受了激素替代疗法。尽管大多数女性报告了妇科随访，但对建议筛查的遵守情况仍然不理想。 58.3% 的人报告每年进行宫颈筛查，全身照射后有资格接受强化乳腺癌监测的 10 名女性中只有 2 人接受了适当的筛查。 72% 的人患有严重性功能障碍，而 32% 的人性生活不活跃。 26% 的人仅通过卵巢组织冷冻保存来保存生育力。 9名妇女接受了辅助生殖技术，导致3次怀孕；没有发生自然妊娠。患者报告的担忧包括心理负担以及性健康、生育和信息方面未得到满足的需求。结论：女性 HSCT 幸存者承受着较高的妇科负担……
-
-英文摘要：BACKGROUND: Long-term female survivors of allogeneic haematopoietic stem cell transplantation (HSCT) are at risk of gynecological, sexual, and reproductive complications; however, comprehensive data remain limited. OBJECTIVES: To assess the prevalence of gynecological complications 2 years after allogeneic HSCT in adult women treated for acute leukemia and to evaluate long-term gynecological care, sexual health, and reproductive outcomes. STUDY DESIGN: We conducted a single-center observational study combining a retrospective review of medical records with cross-sectional patient reported data collection. The study included women aged 18 to 45 years who underwent allogeneic HSCT for acute myeloid or lymphoblastic leukemia between 2010 and 2024 and survived at least 2 years without relapse. The primary endpoint was the prevalence of gynecological complications 2 years after HSCT, including cessation of ovarian activity, vulvovaginal graft-versus-host disease (GVHD), or cervical abnormalities. Secondary outcomes included gynecological follow-up, sexual health, and reproductive outcomes. RESULTS: Fifty women were included, with a median age of 33 years at HSCT and a median follow-up of 6.8 years. At 2 years, cessation of ovarian activity was observed in 92%, cervical abnormalities in 20%, and vulvovaginal GVHD in 12%. Hormone replacement therapy was prescribed to 76% of patients. Although most women reported gynecological follow-up, adherence to recommended screening remained suboptimal. Annual cervical screening was reported by 58.3%, and only 2 of 10 women eligible for intensified breast cancer surveillance following total body irradiation received appropriate screening. Severe sexual dysfunction affected 72%, while 32% were sexually inactive. Fertility preservation was performed in 26%, exclusively through ovarian tissue cryopreservation. Nine women underwent assisted reproductive technology, resulting in three pregnancies; no spontaneous pregnancies occurred. Patient-reported concerns included psychological burden and unmet needs regarding sexual health, fertility, and information. CONCLUSIONS: Female HSCT survivors experience a high burden of gynecological, sexual, reproductive, and psychosocial complications. These findings support systematic counselling and long-term gynecological follow-up after HSCT.
 
 # 顶刊神经科学
 
@@ -346,7 +346,7 @@
 - DOI：10.1016/j.cell.2026.11.007
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43112839/
 
-中文摘要：胆胆素原的产生代表了肠道微生物群的核心功能，但其生物合成途径仍不清楚。在这里，我们鉴定了一种常见的肠道细菌，被认为是 Fastidiosymbionella stercobilinogena，它产生粪胆素原，并鉴定了 I-尿胆素原还原酶 (I-uroR)，这是一种介导其产生的酶。队列分析将较低的粪胆菌素和 I-uroR 基因丰度与代谢功能障碍相关的脂肪变性肝病的严重程度联系起来，动物实验证实了粪胆菌素原具有改善代谢功能障碍相关的脂肪性肝炎 (MASH) 的能力。然而，鉴于其在体外的不稳定性，我们开发了一种肠道定植益生菌，用于持续原位产生粪胆素原。为了实现这一目标，我们结合了活性引导的蛋白质纯化、蛋白质功能预测和生化测定，以描绘涉及四种酶的胆红素到甾胆素原四步途径中的跨物种细菌合作。在该途径的指导下，我们设计了产生粪胆素原的益生菌 MEc30-SBG，在两种小鼠模型中单剂量灌胃后，该益生菌改善了 MASH。总之，这些发现阐明了粪胆素原的生物合成，并为 MASH 干预提供了临床前概念证明。
+中文摘要：胆胆素原的产生代表了肠道微生物群的核心功能，但其生物合成途径仍不清楚。在这里，我们鉴定了一种常见的肠道细菌，被认为是 Fastidiosymbionella stercobilinogena，它产生粪胆素原，并鉴定了 I-尿胆素原还原酶 (I-uroR)，这是一种介导其产生的酶。队列分析将较低的粪胆菌素和 I-uroR 基因丰度与代谢功能障碍相关的脂肪变性肝病的严重程度联系起来，动物实验证实了粪胆菌素原具有改善代谢功能障碍相关的脂肪性肝炎 (MASH) 的能力。然而，鉴于其在体外的不稳定性，我们开发了一种肠道定植益生菌，用于持续原位产生粪胆素原。为了实现这一目标，我们结合了活性引导的蛋白质纯化、蛋白质功能预测和生化测定，以描绘涉及四种酶的胆红素到甾胆素原四步途径中的跨物种细菌合作。在该途径的指导下，我们设计了产生粪胆素原的益生菌 MEc30-SBG，在两种小鼠模型中单剂量灌胃后，该益生菌改善了 MASH。总之，这些发现阐明了粪胆素原的生物合成，并为 MASH 干预措施提供了临床前概念证明。
 
 英文摘要：Stercobilinogen production represents a core function of the gut microbiota, yet its biosynthetic pathways remain unclear. Here, we identified a prevalent gut bacterium, proposed as Fastidiosymbionella stercobilinogena, that produces stercobilinogen and characterized I-urobilinogen reductase (I-uroR), an enzyme mediating its production. Cohort analyses linked lower F. stercobilinogena and I-uroR gene abundances to greater metabolic dysfunction-associated steatotic liver disease severity, with animal experiments confirming stercobilinogen's ability to ameliorate metabolic dysfunction-associated steatohepatitis (MASH). However, given its instability in vitro, we developed a gut-colonizing probiotic for sustained in situ stercobilinogen production. To achieve this goal, we combined activity-guided protein purification, protein function prediction, and biochemical assays to delineate cross-phyletic bacterial cooperation in a four-step bilirubin-to-stercobilinogen pathway involving four enzymes. Guided by this pathway, we engineered the stercobilinogen-producing probiotic MEc30-SBG, which ameliorated MASH after a single-dose gavage in two mouse models. Together, these findings elucidate stercobilinogen biosynthesis and provide a preclinical proof of concept for MASH interventions.
 
@@ -371,7 +371,26 @@
 
 英文摘要：Primary immune thrombocytopenia (ITP) is an immunologically mediated disorder that poses considerable challenges in diagnosis and clinical management, rendering mechanistic investigations into its pathogenesis particularly critical. Nevertheless, the expression profiles and functional roles of exosome‑related genes in megakaryocytes remain largely unexplored. In this study, we therefore integrated single‑cell transcriptomics with multi‑omics validation to investigate the potential mechanistic contributions of megakaryocyte exosome‑associated genes in ITP. A total of 207 differentially expressed exosome‑related genes were identified from bone marrow CD34+ cells of the overall cohort (ITP and healthy controls combined) by intersecting megakaryocyte‑specific genes with the ExoCarta database, among which Module 3 genes (RAB11A, YWHAZ, ARF1, and RAP1B) were significantly enriched in vesicular transport functions. Their expression patterns were further validated across three independent datasets (GSE49921, GSE24759, and GSE112278) as well as in clinical specimens. A literature‑based transcriptional regulatory network involving NFKB1, STAT3, and SRF was inferred to potentially govern these hub genes. Notably, exploratory Mendelian randomization analysis suggested a potential protective causal relationship between YWHAZ and ITP risk (β =  -0.55, p = 0.028). The diagnostic model achieved an AUC of 0.836 in this exploratory cohort, and computational docking results indicated binding affinities of ARF1 with Brefeldin A (-10.9 kcal/mol) and YWHAZ with Isoimperatorin (-6.5 kcal/mol), suggesting preliminary drug‑target interaction potential. Collectively, this study offers candidate targets for future research; however, extensive experimental validation (e.g. functional assays, exosome cargo measurements) and larger independent cohorts are strictly required.
 
-## 2. 黑色素瘤代谢重编程：全球研究趋势和当前见解。
+## 2. 美国失业退伍军人精神多重发病率与药物使用障碍之间的差异关联：一项横断面研究。
+
+- 英文题目：Differential Associations Between Psychiatric Multimorbidity and Substance Use Disorders Among Unemployed US Veterans: A Cross-Sectional Study.
+- 主题：全球学术热点
+- 来源：PubMed
+- 期刊/平台：Health science reports
+- 影响因子：2.1
+- 分区：JCR Q2 / CAS 4区
+- 指标来源：2025 CAS/JCR user table
+- 日期：2027-01-01
+- 分数：65
+- PMID：43236242
+- DOI：10.1002/hsr2.73561
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43236242/
+
+中文摘要：背景和目的：药物使用障碍（SUD）和同时发生的精神健康障碍（MHD）对失业或不在劳动力队伍中的美国退伍军人来说是巨大的公共健康负担。本研究旨在探讨特定物质 SUD 组与 MHD 结局（包括多种精神健康障碍 (mMHD)）之间的关联。方法：在横断面研究中，我们分析了 2023 年 51,294 名失业或不在劳动力中的美国退伍军人的心理健康客户级数据 (MH-CLD)。采用协变量调整的多变量多项逻辑回归模型来估计相对风险比 (RRR) 和 95% 置信区间 (CI)。敏感性分析评估了主要分析的稳健性。结果：该队列主要为男性（61.4%）和白人（68.2%），其中 58.5% 年龄≥ 40 岁，4.6% 被归类为 mMHD。仅酒精使用障碍（仅 AUD）组与仅抑郁组显着相关（RRR = 1.25；95% CI：1.10-1.41；p < 0.001）。所有四个 SUD 组均与仅 PTSD 组显着相关，其中仅阿片类药物使用障碍（仅 OUD）组表现出最强的关联（RRR = 1.89；95% CI：1.49-2.40；p < 0.001）。仅大麻使用障碍（仅 CUD）组与仅精神分裂症谱系障碍（仅 SCZ）组的关联性最强（RRR = 2.86；95% CI：2.31-3.54；p < 0.001）。所有四个 SUD 组均与 mMHD 显着相关，其中仅 CUD 组显示出最强的关联性（RRR = 5.71；95% CI：4.45-7.32；p < 0.001），其次是仅 AUD 组（RRR = 4.01；95% CI：3.43-4.69）、仅可卡因使用障碍组（RRR = 3.78；p < 0.001）。 95% CI: 2.55-5.61) 和仅 OUD 组 (RRR = 3.06; 95% CI: 2.29-4.09)。敏感性分析证实了主要研究结果的稳健性。结论：SUD 群体与 MHD 结局之间的显着关联强调了综合行为健康方法的重要性，该方法可解决失业或非劳动力退伍军人的药物使用和精神多发病问题。
+
+英文摘要：BACKGROUND AND AIMS: Substance use disorders (SUDs) and co-occurring mental health disorders (MHDs) represent a substantial public health burden among US veterans who are unemployed or not in the labor force. This study aimed to examine the associations between substance-specific SUD groups and MHD outcomes, including multiple mental health disorders (mMHD). METHODS: In the cross-sectional study, we analyzed 2023 Mental Health Client-Level Data (MH-CLD) for 51,294 US veterans who were unemployed or not in the labor force. A covariate-adjusted multivariable multinomial logistic regression model was employed to estimate relative risk ratios (RRRs) and 95% confidence intervals (CIs). Sensitivity analyses assessed the robustness of the primary analysis. RESULTS: The cohort was predominantly male (61.4%) and White (68.2%), with 58.5% aged ≥ 40 years and 4.6% classified as mMHD. The alcohol use disorder-only (AUD-only) group was significantly associated with the depression-only group (RRR = 1.25; 95% CI: 1.10-1.41; p < 0.001). All four SUD groups were significantly associated with the PTSD-only group, with the opioid use disorder-only (OUD-only) group demonstrating the strongest association (RRR = 1.89; 95% CI: 1.49-2.40; p < 0.001). The cannabis use disorder-only (CUD-only) group showed the strongest association with the schizophrenia spectrum disorder-only (SCZ-only) group (RRR = 2.86; 95% CI: 2.31-3.54; p < 0.001). All four SUD groups were significantly associated with mMHD, with the CUD-only showing the strongest association (RRR = 5.71; 95% CI: 4.45-7.32; p < 0.001), followed by the AUD-only group (RRR = 4.01; 95% CI: 3.43-4.69), cocaine use disorder-only group (RRR = 3.78; 95% CI: 2.55-5.61), and OUD-only group (RRR = 3.06; 95% CI: 2.29-4.09). Sensitivity analyses confirmed the robustness of the primary findings. CONCLUSION: The significant associations between SUD groups and MHD outcomes underscore the importance of integrated behavioral health approaches that address both substance use and psychiatric multimorbidity among veterans who are unemployed or not in the labor force.
+
+## 3. 黑色素瘤代谢重编程：全球研究趋势和当前见解。
 
 - 英文题目：Melanoma metabolic reprogramming: global research trends and current insights.
 - 主题：全球学术热点
@@ -386,11 +405,11 @@
 - DOI：10.1080/20565623.2026.2781993
 - PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43242764/
 
-中文摘要：背景：黑色素瘤由于其转移潜力和治疗耐药性，仍然是一个主要的治疗挑战。代谢重编程有助于黑色素瘤进展、免疫逃避和治疗抵抗。本研究提供了 2006 年至 2025 年黑色素瘤代谢研究的文献计量概述。方法：筛选 Scopus 索引的出版物的相关性。使用 VOSviewer 分析出版趋势、地理和机构贡献、领先期刊和作者关键词，同时使用 Sci2 工具进行关键词爆发分析。结果：总共分析了 984 篇文章，显示研究产出有所增加。美国和中国是主要贡献者，其中美国展示了最强大的国际合作网络。作者关键词分析确定了七个主题群。时间分析显示人们对免疫代谢、机器学习、单细胞测序和泛癌方法越来越感兴趣。被频繁引用的关键词主要与免疫代谢和程序性细胞死亡相关。突发分析表明，细胞凋亡和线粒体研究持续了最长的兴趣，而肿瘤微环境和氧化磷酸化成为最近的主题。结论：黑色素瘤代谢研究已超出核心代谢途径，扩展到免疫调节和治疗反应。未来的研究应优先考虑免疫反应和耐药性背后的代谢机制，以确定治疗靶点并改善治疗结果。黑色素瘤是一种严重的皮肤癌，可以扩散到身体的其他部位。随着时间的推移，它也可能变得更难治疗。黑色素瘤细胞可以改变它们利用营养和产生能量的方式。这些变化可以帮助癌细胞生长、存活、逃避人体的自然防御并停止对治疗的反应。这项研究考察了 2006 年至 2025 年间发表的研究，以了解黑色素瘤研究领域的发展情况。我们分析了已发表研究的数量、领先国家和研究机构以及随时间推移研究的主要主题。……
+中文摘要：背景：由于黑色素瘤的转移潜力和治疗耐药性，它仍然是一个主要的治疗挑战。代谢重编程有助于黑色素瘤进展、免疫逃避和治疗抵抗。本研究提供了 2006 年至 2025 年黑色素瘤代谢研究的文献计量概述。方法：筛选 Scopus 索引的出版物的相关性。使用 VOSviewer 分析出版趋势、地理和机构贡献、领先期刊和作者关键词，同时使用 Sci2 工具进行关键词突发分析。结果：共分析了 984 篇文章，显示研究产出有所增加。美国和中国是主要贡献者，其中美国展示了最强大的国际合作网络。作者关键词分析确定了七个主题群。时间分析显示人们对免疫代谢、机器学习、单细胞测序和泛癌方法越来越感兴趣。被频繁引用的关键词主要与免疫代谢和程序性细胞死亡相关。突发分析表明，细胞凋亡和线粒体研究持续了最长的兴趣，而肿瘤微环境和氧化磷酸化成为最近的主题。结论：黑色素瘤代谢研究已超出核心代谢途径，扩展到免疫调节和治疗反应。未来的研究应优先考虑免疫反应和耐药性背后的代谢机制，以确定治疗靶点并改善治疗结果。黑色素瘤是一种严重的皮肤癌，可以扩散到身体的其他部位。随着时间的推移，它也可能变得更难治疗。黑色素瘤细胞可以改变它们利用营养和产生能量的方式。这些变化可以帮助癌细胞生长、存活、逃避人体的自然防御并停止对治疗的反应。这项研究考察了 2006 年至 2025 年间发表的研究，以了解黑色素瘤研究领域的发展情况。我们分析了已发表研究的数量、领先国家和研究机构以及一段时间内研究的主要主题。……
 
 英文摘要：Background: Melanoma remains a major therapeutic challenge because of its metastatic potential and treatment resistance. Metabolic reprogramming contributes to melanoma progression, immune evasion, and therapeutic resistance. This study provides a bibliometric overview of melanoma metabolism research from 2006 to 2025. Methods: Publications indexed in Scopus were screened for relevance. Publication trends, geographical and institutional contributions, leading journals, and author keywords were analyzed using VOSviewer, while keyword burst analysis was performed using the Sci2 Tool. Results: A total of 984 articles were analyzed, showing an increase in research output. The United States and China were the leading contributors, with the United States demonstrating the strongest international collaboration network. Author keyword analysis identified seven thematic clusters. Temporal analysis revealed growing interest in immunometabolism, machine learning, single-cell sequencing, and pan-cancer approaches. Highly cited keywords were predominantly associated with immunometabolism and programmed cell death. Burst analysis showed that apoptosis and mitochondrial research sustained the longest periods of interest, whereas tumor microenvironment and oxidative phosphorylation emerged as recent topics. Conclusion: Melanoma metabolism research has expanded beyond core metabolic pathways toward immune regulation and therapeutic response. Future studies should prioritize metabolic mechanisms underlying immune responses and drug resistance to identify therapeutic targets and improve treatment outcomes. Melanoma is a serious type of skin cancer that can spread to other parts of the body. It can also become harder to treat over time. Melanoma cells can change how they use nutrients and produce energy. These changes can help cancer cells grow, survive, escape the body’s natural defenses, and stop responding to treatment. This study examined research published between 2006 and 2025 to understand how this area of melanoma research has developed. We analyzed the number of published studies, leading countries and research institutions, and the main topics studied over time.Research in this area increased over the study period. The United States and China published the most studies, with the United States showing the strongest research partnerships with other countries. Six major research themes were identified. Recent studies have focused more on how cancer cells use energy and how this affects the immune system. Researchers are also using advanced computer tools, studying individual cells, and comparing melanoma with other types of cancer. Increasing attention has been given to the environment surrounding cancer cells and how cells use oxygen to produce energy. A better understanding of how melanoma cells use energy and nutrients may help researchers develop new treatments, improve existing treatments, and find ways to prevent cancer cells from becoming resistant to treatment.
 
-## 3. PDCD4：中枢神经系统疾病的致病机制和转化潜力（综述）。
+## 4. PDCD4：中枢神经系统疾病的致病机制和转化潜力（综述）。
 
 - 英文题目：PDCD4: Pathogenic mechanisms and translational potential in central nervous system disorders (Review).
 - 主题：全球学术热点
@@ -409,45 +428,7 @@
 
 英文摘要：Programmed cell death 4 (PDCD4), initially identified as a tumor suppressor, plays important roles in apoptosis and translational regulation. In recent years, accumulating evidence has revealed that PDCD4 is not only involved in tumor development but also exerts critical regulatory functions in various central nervous system disorders. The present review systematically elucidates the molecular structure, regulatory mechanisms governing PDCD4 expression and its functional roles in central nervous system disorders. PDCD4 contains an RNA‑binding domain and two MA3 domains, through which it inhibits translation initiation by interacting with eukaryotic translation initiation factor 4G. Its expression is finely regulated by transcription factors, non‑coding RNAs and post‑translational modifications such as phosphorylation and ubiquitination. In the context of central nervous system disorders, PDCD4 participates in the pathogenesis and progression of Alzheimer's disease, Parkinson's disease, depression, epilepsy, cerebral ischemia‑reperfusion injury and glioblastoma by modulating the PI3K/AKT/mTOR signaling pathway, regulating autophagy‑lysosomal function, mediating neuroinflammation and controlling the expression of apoptosis‑related proteins. Notably, PDCD4 exerts context‑dependent dual roles in the central nervous system, being pathogenic when upregulated in most central nervous system disorders but tumor‑suppressive when downregulated in glioblastoma. Furthermore, PDCD4‑targeted intervention strategies, such as specific small interfering RNAs and delivery systems, have shown promising therapeutic potential in animal models. Collectively, PDCD4 serves as a key molecular hub linking multiple pathological mechanisms and holds notable pathological importance and therapeutic potential in central nervous system disorders. Future research should further elucidate its tissue‑specific functional networks and explore its clinical translational potential as a novel biomarker and therapeutic target.
 
-## 4. 泛素特异性蛋白酶 10 的结构阐明和致癌作用。
-
-- 英文题目：Structural elucidation and oncogenic role of ubiquitin-specific protease 10.
-- 主题：全球学术热点
-- 来源：PubMed
-- 期刊/平台：The Journal of cell biology
-- 影响因子：6.4
-- 分区：JCR Q1 / CAS 1区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2027-02-01
-- 分数：57
-- PMID：43197653
-- DOI：10.1083/jcb.202602078
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43197653/
-
-中文摘要：泛素 (Ub) 特异性蛋白酶 10 (USP10) 是一种必需的去泛素酶 (DUB)，可调节参与 DNA 损伤修复、细胞周期调节和应激颗粒形成的关键蛋白的稳定性。 USP10 的失调与癌症和神经退行性疾病有关，使其成为一个有前途的治疗靶点。我们对 USP10 进行了综合生化和结构剖析，定义了其 Ub 链特异性，并解析了其在 apo 和 Ub-炔丙基酰胺 (Ub-PA) 结合状态下的催化结构域的高分辨率晶体结构。辅以氢氘交换质谱 (HDX-MS)，这些结构揭示了酶活性的调节机制。我们发现 N 端无序区域 (NDR) 作为底物招募平台，并发现 mRNA 稳定的 La 相关蛋白 (LARP) 作为 USP10 的真正靶标。在胰腺导管腺癌 (PDAC) 中，USP10 高表达与 LARP 水平升高相关。总而言之，这项工作提供了一个结构功能框架，解释了 USP10 如何协调肿瘤发生中的催化和底物识别。
-
-英文摘要：Ubiquitin (Ub)-specific protease 10 (USP10) is an essential deubiquitinase (DUB) that regulates the stability of pivotal proteins involved in DNA damage repair, cell cycle regulation, and stress granule formation. Dysregulation of USP10 is implicated in cancer and neurodegeneration, making it a promising therapeutic target. We performed an integrated biochemical and structural dissection of USP10, defining its Ub chain specificity and solving high-resolution crystal structures of its catalytic domain in apo and Ub-propargyl amide (Ub-PA)-bound states. Complemented by hydrogen deuterium exchange-mass spectrometry (HDX-MS), these structures reveal regulatory mechanisms for enzymatic activity. We show that the N-terminal disordered region (NDR) serves as the substrate-recruiting platform and discover mRNA-stabilizing La-related proteins (LARPs) as bona fide targets of USP10. In pancreatic ductal adenocarcinoma (PDAC), high USP10 expression correlates with elevated levels of LARPs. Taken together, this work provides a structure-function framework explaining how USP10 coordinates catalysis and substrate recognition in tumorigenesis.
-
-## 5. 患有晚期心血管肾代谢综合征的中老年人的肌酐/胱抑素 C 比值和全因死亡率：一项全国性前瞻性队列研究。
-
-- 英文题目：Creatinine-to-cystatin C ratio and all-cause mortality in middle-aged and older adults with advanced cardiovascular-kidney-metabolic syndrome: a nationwide prospective cohort study.
-- 主题：全球学术热点
-- 来源：PubMed
-- 期刊/平台：Journal of diabetes and metabolic disorders
-- 影响因子：1.6
-- 分区：JCR Q4 / CAS 4区
-- 指标来源：2025 CAS/JCR user table
-- 日期：2027-06-01
-- 分数：55
-- PMID：43207891
-- DOI：10.1007/s40200-026-02126-9
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43207891/
-
-中文摘要：背景：之前的研究提出肌酐与胱抑素 C 比值 (CCR) 作为肌肉减少症的简单替代指标。然而，对此存在不同看法，其对晚期心血管肾代谢综合征（CKM）的预后价值仍不清楚。我们的目的是确定不同标准定义的 CCR 和肌少症是否可以评估患有晚期 CKM 综合征的中老年人的全因死亡风险。方法：本队列研究主要使用中国健康与退休追踪研究（CHARLS）和全国健康与营养调查（NHANES）的数据。参与者包括患有晚期 CKM 综合征（3-4 期）的中老年人。主要结局是全因死亡率。进行了多变量调整的 Cox 比例风险模型、限制三次样条 (RCS)、Harrell 的 C 指数、分类净重分类改进 (NRI) 和综合判别改进 (IDI)。结果：CHARLS 队列包括 1,842 名患有晚期 CKM 综合征的中老年人，平均年龄为 67.3 ± 7.9 岁，其中 39.3% 为女性。完全调整的 Cox 回归分析显示，较高的 CCR 与较低的全因死亡率显着相关（HR = 0.86，95% CI：0.80-0.93）。肌肉减少症与全因死亡率之间的关联未达到统计学显着性（HR = 1.68，95% CI：0.88-3.23）。NHANES 和 CHARLS 的敏感性分析显示，不同肌肉减少症定义和肾功能调整策略的结果不一致。结论：较高的 CCR 与患有晚期 CKM 综合征的中老年人全因死亡率降低显着相关，但这种相关性对肾功能的建模方式敏感。然而，肌肉减少症与死亡率之间的关联在不同的数据来源和定义中并不一致。
-
-英文摘要：BACKGROUND: Previous studies have proposed the creatinine-to-cystatin C ratio (CCR) as a simple surrogate marker for sarcopenia. However, there are differing views on this, and its prognostic value in advanced cardiovascular-kidney-metabolic syndrome (CKM) remains unknown. We aimed to determine whether CCR and sarcopenia defined by different criteria can assess all-cause mortality risk in middle-aged and older adults with advanced CKM syndrome. METHODS: This cohort study primarily used data from the China Health and Retirement Longitudinal Study (CHARLS) and the National Health and Nutrition Examination Survey (NHANES). Participants of middle-aged and older adults with advanced CKM syndrome (stages 3-4) were included. The primary outcome was all-cause mortality. Multivariable-adjusted Cox proportional hazards models, restricted cubic spline (RCS), Harrell's C-index, categorical net reclassification improvement (NRI), and integrated discrimination improvement (IDI) were performed. RESULTS: In the CHARLS cohort, which included 1,842 middle-aged and older adults with advanced CKM syndrome, the mean age was 67.3 ± 7.9 years and 39.3% were female. Fully adjusted Cox regression analysis revealed that a higher CCR was significantly associated with lower all-cause mortality (HR = 0.86, 95% CI: 0.80-0.93). The association between sarcopenia and all-cause mortality did not reach statistical significance (HR = 1.68, 95% CI: 0.88-3.23).Sensitivity analyses in NHANES and CHARLS revealed inconsistent findings across different sarcopenia definitions and renal function adjustment strategies. CONCLUSIONS: Higher CCR was significantly associated with reduced all-cause mortality in middle-aged and older adults with advanced CKM syndrome, but this association was sensitive to how renal function was modeled. However, the association between sarcopenia and mortality was inconsistent across data sources and definitions.
-
-## 6. 重新利用基于 GLP-1 的特发性颅内高压疗法。
+## 5. 重新利用基于 GLP-1 的特发性颅内高压疗法。
 
 - 英文题目：Repurposing GLP-1-Based Therapies for Idiopathic Intracranial Hypertension.
 - 主题：全球学术热点
@@ -466,7 +447,7 @@
 
 英文摘要：Idiopathic intracranial hypertension (IIH) is a disorder of sustained, pathologically elevated intracranial pressure (ICP) without an identifiable structural, infectious, inflammatory, hydrocephalic, or venous thrombotic cause, occurring predominantly in women with obesity and characterized by papilledema, disabling headache, visual morbidity, venous sinus abnormalities, and cardiometabolic risk. This narrative review evaluates the biological rationale, clinical evidence, safety considerations, and research priorities for glucagon-like peptide-1 (GLP-1) receptor agonists and dual glucose-dependent insulinotropic polypeptide (GIP)/GLP-1 receptor agonists in IIH. Experimental studies indicate that GLP-1 receptor agonism can modify choroid plexus-CSF physiology, blood-brain barrier integrity, cerebral edema, neuroinflammation, and glymphatic function. In humans, the strongest direct evidence comes from a phase 2 randomized controlled trial in active IIH, in which exenatide significantly reduced ICP at 24 hours; the 2.5-hour and 12-week point estimates were directionally similar, but their 95% CIs included the null. In this trial, ICP lowering was observed before substantial weight loss had occurred. Observational studies and electronic health record cohorts suggest that semaglutide, liraglutide, and tirzepatide are associated with weight loss, reduced headache burden, lower papilledema and visual-disturbance outcomes, reduced acetazolamide exposure, and fewer CSF diversion or venous-stenting procedures. Although these findings remain limited by open-label design, nonrandomized allocation, administrative coding, incomplete weight trajectories, sparse serial ICP or CSF opening pressure measurement data, and short follow-up, pooled meta-analytic evidence supports a directionally consistent signal across papilledema, visual outcomes, headache burden, and treatment-escalation end points. Current expert consensus endorses GLP-1 receptor agonists as a therapeutic option for weight management in IIH, particularly when immediate weight loss is warranted, while cautioning that treatment cessation is likely associated with weight regain and that GLP-1 receptor agonist therapy should thus be considered a long-term intervention. GLP-1-based therapies represent a biologically plausible adjunctive strategy in IIH, particularly when obesity, recent weight gain, diabetes, obstructive sleep apnea, cardiometabolic risk factors, or intolerance of standard therapies are present. Well-designed, adequately powered randomized controlled clinical trials should separate weight-mediated disease modification from direct ICP effects in IIH.
 
-## 7. AP205 载体 Aβ 免疫疗法可改善 APP/PS1 小鼠的多种阿尔茨海默病表型。
+## 6. AP205 载体 Aβ 免疫疗法可改善 APP/PS1 小鼠的多种阿尔茨海默病表型。
 
 - 英文题目：AP205-Vectored Aβ Immunotherapy Ameliorates Multiple Alzheimer's Disease Phenotypes in APP/PS1 Mice.
 - 主题：全球学术热点
@@ -485,24 +466,43 @@
 
 英文摘要：Aβ-targeted immunotherapy is a key strategy for Alzheimer's disease (AD), yet active vaccines have shown limited clinical success. This highlights the need for safer next-generation vaccines that incorporate N-terminal Aβ fragments, such as Aβ1-6, to mitigate T-cell-mediated autoimmunity, alongside effective delivery systems. Preclinical studies suggest that multivalent antigen display or particulate carriers can enhance immunogenicity. The AP205 bacteriophage capsid protein, which self-assembles into virus-like particles, boosts antigenicity and has a favorable safety profile, making it a promising delivery platform. Here, we developed AP205-based virus-like particles displaying one, three, or ten copies of Aβ1-6. Screening in wild-type mice identified the construct displaying three copies as the most immunogenic. In APP/PS1 mice, this vaccine elicited a strong and sustained antibody response, which was associated with reduced cerebral Aβ deposition, attenuated microglial overactivation and astrogliosis, and improved cognitive performance. Notably, no Aβ-specific T-cell responses or cerebral hemorrhages were observed, confirming its safety. Mechanistically, vaccine-induced antibodies can specifically recognize neurotoxic Aβ oligomers and fibrils, downregulate amyloid precursor protein (APP) expression, inhibit Aβ aggregation, and enhance microglial phagocytosis. Overall, this AP205-based Aβ vaccine can effectively ameliorate AD pathology, suggesting its potential as a safe and effective immunotherapeutic strategy for AD.
 
-## 8. 富血小板血浆加径向体外冲击波疗法与单独富血小板血浆治疗勃起功能障碍后 12 个月的勃起功能和生活质量结果：一项回顾性队列研究。
+## 7. 类器官移植：潜在应用和未来方向。
 
-- 英文题目：Twelve-month erectile function and quality of life outcomes following platelet-rich plasma plus radial extracorporeal shockwave therapy versus platelet-rich plasma alone for erectile dysfunction: a retrospective cohort study.
+- 英文题目：Organoid Transplantation: Potential Applications and Future Directions.
 - 主题：全球学术热点
 - 来源：PubMed
-- 期刊/平台：The aging male : the official journal of the International Society for the Study of the Aging Male
-- 影响因子：2.6
-- 分区：JCR Q2 / CAS 3区
+- 期刊/平台：MedComm
+- 影响因子：10.7
+- 分区：JCR Q1 / CAS 1区
 - 指标来源：2025 CAS/JCR user table
-- 日期：2027-12-31
-- 分数：45
-- PMID：43241487
-- DOI：10.1080/13685538.2026.2783867
-- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43241487/
+- 日期：2027-01-01
+- 分数：47
+- PMID：43236579
+- DOI：10.1002/mco2.71208
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43236579/
 
-中文摘要：背景：我们比较了单独使用富血小板血浆 (PRP) 与 PRP 加放射状体外冲击波疗法 (rESWT) 治疗男性勃起功能障碍 (ED) 的 12 个月结果。方法：在这项回顾性、非随机、两中心队列研究中，对 2021-2024 年接受治疗的 100 名男性进行了分析（PRP+rESWT：n = 55；PRP 单药治疗：n = 45）。主要结果是国际勃起功能指数-勃起功能域 (IIEF-EF) 评分的 12 个月变化。次要结果包括勃起硬度、性生活质量和治疗满意度。结果：两组在所有时间点均较基线有所改善 (p < 0.001)，在 1、3 或 6 个月时没有组间差异。 12 个月时，IIEF-EF 改善了 8.8 点与 6.4 点（PRP+rESWT 与 PRP 单药治疗相比；差异 2.4，95% 置信区间 1.0-3.8；p < 0.001），低于最小的临床重要差异； PRP+rESWT 的勃起硬度、生活质量和满意度更高。 ≥ 4 点的改善率分别为 78.2% 和 57.8% (p = 0.028)。结论：在没有假手术对照的情况下，在 PRP 中添加 rESWT 与 6 至 12 个月期间勃起功能的减弱程度相关，但差异不大，并且仅在最终评估时才出现。这些假设生成的发现需要在假对照随机试验中得到证实。
+中文摘要：类器官保留了传统细胞制剂中很大程度上丢失的组织结构、组织和发育程序，从而为将它们用作可移植移植物而不仅仅是作为实验模型创造了机会。在大脑、视网膜、肠道、肾脏、胰腺、肝脏和胆道中，移植研究表明，类器官可以存活、血管化、成熟，并且在选定的环境下，可以恢复组织结构和功能的各个方面。视网膜类器官片已进入早期临床测试，而干细胞衍生的胰岛移植物已显示出令人鼓舞的转化进展，说明了这种方法的器官特异性。然而，大多数应用仍处于临床前阶段。更广泛的临床应用受到免疫排斥、血管和神经整合不完整、移植物成分不成熟或异质、制造变异性、长期安全问题以及未解决的伦理和监管问题的限制。在这篇综述中，我们研究了类器官移植的发展、其主要治疗应用和临床进展，以及共同的和器官特异性的翻译障碍。我们进一步认为移植是体内类器官发育的延续，其中谱系规范在体外建立，成熟得到宿主环境的支持。该框架强调需要在生物工程、免疫工程、基因编辑、生物材料和标准化制造方面取得进步，以提高移植物质量、整合性和可重复性。
 
-英文摘要：BACKGROUND: We compared 12-month outcomes of platelet-rich plasma (PRP) alone versus PRP plus radial extracorporeal shockwave therapy (rESWT) in men with erectile dysfunction (ED). METHODS: In this retrospective, non-randomized, two-center cohort study, 100 men treated in 2021-2024 were analyzed (PRP+rESWT: n = 55; PRP monotherapy: n = 45). The primary outcome was the 12-month change in the International Index of Erectile Function-Erectile Function domain (IIEF-EF) score. Secondary outcomes included erection hardness, sexual quality of life and treatment satisfaction. RESULTS: Both groups improved from baseline at all time points (p < 0.001), with no between-group differences at 1, 3 or 6 months. At 12 months, IIEF-EF had improved by 8.8 vs. 6.4 points (PRP+rESWT vs. PRP monotherapy; difference 2.4, 95% confidence interval 1.0-3.8; p < 0.001), below the minimal clinically important difference; erection hardness, quality of life and satisfaction were higher with PRP+rESWT. A ≥ 4-point improvement occurred in 78.2% vs. 57.8% (p = 0.028). CONCLUSION: Without a sham control, adding rESWT to PRP was associated with less attenuation of erectile function between 6 and 12 months, but the difference was modest and emerged only at the final assessment. These hypothesis-generating findings require confirmation in sham-controlled randomized trials.
+英文摘要：Organoids preserve tissue architecture, organization, and developmental programs that are largely lost in conventional cell preparations, creating opportunities to use them as transplantable grafts rather than solely as experimental models. Across the brain, retina, intestine, kidney, pancreas, liver, and biliary tract, transplantation studies have shown that organoids can survive, vascularize, mature and, in selected settings, restore aspects of tissue structure and function. Retinal organoid sheets have entered early clinical testing, whereas stem cell-derived islet grafts have shown encouraging translational progress, illustrating the organ-specific nature of this approach. Most applications, however, remain preclinical. Broader clinical use is constrained by immune rejection, incomplete vascular and neural integration, immature or heterogeneous graft composition, manufacturing variability, long-term safety concerns, and unresolved ethical and regulatory questions. In this review, we examine the development of organoid transplantation, its major therapeutic applications and clinical progress, and the shared as well as organ-specific barriers to translation. We further consider transplantation as a continuation of organoid development in vivo, in which lineage specification is established in vitro and maturation is supported by the host environment. This framework highlights the need for advances in bioengineering, immune engineering, gene editing, biomaterials, and standardized manufacturing to improve graft quality, integration, and reproducibility.
+
+## 8. ER2001，一种体内自组装的小干扰 RNA，靶向亨廷顿病中的亨廷顿蛋白。
+
+- 英文题目：ER2001, an In Vivo Self-Assembled Small Interfering RNA Targeting Huntingtin in Huntington's Disease.
+- 主题：全球学术热点
+- 来源：PubMed
+- 期刊/平台：NEJM evidence
+- 影响因子：待核实
+- 分区：待核实
+- 指标来源：未匹配
+- 日期：2027-01-01
+- 分数：47
+- PMID：43226619
+- DOI：10.1056/EVIDoa2600124
+- PubMed/原文链接：https://pubmed.ncbi.nlm.nih.gov/43226619/
+
+中文摘要：背景：亨廷顿病是由亨廷顿蛋白 (HTT) 基因中的 CAG 重复扩增引起的，产生有毒的突变 HTT 蛋白。通过非选择性靶向 HTT 信使 RNA 来降低突变 HTT 是一种潜在的治疗策略。 ER2001 是一种基于质粒 DNA 的治疗药物，利用肝脏作为生物反应器，通过工程化的细胞外囊泡进行体内自组装和神经元靶向递送 HTT 沉默小干扰 RNA。方法：在这项开放标签、首次人体剂量递增研究中，10 名早期明显患有亨廷顿病的患者在 13 周内接受了 8 次静脉 ER2001 输注，分四个递增剂量组（0.04、0.08、0.16 和 0.32 mg/kg，分别为 n=1、3、3 和 3），并随访了 13 周。主要终点评估安全性和不良事件 (AE)。次要终点使用统一亨廷顿病评定量表评估药代动力学、脑脊液中突变 HTT 蛋白水平以及临床严重程度。结果：在 183 天的研究期间，总共观察到 144 起 AE。所有 10 名参与者 (100%) 均报告了至少一项 AE。观察到 1 例严重 AE（4 级）：一名参与者跌倒后出现硬膜下血肿，该参与者随后停止参与。其余 AE 的严重程度为轻度 (86.8%) 或中度 (12.5%)。 5 名参与者出现呕吐（1 级和 2 级），5 名受试者出现窦性心动过缓（1 级），2 名受试者出现甘油三酯升高（1 级），3 名受试者出现脑脊液开放压升高（1 级）。没有发生死亡事件。结论：ER2001 剂量高达 0.32 mg/kg 时，未观察到死亡。尽管所有参与者都经历了 AE，但大多数为轻度或中度，这支持对 ER2001 对亨廷顿病患者的持续研究。 （由国家自然科学基金委等资助；ClinicalTrials.gov编号，NCT06024265。）。
+
+英文摘要：BACKGROUND: Huntington's disease is caused by a CAG repeat expansion in the huntingtin (HTT) gene, producing toxic mutant HTT protein. Lowering mutant HTT by nonselectively targeting HTT messenger RNA is a potential therapeutic strategy. ER2001 is a plasmid DNA-based therapeutic that uses the liver as a bioreactor for in vivo self-assembly and neuron-targeted delivery of HTT-silencing small interfering RNA via engineered extracellular vesicles. METHODS: In this open-label, first-in-human, dose-escalation study, 10 patients with early manifest Huntington's disease received eight intravenous ER2001 infusions in four ascending dose groups (0.04, 0.08, 0.16, and 0.32 mg/kg, n=1, 3, 3, and 3, respectively) over 13 weeks, with an additional 13 weeks of follow-up. Primary end points assessed safety and adverse events (AEs). Secondary end points evaluated pharmacokinetics, mutant HTT protein levels in cerebrospinal fluid, and clinical severity using the Unified Huntington's Disease Rating Scale. RESULTS: A total of 144 AEs were observed during the 183-day study period. All 10 participants (100%) reported at least one AE. One severe AE (Grade 4) was observed: A subdural hematoma developed in one participant after a fall, and that participant then discontinued participation. The remaining AEs were mild (86.8%) or moderate (12.5%) in severity. Five participants experienced vomiting (Grade 1 and 2), five experienced sinus bradycardia (Grade 1), two experienced triglyceride elevation (Grade 1), and three experienced elevated cerebrospinal fluid opening pressures (Grade 1). No deaths occurred. CONCLUSIONS: At ER2001 doses up to 0.32 mg/kg, no deaths were observed. Although all participants experienced AEs, the majority were mild or moderate, supporting continued investigation of ER2001 for patients with Huntington's disease. (Funded by the National Natural Science Foundation of China and others; ClinicalTrials.gov number, NCT06024265.).
 
 # 国内外医学与医药新闻
 
@@ -582,24 +582,24 @@
 
 英文摘要：Researchers estimate that nearly three-quarters of former NFL players who died between 2008 and 2023 had CTE, a degenerative brain disease associated with repeated head impacts. The striking findings reveal the potential extent of football’s long-term neurological toll and highlight the urgent need for better diagnosis, treatment, and prevention.
 
-## 5. 为什么有些人提前 40 岁出现心律不齐？
+## 5. 仅阻断一种蛋白质即可增强免疫系统对抗癌症的能力
 
-- 英文题目：Why do some people develop an irregular heartbeat 40 years too early?
+- 英文题目：Blocking just one protein supercharges the immune system against cancer
 - 主题：国内外医学与医药新闻
 - 来源：ScienceDaily Health Medicine
 - 期刊/平台：ScienceDaily Health Medicine
 - 影响因子：待核实
 - 分区：待核实
 - 指标来源：未匹配
-- 日期：Sat, 19 De
+- 日期：Sat, 26 De
 - 分数：40
 - PMID：N/A
 - DOI：N/A
-- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261217005702.htm
+- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261222011858.htm
 
-中文摘要：科学家们发现，DNA 中的罕见突变和常见变异如何结合起来扰乱心脏的自然节律，从而可能在令人惊讶的年轻时引发心房颤动。这一发现可能为早期发现和预防危及生命的中风铺平道路。
+中文摘要：科学家发现，阻断单一蛋白质可以对免疫细胞进行重新编程，从而显着增强它们识别和消灭癌症的能力。这一发现可能会带来强大的新疗法，增强人体对肿瘤的自然防御能力。
 
-英文摘要：Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for earlier detection and prevention of life-threatening strokes.
+英文摘要：Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.
 
 ## 6. 增强一种蛋白质有助于大脑清除自身的阿尔茨海默病斑块
 
@@ -620,26 +620,7 @@
 
 英文摘要：Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.
 
-## 7. 大脑特征检测出 1 岁幼儿患有严重自闭症的风险
-
-- 英文题目：Brain Signature Detects Profound Autism Risk in Toddlers as Young as 1
-- 主题：国内外医学与医药新闻
-- 来源：Neuroscience News
-- 期刊/平台：Neuroscience News
-- 影响因子：待核实
-- 分区：待核实
-- 指标来源：未匹配
-- 日期：Mon, 21 De
-- 分数：40
-- PMID：N/A
-- DOI：N/A
-- PubMed/原文链接：https://neurosciencenews.com/brain-signature-autism-sleep-32514/
-
-中文摘要：<a href="https://neurosciencenews.com/brain-signature-autism-sleep-32514/" rel="nofollow" title="大脑特征检测出 1 岁幼儿的严重自闭症风险"><img alt="这显示了大脑和婴儿。标题为“睡眠 fMRI 发现早期自闭症风险。”" class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/12/Sleep-fMRI-Spots-Early-Autism-Risk-1155x770.jpg" style="float: left; margin-right: 5px;" width="1155" /></a>重度自闭症通常在 8 岁或以上被发现，但新的研究表明，1 至 3 岁的幼儿可能会出现独特的大脑特征。该研究将睡眠功能磁共振成像对社交言语的反应与临床和眼动追踪数据配对，以识别三种不同的自闭症风险群。
-
-英文摘要：<a href="https://neurosciencenews.com/brain-signature-autism-sleep-32514/" rel="nofollow" title="Brain Signature Detects Profound Autism Risk in Toddlers as Young as 1"><img alt="This shows a brain and a baby. Caption reads &quot;Sleep fMRI Spots Early Autism Risk.&quot;" class="webfeedsFeaturedVisual wp-post-image" height="770" src="https://neurosciencenews.com/files/2026/12/Sleep-fMRI-Spots-Early-Autism-Risk-1155x770.jpg" style="float: left; margin-right: 5px;" width="1155" /></a>Profound autism is typically identified at age 8 or older, yet new research shows a distinct brain signature can emerge in toddlers ages 1 to 3. The study paired sleep fMRI responses to social speech with clinical and eye-tracking data to identify three distinct autism risk clusters.
-
-## 8. 每次停止并重新启动时，Ozempic 的效果可能会降低
+## 7. 每次停止并重新启动时，Ozempic 的效果可能会降低
 
 - 英文题目：Ozempic may become less effective every time you stop and restart it
 - 主题：国内外医学与医药新闻
@@ -658,7 +639,7 @@
 
 英文摘要：A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass. Even after two months of resumed consistent treatment, mice previously given the drug intermittently remained 20% heavier than those treated continuously.
 
-## 9. 斯坦福大学的科学家发现了一种令人惊讶的海鲜，可以逆转衰老迹象
+## 8. 斯坦福大学的科学家发现了一种令人惊讶的海鲜，可以逆转衰老迹象
 
 - 英文题目：Stanford scientists discover a surprising seafood that may reverse signs of aging
 - 主题：国内外医学与医药新闻
@@ -677,7 +658,7 @@
 
 英文摘要：Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.
 
-## 10. 简单的氨基酸补充剂可显着减少小鼠阿尔茨海默病的损害
+## 9. 简单的氨基酸补充剂可显着减少小鼠阿尔茨海默病的损害
 
 - 英文题目：Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice
 - 主题：国内外医学与医药新闻
@@ -695,3 +676,26 @@
 中文摘要：一种廉价且广泛使用的天然氨基酸可能在对抗阿尔茨海默病方面具有意想不到的前景。近代大学的研究人员发现，在两种动物模型中，口服精氨酸可以减少有毒淀粉样蛋白的积累，而有毒淀粉样蛋白是阿尔茨海默病的主要标志。
 
 英文摘要：A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.
+
+## 10. 科学家发现大脑对抗癌症的秘密武器
+
+- 英文题目：Scientists discover the brain’s secret weapon against cancer
+- 主题：国内外医学与医药新闻
+- 来源：ScienceDaily Mind Brain
+- 期刊/平台：ScienceDaily Mind Brain
+- 影响因子：10+
+- 分区：JCR Q1 / CAS 1区
+- 指标来源：内置参考表
+- 日期：Tue, 15 De
+- 分数：34
+- PMID：N/A
+- DOI：N/A
+- PubMed/原文链接：https://www.sciencedaily.com/releases/2026/12/261211205622.htm
+
+中文摘要：科学家发现，大脑可能具有针对侵袭性脑肿瘤的天然防御能力。虽然之前的研究表明某些类型的大脑活动会促进癌症的生长，但研究人员现在发现神经回路的作用恰恰相反。通过抑制神经胶质瘤细胞内的钙信号，抑制性神经元有效抑制驱动肿瘤生长的分子机制。
+
+英文摘要：Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives tumor growth.
+
+## 抓取提示
+
+- Medical news Neuroscience News: feed parse failed
